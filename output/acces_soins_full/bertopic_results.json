@@ -1,0 +1,866 @@
+{
+  "theme": "acces_soins",
+  "strategy": "aggressive_hdbscan",
+  "parameters": {
+    "min_cluster_size": 20,
+    "min_samples": 5,
+    "cluster_selection_method": "eom"
+  },
+  "n_topics": 276,
+  "n_outliers": 9471,
+  "outlier_percent": 31.6,
+  "total_verbatims": 63945,
+  "sample_size": 30000,
+  "topics": [
+    {
+      "id": 0,
+      "count": 1093,
+      "percent": 3.64,
+      "keywords": [
+        "dentiste",
+        "dentaires",
+        "dentaire",
+        "dents",
+        "soins dentaires",
+        "dentistes",
+        "sagesse",
+        "dentiste dermatologue",
+        "ophtalmo",
+        "trouver"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 535,
+      "percent": 1.78,
+      "keywords": [
+        "cardiologue",
+        "cardiaque",
+        "cardiologie",
+        "cardio",
+        "hypertension",
+        "coeur",
+        "dermatologue cardiologue",
+        "pose",
+        "cœur",
+        "cardiologues"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 522,
+      "percent": 1.74,
+      "keywords": [
+        "urgences",
+        "attente urgences",
+        "attente",
+        "charge urgences",
+        "urgence",
+        "heures",
+        "passage urgences",
+        "urgences prise",
+        "passage",
+        "urgences urgences"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 451,
+      "percent": 1.5,
+      "keywords": [
+        "hanche",
+        "kiné",
+        "opération",
+        "coloscopie",
+        "prothèse hanche",
+        "opération cataracte",
+        "prothèse",
+        "cataracte",
+        "chu",
+        "pose prothèse"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 340,
+      "percent": 1.13,
+      "keywords": [
+        "professionnels santé",
+        "professionnels",
+        "métiers",
+        "métiers santé",
+        "social",
+        "santé",
+        "médico",
+        "salaires",
+        "formation",
+        "rémunération"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 332,
+      "percent": 1.11,
+      "keywords": [
+        "cancer",
+        "traitement cancer",
+        "charge cancer",
+        "cancers",
+        "cancer sein",
+        "sein",
+        "traitement",
+        "eu cancer",
+        "dépistage cancer",
+        "carcinome"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 297,
+      "percent": 0.99,
+      "keywords": [
+        "rendez spécialiste",
+        "spécialiste",
+        "rdv spécialiste",
+        "spécialistes",
+        "spécialiste rendez",
+        "spécialiste obtenir",
+        "spécialiste rdv",
+        "spécialistes rendez",
+        "specialiste",
+        "rdv spécialistes"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 291,
+      "percent": 0.97,
+      "keywords": [
+        "médicaments",
+        "pharmacie",
+        "pharmacies",
+        "pharmaceutiques",
+        "prescription",
+        "délivrance",
+        "médicament",
+        "gaspillage",
+        "prescriptions",
+        "quantité"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 287,
+      "percent": 0.96,
+      "keywords": [
+        "chirurgicale",
+        "intervention chirurgicale",
+        "chirurgicales",
+        "opération chirurgicale",
+        "chirurgie",
+        "intervention",
+        "interventions chirurgicales",
+        "chirurgien",
+        "interventions",
+        "opération"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 256,
+      "percent": 0.85,
+      "keywords": [
+        "sécurité sociale",
+        "sociale",
+        "sécurité",
+        "protection sociale",
+        "protection",
+        "charge sécurité",
+        "système",
+        "mutuelles",
+        "ss",
+        "budget"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 254,
+      "percent": 0.85,
+      "keywords": [
+        "ophtalmologue",
+        "ophtalmo",
+        "ophtalmologiste",
+        "ophtalmologie",
+        "ophtalmologique",
+        "trouver ophtalmo",
+        "oeil",
+        "yeux",
+        "œil",
+        "vision"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 239,
+      "percent": 0.8,
+      "keywords": [
+        "grossesse",
+        "maternité",
+        "grossesses",
+        "accouchement",
+        "sage",
+        "sage femme",
+        "femme",
+        "accouchements",
+        "enceinte",
+        "bébé"
+      ]
+    },
+    {
+      "id": 12,
+      "count": 238,
+      "percent": 0.79,
+      "keywords": [
+        "urgences",
+        "suis",
+        "avais",
+        "ai",
+        "me",
+        "heures",
+        "moi",
+        "urgences ai",
+        "lendemain",
+        "me suis"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 235,
+      "percent": 0.78,
+      "keywords": [
+        "sante",
+        "polyclinique",
+        "nord",
+        "mutualiste",
+        "st",
+        "clinique",
+        "centre",
+        "montsouris",
+        "difficultes",
+        "hopital"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 219,
+      "percent": 0.73,
+      "keywords": [
+        "manque médecins",
+        "médecins",
+        "médecins généralistes",
+        "généralistes",
+        "manque",
+        "nouveaux",
+        "médecins spécialistes",
+        "absence",
+        "pénurie",
+        "traitants"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 205,
+      "percent": 0.68,
+      "keywords": [
+        "mois",
+        "mois attente",
+        "attente",
+        "mois rdv",
+        "mois rendez",
+        "semaines",
+        "attente mois",
+        "mois délai",
+        "rdv",
+        "plusieurs mois"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 199,
+      "percent": 0.66,
+      "keywords": [
+        "coût",
+        "coût santé",
+        "coûts",
+        "remboursement",
+        "soins",
+        "patients",
+        "responsabiliser",
+        "payer",
+        "gratuit",
+        "frais"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 192,
+      "percent": 0.64,
+      "keywords": [
+        "difficulté trouver",
+        "trouver médecin",
+        "difficulté",
+        "difficultés trouver",
+        "trouver médecins",
+        "traitant difficulté",
+        "difficultés",
+        "traitant difficultés",
+        "trouver",
+        "difficile"
+      ]
+    },
+    {
+      "id": 18,
+      "count": 185,
+      "percent": 0.62,
+      "keywords": [
+        "prévention",
+        "prevention",
+        "développer prévention",
+        "renforcer prévention",
+        "actions",
+        "priorité",
+        "primaire",
+        "développer",
+        "améliorer prévention",
+        "davantage"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 185,
+      "percent": 0.62,
+      "keywords": [
+        "dermatologue",
+        "impossible",
+        "dermatologue impossible",
+        "trouver dermatologue",
+        "impossible trouver",
+        "rdv dermatologue",
+        "rendez dermatologue",
+        "impossibilité",
+        "dermatologue dermatologue",
+        "dermatologue ai"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 182,
+      "percent": 0.61,
+      "keywords": [
+        "éducation",
+        "jeune âge",
+        "éducation santé",
+        "école",
+        "âge",
+        "jeune",
+        "prévention",
+        "jeunes",
+        "scolaire",
+        "education"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 181,
+      "percent": 0.6,
+      "keywords": [
+        "système santé",
+        "système",
+        "accessible",
+        "santé",
+        "garder système",
+        "santé système",
+        "accès santé",
+        "santé reste",
+        "garder",
+        "performant"
+      ]
+    },
+    {
+      "id": 23,
+      "count": 177,
+      "percent": 0.59,
+      "keywords": [
+        "urgences hôpital",
+        "urgences",
+        "urgences hopital",
+        "hôpital urgences",
+        "hospitalisation urgence",
+        "urgence",
+        "urgences hospitalières",
+        "hôpital",
+        "hopital",
+        "hospitalières"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 177,
+      "percent": 0.59,
+      "keywords": [
+        "français",
+        "france",
+        "système",
+        "étrangers",
+        "étranger",
+        "système santé",
+        "pays",
+        "espère",
+        "européens",
+        "population"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 166,
+      "percent": 0.55,
+      "keywords": [
+        "recherche dermatologue",
+        "dermatologue",
+        "dermatologue recherche",
+        "dermatologique",
+        "dermatologie",
+        "rdv dermatologue",
+        "recherche",
+        "dermatologue rdv",
+        "dermatologue dermatologue",
+        "dermatologues"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 164,
+      "percent": 0.55,
+      "keywords": [
+        "administratif",
+        "administratives",
+        "simplifier",
+        "administrative",
+        "diminuer",
+        "administratifs",
+        "démarches administratives",
+        "simplification",
+        "gestion",
+        "démarches"
+      ]
+    },
+    {
+      "id": 26,
+      "count": 162,
+      "percent": 0.54,
+      "keywords": [
+        "professionnels",
+        "métiers",
+        "métiers soin",
+        "formation",
+        "continue",
+        "professionnels terrain",
+        "métier",
+        "formation continue",
+        "compétences",
+        "revaloriser métiers"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 160,
+      "percent": 0.53,
+      "keywords": [
+        "retraite",
+        "retraite médecin",
+        "départ retraite",
+        "départ",
+        "parti retraite",
+        "parti",
+        "traitant parti",
+        "pris retraite",
+        "suite départ",
+        "trouver nouveau"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 159,
+      "percent": 0.53,
+      "keywords": [
+        "humain",
+        "chacun",
+        "humanité",
+        "respect",
+        "responsabiliser",
+        "remettre humain",
+        "monde",
+        "responsabilité",
+        "responsabilisation",
+        "bienveillance"
+      ]
+    },
+    {
+      "id": 29,
+      "count": 156,
+      "percent": 0.52,
+      "keywords": [
+        "patient",
+        "patients",
+        "responsabiliser",
+        "responsabiliser patients",
+        "acteur",
+        "responsabilisation",
+        "prendre compte",
+        "globalité",
+        "carte vitale",
+        "vitale"
+      ]
+    },
+    {
+      "id": 30,
+      "count": 149,
+      "percent": 0.5,
+      "keywords": [
+        "instant",
+        "moment",
+        "nulle part",
+        "nulle",
+        "part",
+        "espoir",
+        "pleinement",
+        "particulières",
+        "question",
+        "particulier"
+      ]
+    },
+    {
+      "id": 31,
+      "count": 143,
+      "percent": 0.48,
+      "keywords": [
+        "clinique privée",
+        "privée",
+        "clinique",
+        "privées",
+        "privé",
+        "cliniques privées",
+        "cliniques",
+        "privés",
+        "urgences clinique",
+        "hôpital privé"
+      ]
+    },
+    {
+      "id": 32,
+      "count": 140,
+      "percent": 0.47,
+      "keywords": [
+        "accident",
+        "suite accident",
+        "accident route",
+        "route",
+        "accident travail",
+        "voiture",
+        "suite",
+        "voie publique",
+        "voie",
+        "travail"
+      ]
+    },
+    {
+      "id": 33,
+      "count": 137,
+      "percent": 0.46,
+      "keywords": [
+        "examens",
+        "analyses",
+        "examen",
+        "doctolib",
+        "laboratoire",
+        "examens médicaux",
+        "laboratoires",
+        "dépistage",
+        "analyse",
+        "questionnaire"
+      ]
+    },
+    {
+      "id": 34,
+      "count": 126,
+      "percent": 0.42,
+      "keywords": [
+        "cancer sein",
+        "sein",
+        "cancer",
+        "eu cancer",
+        "dépistage cancer",
+        "dépistage",
+        "charge cancer",
+        "prévention cancer",
+        "traitement cancer",
+        "cancers"
+      ]
+    },
+    {
+      "id": 35,
+      "count": 124,
+      "percent": 0.41,
+      "keywords": [
+        "personnes âgées",
+        "âgées",
+        "ehpad",
+        "âgée",
+        "personnes",
+        "60 ans",
+        "vieux",
+        "retraités",
+        "améliorer prise",
+        "60"
+      ]
+    },
+    {
+      "id": 36,
+      "count": 122,
+      "percent": 0.41,
+      "keywords": [
+        "maladie",
+        "maladies",
+        "maladie chronique",
+        "chronique",
+        "maladies chroniques",
+        "chroniques",
+        "suivi maladie",
+        "grave",
+        "maladie grave",
+        "pathologie"
+      ]
+    },
+    {
+      "id": 37,
+      "count": 119,
+      "percent": 0.4,
+      "keywords": [
+        "paris",
+        "parisienne",
+        "région parisienne",
+        "toulouse",
+        "marseille",
+        "région",
+        "hôpital",
+        "paris ai",
+        "me soigner",
+        "désert médical"
+      ]
+    },
+    {
+      "id": 38,
+      "count": 117,
+      "percent": 0.39,
+      "keywords": [
+        "paris",
+        "saint",
+        "parisienne",
+        "montpellier",
+        "région parisienne",
+        "rouen",
+        "chu",
+        "bordeaux",
+        "toulouse",
+        "hôpital saint"
+      ]
+    },
+    {
+      "id": 39,
+      "count": 114,
+      "percent": 0.38,
+      "keywords": [
+        "salaires",
+        "travail",
+        "rémunération",
+        "conditions travail",
+        "conditions",
+        "travailler",
+        "rémunérations",
+        "cotisations",
+        "revaloriser",
+        "meilleures"
+      ]
+    },
+    {
+      "id": 40,
+      "count": 106,
+      "percent": 0.35,
+      "keywords": [
+        "environnement",
+        "pollution",
+        "air",
+        "environnementaux",
+        "sols",
+        "produits",
+        "eau",
+        "pesticides",
+        "industriels",
+        "enjeux"
+      ]
+    },
+    {
+      "id": 41,
+      "count": 105,
+      "percent": 0.35,
+      "keywords": [
+        "genou",
+        "prothèse",
+        "totale",
+        "ligaments",
+        "opération",
+        "pose prothèse",
+        "pose",
+        "rupture",
+        "chirurgien",
+        "rééducation"
+      ]
+    },
+    {
+      "id": 42,
+      "count": 105,
+      "percent": 0.35,
+      "keywords": [
+        "fracture",
+        "poignet",
+        "suite fracture",
+        "chute",
+        "suite",
+        "fractures",
+        "blessure",
+        "col",
+        "jambe",
+        "gauche"
+      ]
+    },
+    {
+      "id": 43,
+      "count": 103,
+      "percent": 0.34,
+      "keywords": [
+        "radiologie",
+        "radio",
+        "radiographie",
+        "radiologue",
+        "radio irm",
+        "radios",
+        "irm",
+        "radiothérapie",
+        "centre",
+        "mammo"
+      ]
+    },
+    {
+      "id": 45,
+      "count": 98,
+      "percent": 0.33,
+      "keywords": [
+        "infirmières",
+        "infirmier",
+        "infirmiers",
+        "infirmière",
+        "infirmiere",
+        "domicile",
+        "métier",
+        "rôle",
+        "scolaire",
+        "compétences"
+      ]
+    },
+    {
+      "id": 44,
+      "count": 98,
+      "percent": 0.33,
+      "keywords": [
+        "santé mentale",
+        "mentale",
+        "charge santé",
+        "santé",
+        "psychique",
+        "soins santé",
+        "soin santé",
+        "santé physique",
+        "proche",
+        "troubles"
+      ]
+    },
+    {
+      "id": 46,
+      "count": 96,
+      "percent": 0.32,
+      "keywords": [
+        "rv",
+        "obtenir rv",
+        "rv spécialiste",
+        "fauteuil",
+        "prendre rv",
+        "rv spécialistes",
+        "obtenir",
+        "attente rv",
+        "trouver rv",
+        "prise rv"
+      ]
+    },
+    {
+      "id": 47,
+      "count": 95,
+      "percent": 0.32,
+      "keywords": [
+        "km",
+        "trouver médecin",
+        "ville",
+        "résidence",
+        "déménagement",
+        "ai déménagé",
+        "commune",
+        "dois",
+        "déménagé",
+        "région"
+      ]
+    },
+    {
+      "id": 48,
+      "count": 95,
+      "percent": 0.32,
+      "keywords": [
+        "opération",
+        "cataracte",
+        "operation",
+        "opération cataracte",
+        "hanche",
+        "opération opération",
+        "opération hanche",
+        "opération hernie",
+        "opérations",
+        "hernie"
+      ]
+    },
+    {
+      "id": 49,
+      "count": 93,
+      "percent": 0.31,
+      "keywords": [
+        "douleur",
+        "douleurs",
+        "centre anti",
+        "anti",
+        "centre",
+        "musculaires",
+        "dos",
+        "douleurs thoraciques",
+        "thoraciques",
+        "fortes"
+      ]
+    }
+  ]
+}

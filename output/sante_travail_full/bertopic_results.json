@@ -1,0 +1,866 @@
+{
+  "theme": "sante_travail",
+  "strategy": "aggressive_hdbscan",
+  "parameters": {
+    "min_cluster_size": 20,
+    "min_samples": 5,
+    "cluster_selection_method": "eom"
+  },
+  "n_topics": 348,
+  "n_outliers": 9325,
+  "outlier_percent": 31.1,
+  "total_verbatims": 94825,
+  "sample_size": 30000,
+  "topics": [
+    {
+      "id": 0,
+      "count": 796,
+      "percent": 2.65,
+      "keywords": [
+        "santé mentale",
+        "mentale",
+        "maladies mentales",
+        "mentales",
+        "santé",
+        "mentaux",
+        "troubles mentaux",
+        "mental",
+        "maladies",
+        "maladie mentale"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 303,
+      "percent": 1.01,
+      "keywords": [
+        "activité physique",
+        "physique",
+        "activité",
+        "physique adaptée",
+        "activités physiques",
+        "physiques",
+        "incitation activité",
+        "adaptée",
+        "exercice",
+        "accompagnement activité"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 250,
+      "percent": 0.83,
+      "keywords": [
+        "médias",
+        "anxiogènes",
+        "infos",
+        "informations",
+        "nouvelles",
+        "anxiogène",
+        "arrêter",
+        "négatives",
+        "regarder",
+        "positives"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 249,
+      "percent": 0.83,
+      "keywords": [
+        "écoute",
+        "écouter",
+        "écouté",
+        "lieux",
+        "bienveillance",
+        "prendre temps",
+        "écouter gens",
+        "meilleure écoute",
+        "etre écoute",
+        "uns"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 248,
+      "percent": 0.83,
+      "keywords": [
+        "médicaments",
+        "médicament",
+        "médecines douces",
+        "médecines",
+        "prescription",
+        "douces",
+        "medecin",
+        "laboratoires",
+        "medicaments",
+        "prescriptions"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 247,
+      "percent": 0.82,
+      "keywords": [
+        "patients",
+        "patient",
+        "exigence",
+        "certains patients",
+        "manque respect",
+        "respect",
+        "patients manque",
+        "malades",
+        "patients non",
+        "dossier"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 205,
+      "percent": 0.68,
+      "keywords": [
+        "conditions travail",
+        "travail",
+        "conditions",
+        "charge travail",
+        "monde travail",
+        "travail conditions",
+        "employeurs",
+        "travailleurs",
+        "travail sensibiliser",
+        "salariés"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 199,
+      "percent": 0.66,
+      "keywords": [
+        "prévention prévention",
+        "prévention",
+        "prevention",
+        "actions prévention",
+        "politique prévention",
+        "actions",
+        "campagnes prévention",
+        "accompagnement prévention",
+        "développer prévention",
+        "prévention accompagnement"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 198,
+      "percent": 0.66,
+      "keywords": [
+        "temps",
+        "besoin temps",
+        "prendre temps",
+        "temps soi",
+        "temps libre",
+        "soi",
+        "libre",
+        "manque temps",
+        "temps argent",
+        "loisirs"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 189,
+      "percent": 0.63,
+      "keywords": [
+        "stress",
+        "gestion stress",
+        "gérer stress",
+        "réduire stress",
+        "gérer",
+        "gestion",
+        "réduction stress",
+        "quotidien",
+        "limiter stress",
+        "réduire"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 187,
+      "percent": 0.62,
+      "keywords": [
+        "école",
+        "éducation",
+        "enseignants",
+        "scolaire",
+        "écoles",
+        "collège",
+        "scolaires",
+        "éducation nationale",
+        "nationale",
+        "étudiants"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 183,
+      "percent": 0.61,
+      "keywords": [
+        "psychologues",
+        "psychologue",
+        "accès psychologues",
+        "rembourser",
+        "séances",
+        "psychologie",
+        "psychologue rembourser",
+        "rembourser séances",
+        "remboursement psychologues",
+        "psychologues rembourser"
+      ]
+    },
+    {
+      "id": 12,
+      "count": 183,
+      "percent": 0.61,
+      "keywords": [
+        "manque médecins",
+        "médecin",
+        "médecins",
+        "médecin traitant",
+        "traitant",
+        "paramédicaux",
+        "patients",
+        "manque",
+        "pénurie",
+        "spécialistes"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 182,
+      "percent": 0.61,
+      "keywords": [
+        "réseaux sociaux",
+        "réseaux",
+        "sociaux",
+        "limiter réseaux",
+        "limiter",
+        "réguler",
+        "internet",
+        "contrôler",
+        "portable",
+        "contenus"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 175,
+      "percent": 0.58,
+      "keywords": [
+        "accueil",
+        "structures accueil",
+        "lieux",
+        "centres",
+        "établissements",
+        "places",
+        "spécialisés",
+        "structures",
+        "manque places",
+        "ouvrir"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 172,
+      "percent": 0.57,
+      "keywords": [
+        "lien social",
+        "social",
+        "lien",
+        "liens",
+        "vie sociale",
+        "relations sociales",
+        "relations",
+        "favoriser lien",
+        "sociales",
+        "favoriser"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 171,
+      "percent": 0.57,
+      "keywords": [
+        "sommeil",
+        "dormir",
+        "mieux dormir",
+        "qualité",
+        "préserver",
+        "améliorer qualité",
+        "nuit",
+        "améliorer",
+        "conseil mieux",
+        "rythme"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 165,
+      "percent": 0.55,
+      "keywords": [
+        "promotion santé",
+        "santé",
+        "promotion",
+        "bilan santé",
+        "santé publique",
+        "bilan",
+        "prévention santé",
+        "déterminants",
+        "santé santé",
+        "publique"
+      ]
+    },
+    {
+      "id": 18,
+      "count": 163,
+      "percent": 0.54,
+      "keywords": [
+        "administratives",
+        "contraintes administratives",
+        "administrative",
+        "lourdeur",
+        "administratif",
+        "lourdeur administrative",
+        "contraintes",
+        "lourdeurs",
+        "lourdeurs administratives",
+        "démarches administratives"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 161,
+      "percent": 0.54,
+      "keywords": [
+        "hygiène",
+        "hygiène vie",
+        "bonne hygiène",
+        "vie",
+        "bonne",
+        "alimentation sommeil",
+        "sommeil",
+        "dentaire",
+        "instruction",
+        "vie saine"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 155,
+      "percent": 0.52,
+      "keywords": [
+        "nutrition",
+        "diététique",
+        "nutritionniste",
+        "conseil nutrition",
+        "diététicien",
+        "nutritionnel",
+        "conseils nutrition",
+        "nutriscore",
+        "conseils diététiques",
+        "conseils"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 155,
+      "percent": 0.52,
+      "keywords": [
+        "rémunération",
+        "salaire",
+        "salaires",
+        "bas",
+        "salariale",
+        "faible",
+        "insuffisante",
+        "faibles",
+        "payés",
+        "hauteur"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 152,
+      "percent": 0.51,
+      "keywords": [
+        "parents",
+        "enfants",
+        "enfance",
+        "éducation",
+        "éducation enfants",
+        "éduquer",
+        "enfant",
+        "langage",
+        "jeune",
+        "éducation jeunes"
+      ]
+    },
+    {
+      "id": 23,
+      "count": 146,
+      "percent": 0.49,
+      "keywords": [
+        "âgées",
+        "personnes âgées",
+        "vieillissement",
+        "seniors",
+        "vieillir",
+        "âgés",
+        "personnes",
+        "domicile",
+        "retraités",
+        "vieillissante"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 140,
+      "percent": 0.47,
+      "keywords": [
+        "nombre soignants",
+        "augmenter nombre",
+        "augmenter",
+        "nombre",
+        "personnel soignant",
+        "accueil",
+        "soignants",
+        "soignant",
+        "centres",
+        "places"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 136,
+      "percent": 0.45,
+      "keywords": [
+        "santé mentale",
+        "jeunes",
+        "mentale",
+        "jeune",
+        "jeune âge",
+        "mentale jeunes",
+        "enfants",
+        "parents",
+        "âge",
+        "enfance"
+      ]
+    },
+    {
+      "id": 26,
+      "count": 135,
+      "percent": 0.45,
+      "keywords": [
+        "sport",
+        "abonnement",
+        "salles",
+        "sportives",
+        "club",
+        "accès sport",
+        "salle sport",
+        "salle",
+        "activités sportives",
+        "cours"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 133,
+      "percent": 0.44,
+      "keywords": [
+        "profession",
+        "manque professionnels",
+        "professionnels manque",
+        "métier",
+        "professionnels",
+        "manque",
+        "reconnaissance",
+        "attractivité",
+        "métiers",
+        "professionnels qualifiés"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 132,
+      "percent": 0.44,
+      "keywords": [
+        "tôt",
+        "précoce",
+        "détection",
+        "détecter",
+        "dépistage précoce",
+        "détecter tôt",
+        "tôt possible",
+        "signes",
+        "dépistage",
+        "possible"
+      ]
+    },
+    {
+      "id": 29,
+      "count": 131,
+      "percent": 0.44,
+      "keywords": [
+        "conseils",
+        "accompagnement conseils",
+        "conseil",
+        "conseils accompagnement",
+        "conseils conseils",
+        "conseils adaptés",
+        "accompagnement conseil",
+        "précis",
+        "conseils pratiques",
+        "certainement"
+      ]
+    },
+    {
+      "id": 30,
+      "count": 130,
+      "percent": 0.43,
+      "keywords": [
+        "prendre charge",
+        "charge",
+        "prise charge",
+        "améliorer prise",
+        "prise",
+        "charge accompagnement",
+        "charge meilleure",
+        "mieux prendre",
+        "prendre",
+        "rdv psy"
+      ]
+    },
+    {
+      "id": 31,
+      "count": 127,
+      "percent": 0.42,
+      "keywords": [
+        "temps travail",
+        "travail temps",
+        "temps",
+        "réduire temps",
+        "travail",
+        "travailler",
+        "semaine",
+        "temps libre",
+        "jours",
+        "heures"
+      ]
+    },
+    {
+      "id": 33,
+      "count": 125,
+      "percent": 0.42,
+      "keywords": [
+        "revalorisation",
+        "considération",
+        "actes",
+        "revalorisation actes",
+        "manque considération",
+        "non revalorisation",
+        "manque effectif",
+        "réponse",
+        "effectif",
+        "injonctions"
+      ]
+    },
+    {
+      "id": 32,
+      "count": 125,
+      "percent": 0.42,
+      "keywords": [
+        "attente",
+        "délais",
+        "manque temps",
+        "orl",
+        "temps attente",
+        "délais attente",
+        "délai",
+        "patients",
+        "temps",
+        "mois"
+      ]
+    },
+    {
+      "id": 34,
+      "count": 125,
+      "percent": 0.42,
+      "keywords": [
+        "conditions vie",
+        "vie",
+        "qualité vie",
+        "vivre",
+        "conditions",
+        "vie saine",
+        "environnement",
+        "mode vie",
+        "sain",
+        "vivre environnement"
+      ]
+    },
+    {
+      "id": 35,
+      "count": 124,
+      "percent": 0.41,
+      "keywords": [
+        "réseaux sociaux",
+        "réseaux",
+        "sociaux",
+        "interdire",
+        "jeunes",
+        "16 ans",
+        "16",
+        "mineurs",
+        "limiter",
+        "ans"
+      ]
+    },
+    {
+      "id": 36,
+      "count": 120,
+      "percent": 0.4,
+      "keywords": [
+        "psychiatres",
+        "psychiatre",
+        "former davantage",
+        "former",
+        "médecins",
+        "davantage",
+        "infirmières",
+        "psychiatrie",
+        "qu ait",
+        "former médecins"
+      ]
+    },
+    {
+      "id": 37,
+      "count": 116,
+      "percent": 0.39,
+      "keywords": [
+        "sport",
+        "sportive",
+        "sport adapté",
+        "pratique sportive",
+        "pratique",
+        "activité sportive",
+        "sportives",
+        "activités sportives",
+        "accompagnement sportif",
+        "sport accompagnement"
+      ]
+    },
+    {
+      "id": 39,
+      "count": 115,
+      "percent": 0.38,
+      "keywords": [
+        "familles",
+        "proches",
+        "familiale",
+        "famille",
+        "soutenir",
+        "familial",
+        "familiaux",
+        "aidants",
+        "vie familiale",
+        "accompagner"
+      ]
+    },
+    {
+      "id": 38,
+      "count": 115,
+      "percent": 0.38,
+      "keywords": [
+        "professionnels santé",
+        "former professionnels",
+        "santé mentale",
+        "mentale",
+        "professionnels",
+        "former",
+        "former médecins",
+        "santé",
+        "médecins généralistes",
+        "mieux formés"
+      ]
+    },
+    {
+      "id": 40,
+      "count": 113,
+      "percent": 0.38,
+      "keywords": [
+        "gouvernement",
+        "politique",
+        "politiciens",
+        "politiques",
+        "peuple",
+        "changer",
+        "arrêtent",
+        "volonté",
+        "dirigeants",
+        "hommes"
+      ]
+    },
+    {
+      "id": 41,
+      "count": 111,
+      "percent": 0.37,
+      "keywords": [
+        "tabac",
+        "fumer",
+        "arrêt",
+        "tabagisme",
+        "sevrage",
+        "cigarette",
+        "interdiction",
+        "taxer",
+        "arret",
+        "fumeurs"
+      ]
+    },
+    {
+      "id": 42,
+      "count": 111,
+      "percent": 0.37,
+      "keywords": [
+        "information",
+        "informations",
+        "développer information",
+        "information claire",
+        "meilleure information",
+        "claires",
+        "claire",
+        "informations claires",
+        "ressources",
+        "accompagnement information"
+      ]
+    },
+    {
+      "id": 43,
+      "count": 110,
+      "percent": 0.37,
+      "keywords": [
+        "français",
+        "france",
+        "000",
+        "système",
+        "mentalité",
+        "quitter",
+        "retrouver",
+        "erreurs",
+        "organisé",
+        "pays"
+      ]
+    },
+    {
+      "id": 44,
+      "count": 107,
+      "percent": 0.36,
+      "keywords": [
+        "tabou",
+        "parler",
+        "sujet",
+        "tabous",
+        "librement",
+        "parole",
+        "langue",
+        "lever",
+        "lever tabous",
+        "jugement"
+      ]
+    },
+    {
+      "id": 46,
+      "count": 106,
+      "percent": 0.35,
+      "keywords": [
+        "arrêter",
+        "cesser",
+        "arrêtez",
+        "peur",
+        "infantiliser",
+        "gens",
+        "arrêtent",
+        "jouer",
+        "penser",
+        "cesse"
+      ]
+    },
+    {
+      "id": 45,
+      "count": 106,
+      "percent": 0.35,
+      "keywords": [
+        "psychiatrie",
+        "moyens psychiatrie",
+        "psychiatrique",
+        "pauvre",
+        "parent pauvre",
+        "psychiatriques",
+        "parent",
+        "médecine",
+        "charge psychiatrie",
+        "psychiatrie manque"
+      ]
+    },
+    {
+      "id": 48,
+      "count": 105,
+      "percent": 0.35,
+      "keywords": [
+        "stress travail",
+        "stress",
+        "réduire stress",
+        "limiter stress",
+        "travail",
+        "stress pression",
+        "pression travail",
+        "pression",
+        "diminuer",
+        "travail diminuer"
+      ]
+    },
+    {
+      "id": 49,
+      "count": 105,
+      "percent": 0.35,
+      "keywords": [
+        "jeune",
+        "jeunes",
+        "jeune âge",
+        "âge",
+        "jeunesse",
+        "jeune age",
+        "age",
+        "adolescents",
+        "ados",
+        "avenir"
+      ]
+    },
+    {
+      "id": 47,
+      "count": 105,
+      "percent": 0.35,
+      "keywords": [
+        "financière",
+        "charge financière",
+        "financement",
+        "moyens financiers",
+        "aides",
+        "financiers",
+        "incitation financière",
+        "financier",
+        "financières",
+        "aides financières"
+      ]
+    }
+  ]
+}

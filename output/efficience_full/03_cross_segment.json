@@ -1,0 +1,860 @@
+{
+  "total_citoyens": 50763,
+  "total_pros": 24761,
+  "all_distributions": [
+    {
+      "group_id": 640,
+      "groupe": "Le manque de moyens humains et financiers (personnels, budgets, matériels, etc.)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 2534,
+      "pros_pct": 10.23,
+      "diff_pct": -10.23,
+      "abs_diff": 10.23
+    },
+    {
+      "group_id": 605,
+      "groupe": "La lourdeur administrative et la bureaucratie",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 1263,
+      "pros_pct": 5.1,
+      "diff_pct": -5.1,
+      "abs_diff": 5.1
+    },
+    {
+      "group_id": 684,
+      "groupe": "Mieux contrôler les fraudes",
+      "citoyens_count": 2422,
+      "citoyens_pct": 4.77,
+      "pros_count": 273,
+      "pros_pct": 1.1,
+      "diff_pct": 3.67,
+      "abs_diff": 3.67
+    },
+    {
+      "group_id": 594,
+      "groupe": "Le manque de reconnaissance du métier",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 857,
+      "pros_pct": 3.46,
+      "diff_pct": -3.46,
+      "abs_diff": 3.46
+    },
+    {
+      "group_id": 596,
+      "groupe": "La rémunération insuffisante (honoraires et salaires faibles)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 752,
+      "pros_pct": 3.04,
+      "diff_pct": -3.04,
+      "abs_diff": 3.04
+    },
+    {
+      "group_id": 600,
+      "groupe": "Les difficultés d'accès aux soins (refus de nouveaux patients, offre de soins restreinte, etc.)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 674,
+      "pros_pct": 2.72,
+      "diff_pct": -2.72,
+      "abs_diff": 2.72
+    },
+    {
+      "group_id": 604,
+      "groupe": "Le manque de temps et le travail en urgence",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 623,
+      "pros_pct": 2.52,
+      "diff_pct": -2.52,
+      "abs_diff": 2.52
+    },
+    {
+      "group_id": 625,
+      "groupe": "La surcharge de travail",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 578,
+      "pros_pct": 2.33,
+      "diff_pct": -2.33,
+      "abs_diff": 2.33
+    },
+    {
+      "group_id": 1015,
+      "groupe": "Préserver notre système de protection sociale",
+      "citoyens_count": 1646,
+      "citoyens_pct": 3.24,
+      "pros_count": 247,
+      "pros_pct": 1.0,
+      "diff_pct": 2.24,
+      "abs_diff": 2.24
+    },
+    {
+      "group_id": 597,
+      "groupe": "Les délais de prise en charge",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 481,
+      "pros_pct": 1.94,
+      "diff_pct": -1.94,
+      "abs_diff": 1.94
+    },
+    {
+      "group_id": 595,
+      "groupe": "Le manque de médecins généralistes",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 461,
+      "pros_pct": 1.86,
+      "diff_pct": -1.86,
+      "abs_diff": 1.86
+    },
+    {
+      "group_id": 865,
+      "groupe": "Contraindre l'installation et le choix des pratiques des professionnels de santé",
+      "citoyens_count": 1208,
+      "citoyens_pct": 2.38,
+      "pros_count": 149,
+      "pros_pct": 0.6,
+      "diff_pct": 1.78,
+      "abs_diff": 1.78
+    },
+    {
+      "group_id": 1087,
+      "groupe": "Préserver et respecter l'environnement pour réduire l'impact sur la santé",
+      "citoyens_count": 1078,
+      "citoyens_pct": 2.12,
+      "pros_count": 139,
+      "pros_pct": 0.56,
+      "diff_pct": 1.56,
+      "abs_diff": 1.56
+    },
+    {
+      "group_id": 627,
+      "groupe": "Le manque de professionnels de santé, du social et du médico-social",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 382,
+      "pros_pct": 1.54,
+      "diff_pct": -1.54,
+      "abs_diff": 1.54
+    },
+    {
+      "group_id": 703,
+      "groupe": "Développer la prévention",
+      "citoyens_count": 2284,
+      "citoyens_pct": 4.5,
+      "pros_count": 757,
+      "pros_pct": 3.06,
+      "diff_pct": 1.44,
+      "abs_diff": 1.44
+    },
+    {
+      "group_id": 724,
+      "groupe": "Augmenter les effectifs et la formation des professionnels de santé",
+      "citoyens_count": 1023,
+      "citoyens_pct": 2.02,
+      "pros_count": 146,
+      "pros_pct": 0.59,
+      "diff_pct": 1.43,
+      "abs_diff": 1.43
+    },
+    {
+      "group_id": 714,
+      "groupe": "Supprimer l'AME",
+      "citoyens_count": 895,
+      "citoyens_pct": 1.76,
+      "pros_count": 104,
+      "pros_pct": 0.42,
+      "diff_pct": 1.34,
+      "abs_diff": 1.34
+    },
+    {
+      "group_id": 1046,
+      "groupe": "Responsabiliser les citoyens et professionnels",
+      "citoyens_count": 1129,
+      "citoyens_pct": 2.22,
+      "pros_count": 246,
+      "pros_pct": 0.99,
+      "diff_pct": 1.23,
+      "abs_diff": 1.23
+    },
+    {
+      "group_id": 1167,
+      "groupe": "Les tarifs à l’acte sous-valorisés",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 305,
+      "pros_pct": 1.23,
+      "diff_pct": -1.23,
+      "abs_diff": 1.23
+    },
+    {
+      "group_id": 1836,
+      "groupe": "Délivrer des médicaments à l'unité",
+      "citoyens_count": 937,
+      "citoyens_pct": 1.85,
+      "pros_count": 156,
+      "pros_pct": 0.63,
+      "diff_pct": 1.22,
+      "abs_diff": 1.22
+    },
+    {
+      "group_id": 697,
+      "groupe": "Supprimer les dépassements d'honoraires (secteurs 2 et 3)",
+      "citoyens_count": 871,
+      "citoyens_pct": 1.72,
+      "pros_count": 134,
+      "pros_pct": 0.54,
+      "diff_pct": 1.17,
+      "abs_diff": 1.17
+    },
+    {
+      "group_id": 603,
+      "groupe": "Le manque de respect et l'agressivité de certains patients",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 279,
+      "pros_pct": 1.13,
+      "diff_pct": -1.13,
+      "abs_diff": 1.13
+    },
+    {
+      "group_id": 659,
+      "groupe": "Le mauvais remboursement de certains actes et médicaments (le reste à charge)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 278,
+      "pros_pct": 1.12,
+      "diff_pct": -1.12,
+      "abs_diff": 1.12
+    },
+    {
+      "group_id": 1005,
+      "groupe": "Avoir une meilleure qualité et hygiène de vie (sport, alimentation, équilibre, etc.)",
+      "citoyens_count": 779,
+      "citoyens_pct": 1.53,
+      "pros_count": 114,
+      "pros_pct": 0.46,
+      "diff_pct": 1.07,
+      "abs_diff": 1.07
+    },
+    {
+      "group_id": 664,
+      "groupe": "La difficile coordination des acteurs",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 249,
+      "pros_pct": 1.01,
+      "diff_pct": -1.01,
+      "abs_diff": 1.01
+    },
+    {
+      "group_id": 1428,
+      "groupe": "Améliorer l'offre de soin sur l'ensemble du territoire (lutte contre les déserts médicaux)",
+      "citoyens_count": 659,
+      "citoyens_pct": 1.3,
+      "pros_count": 77,
+      "pros_pct": 0.31,
+      "diff_pct": 0.99,
+      "abs_diff": 0.99
+    },
+    {
+      "group_id": 639,
+      "groupe": "La baisse d'attractivité des métiers",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 242,
+      "pros_pct": 0.98,
+      "diff_pct": -0.98,
+      "abs_diff": 0.98
+    },
+    {
+      "group_id": 661,
+      "groupe": "Les injonctions contradictoires entre les réalités de terrain et les demandes des institutions",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 240,
+      "pros_pct": 0.97,
+      "diff_pct": -0.97,
+      "abs_diff": 0.97
+    },
+    {
+      "group_id": 701,
+      "groupe": "Renforcer l'accès aux soins pour tous (maison de santé, médecine de ville, rdv facile, etc.)",
+      "citoyens_count": 908,
+      "citoyens_pct": 1.79,
+      "pros_count": 205,
+      "pros_pct": 0.83,
+      "diff_pct": 0.96,
+      "abs_diff": 0.96
+    },
+    {
+      "group_id": 708,
+      "groupe": "Aller vers le 100% Sécu  (supprimer les mutuelles et complémentaires santé)",
+      "citoyens_count": 673,
+      "citoyens_pct": 1.33,
+      "pros_count": 91,
+      "pros_pct": 0.37,
+      "diff_pct": 0.96,
+      "abs_diff": 0.96
+    },
+    {
+      "group_id": 937,
+      "groupe": "Supprimer l'AME et l'accès des non-français à la protection sociale",
+      "citoyens_count": 535,
+      "citoyens_pct": 1.05,
+      "pros_count": 25,
+      "pros_pct": 0.1,
+      "diff_pct": 0.95,
+      "abs_diff": 0.95
+    },
+    {
+      "group_id": 668,
+      "groupe": "L'augmentation des charges",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 225,
+      "pros_pct": 0.91,
+      "diff_pct": -0.91,
+      "abs_diff": 0.91
+    },
+    {
+      "group_id": 649,
+      "groupe": "Le manque de prévention",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 224,
+      "pros_pct": 0.9,
+      "diff_pct": -0.9,
+      "abs_diff": 0.9
+    },
+    {
+      "group_id": 1164,
+      "groupe": "Lutter contre les fraudes et l'assistanat (renforcer les contrôles)",
+      "citoyens_count": 625,
+      "citoyens_pct": 1.23,
+      "pros_count": 84,
+      "pros_pct": 0.34,
+      "diff_pct": 0.89,
+      "abs_diff": 0.89
+    },
+    {
+      "group_id": 1092,
+      "groupe": "Responsabiliser les patients et les professionnels et lutter contre la surconsommation des médicaments et des soins",
+      "citoyens_count": 748,
+      "citoyens_pct": 1.47,
+      "pros_count": 144,
+      "pros_pct": 0.58,
+      "diff_pct": 0.89,
+      "abs_diff": 0.89
+    },
+    {
+      "group_id": 1261,
+      "groupe": "Renforcer la solidarité",
+      "citoyens_count": 673,
+      "citoyens_pct": 1.33,
+      "pros_count": 113,
+      "pros_pct": 0.46,
+      "diff_pct": 0.87,
+      "abs_diff": 0.87
+    },
+    {
+      "group_id": 756,
+      "groupe": "Mieux maîtriser les dépenses de santé",
+      "citoyens_count": 626,
+      "citoyens_pct": 1.23,
+      "pros_count": 101,
+      "pros_pct": 0.41,
+      "diff_pct": 0.83,
+      "abs_diff": 0.83
+    },
+    {
+      "group_id": 1021,
+      "groupe": "Faciliter et améliorer l'accès aux soins pour tous",
+      "citoyens_count": 1035,
+      "citoyens_pct": 2.04,
+      "pros_count": 302,
+      "pros_pct": 1.22,
+      "diff_pct": 0.82,
+      "abs_diff": 0.82
+    },
+    {
+      "group_id": 1069,
+      "groupe": "Limiter la financiarisation de la santé, le capitalisme, la recherche du profit, la lucrativité",
+      "citoyens_count": 536,
+      "citoyens_pct": 1.06,
+      "pros_count": 68,
+      "pros_pct": 0.27,
+      "diff_pct": 0.78,
+      "abs_diff": 0.78
+    },
+    {
+      "group_id": 1060,
+      "groupe": "Réduire la pollution",
+      "citoyens_count": 461,
+      "citoyens_pct": 0.91,
+      "pros_count": 35,
+      "pros_pct": 0.14,
+      "diff_pct": 0.77,
+      "abs_diff": 0.77
+    },
+    {
+      "group_id": 629,
+      "groupe": "Le manque de formation",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 184,
+      "pros_pct": 0.74,
+      "diff_pct": -0.74,
+      "abs_diff": 0.74
+    },
+    {
+      "group_id": 634,
+      "groupe": "Les responsabilités, la charge mentale, le stress et la pression",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 181,
+      "pros_pct": 0.73,
+      "diff_pct": -0.73,
+      "abs_diff": 0.73
+    },
+    {
+      "group_id": 1066,
+      "groupe": "Investir dans la recherche",
+      "citoyens_count": 444,
+      "citoyens_pct": 0.87,
+      "pros_count": 35,
+      "pros_pct": 0.14,
+      "diff_pct": 0.73,
+      "abs_diff": 0.73
+    },
+    {
+      "group_id": 1429,
+      "groupe": "Améliorer la prise en charge de tous",
+      "citoyens_count": 681,
+      "citoyens_pct": 1.34,
+      "pros_count": 152,
+      "pros_pct": 0.61,
+      "diff_pct": 0.73,
+      "abs_diff": 0.73
+    },
+    {
+      "group_id": 712,
+      "groupe": "Désengorger les urgences",
+      "citoyens_count": 568,
+      "citoyens_pct": 1.12,
+      "pros_count": 96,
+      "pros_pct": 0.39,
+      "diff_pct": 0.73,
+      "abs_diff": 0.73
+    },
+    {
+      "group_id": 698,
+      "groupe": "Renforcer les contrôles des arrêts maladie",
+      "citoyens_count": 637,
+      "citoyens_pct": 1.25,
+      "pros_count": 131,
+      "pros_pct": 0.53,
+      "diff_pct": 0.73,
+      "abs_diff": 0.73
+    },
+    {
+      "group_id": 907,
+      "groupe": "Investir davantage dans la recherche publique et mieux encadrer la recherche privée",
+      "citoyens_count": 458,
+      "citoyens_pct": 0.9,
+      "pros_count": 51,
+      "pros_pct": 0.21,
+      "diff_pct": 0.7,
+      "abs_diff": 0.7
+    },
+    {
+      "group_id": 654,
+      "groupe": "L'épuisement professionnel (amplitude des horaires, équilibre vie pro et perso précaire, etc.)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 168,
+      "pros_pct": 0.68,
+      "diff_pct": -0.68,
+      "abs_diff": 0.68
+    },
+    {
+      "group_id": 1057,
+      "groupe": "Réduire les délais d'attente",
+      "citoyens_count": 571,
+      "citoyens_pct": 1.12,
+      "pros_count": 119,
+      "pros_pct": 0.48,
+      "diff_pct": 0.64,
+      "abs_diff": 0.64
+    },
+    {
+      "group_id": 696,
+      "groupe": "Renouer avec les valeurs fondatrices",
+      "citoyens_count": 494,
+      "citoyens_pct": 0.97,
+      "pros_count": 85,
+      "pros_pct": 0.34,
+      "diff_pct": 0.63,
+      "abs_diff": 0.63
+    }
+  ],
+  "convergences": [
+    {
+      "group_id": 600,
+      "groupe": "Les difficultés d'accès aux soins (refus de nouveaux patients, offre de soins restreinte, etc.)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 674,
+      "pros_pct": 2.72,
+      "diff_pct": -2.72,
+      "abs_diff": 2.72
+    },
+    {
+      "group_id": 604,
+      "groupe": "Le manque de temps et le travail en urgence",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 623,
+      "pros_pct": 2.52,
+      "diff_pct": -2.52,
+      "abs_diff": 2.52
+    },
+    {
+      "group_id": 625,
+      "groupe": "La surcharge de travail",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 578,
+      "pros_pct": 2.33,
+      "diff_pct": -2.33,
+      "abs_diff": 2.33
+    },
+    {
+      "group_id": 1015,
+      "groupe": "Préserver notre système de protection sociale",
+      "citoyens_count": 1646,
+      "citoyens_pct": 3.24,
+      "pros_count": 247,
+      "pros_pct": 1.0,
+      "diff_pct": 2.24,
+      "abs_diff": 2.24
+    },
+    {
+      "group_id": 597,
+      "groupe": "Les délais de prise en charge",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 481,
+      "pros_pct": 1.94,
+      "diff_pct": -1.94,
+      "abs_diff": 1.94
+    },
+    {
+      "group_id": 595,
+      "groupe": "Le manque de médecins généralistes",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 461,
+      "pros_pct": 1.86,
+      "diff_pct": -1.86,
+      "abs_diff": 1.86
+    },
+    {
+      "group_id": 865,
+      "groupe": "Contraindre l'installation et le choix des pratiques des professionnels de santé",
+      "citoyens_count": 1208,
+      "citoyens_pct": 2.38,
+      "pros_count": 149,
+      "pros_pct": 0.6,
+      "diff_pct": 1.78,
+      "abs_diff": 1.78
+    },
+    {
+      "group_id": 1087,
+      "groupe": "Préserver et respecter l'environnement pour réduire l'impact sur la santé",
+      "citoyens_count": 1078,
+      "citoyens_pct": 2.12,
+      "pros_count": 139,
+      "pros_pct": 0.56,
+      "diff_pct": 1.56,
+      "abs_diff": 1.56
+    },
+    {
+      "group_id": 627,
+      "groupe": "Le manque de professionnels de santé, du social et du médico-social",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 382,
+      "pros_pct": 1.54,
+      "diff_pct": -1.54,
+      "abs_diff": 1.54
+    },
+    {
+      "group_id": 703,
+      "groupe": "Développer la prévention",
+      "citoyens_count": 2284,
+      "citoyens_pct": 4.5,
+      "pros_count": 757,
+      "pros_pct": 3.06,
+      "diff_pct": 1.44,
+      "abs_diff": 1.44
+    },
+    {
+      "group_id": 724,
+      "groupe": "Augmenter les effectifs et la formation des professionnels de santé",
+      "citoyens_count": 1023,
+      "citoyens_pct": 2.02,
+      "pros_count": 146,
+      "pros_pct": 0.59,
+      "diff_pct": 1.43,
+      "abs_diff": 1.43
+    },
+    {
+      "group_id": 714,
+      "groupe": "Supprimer l'AME",
+      "citoyens_count": 895,
+      "citoyens_pct": 1.76,
+      "pros_count": 104,
+      "pros_pct": 0.42,
+      "diff_pct": 1.34,
+      "abs_diff": 1.34
+    },
+    {
+      "group_id": 1046,
+      "groupe": "Responsabiliser les citoyens et professionnels",
+      "citoyens_count": 1129,
+      "citoyens_pct": 2.22,
+      "pros_count": 246,
+      "pros_pct": 0.99,
+      "diff_pct": 1.23,
+      "abs_diff": 1.23
+    },
+    {
+      "group_id": 1167,
+      "groupe": "Les tarifs à l’acte sous-valorisés",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 305,
+      "pros_pct": 1.23,
+      "diff_pct": -1.23,
+      "abs_diff": 1.23
+    },
+    {
+      "group_id": 1836,
+      "groupe": "Délivrer des médicaments à l'unité",
+      "citoyens_count": 937,
+      "citoyens_pct": 1.85,
+      "pros_count": 156,
+      "pros_pct": 0.63,
+      "diff_pct": 1.22,
+      "abs_diff": 1.22
+    },
+    {
+      "group_id": 697,
+      "groupe": "Supprimer les dépassements d'honoraires (secteurs 2 et 3)",
+      "citoyens_count": 871,
+      "citoyens_pct": 1.72,
+      "pros_count": 134,
+      "pros_pct": 0.54,
+      "diff_pct": 1.17,
+      "abs_diff": 1.17
+    },
+    {
+      "group_id": 603,
+      "groupe": "Le manque de respect et l'agressivité de certains patients",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 279,
+      "pros_pct": 1.13,
+      "diff_pct": -1.13,
+      "abs_diff": 1.13
+    },
+    {
+      "group_id": 659,
+      "groupe": "Le mauvais remboursement de certains actes et médicaments (le reste à charge)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 278,
+      "pros_pct": 1.12,
+      "diff_pct": -1.12,
+      "abs_diff": 1.12
+    },
+    {
+      "group_id": 1005,
+      "groupe": "Avoir une meilleure qualité et hygiène de vie (sport, alimentation, équilibre, etc.)",
+      "citoyens_count": 779,
+      "citoyens_pct": 1.53,
+      "pros_count": 114,
+      "pros_pct": 0.46,
+      "diff_pct": 1.07,
+      "abs_diff": 1.07
+    },
+    {
+      "group_id": 664,
+      "groupe": "La difficile coordination des acteurs",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 249,
+      "pros_pct": 1.01,
+      "diff_pct": -1.01,
+      "abs_diff": 1.01
+    },
+    {
+      "group_id": 1428,
+      "groupe": "Améliorer l'offre de soin sur l'ensemble du territoire (lutte contre les déserts médicaux)",
+      "citoyens_count": 659,
+      "citoyens_pct": 1.3,
+      "pros_count": 77,
+      "pros_pct": 0.31,
+      "diff_pct": 0.99,
+      "abs_diff": 0.99
+    },
+    {
+      "group_id": 639,
+      "groupe": "La baisse d'attractivité des métiers",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 242,
+      "pros_pct": 0.98,
+      "diff_pct": -0.98,
+      "abs_diff": 0.98
+    },
+    {
+      "group_id": 661,
+      "groupe": "Les injonctions contradictoires entre les réalités de terrain et les demandes des institutions",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 240,
+      "pros_pct": 0.97,
+      "diff_pct": -0.97,
+      "abs_diff": 0.97
+    },
+    {
+      "group_id": 701,
+      "groupe": "Renforcer l'accès aux soins pour tous (maison de santé, médecine de ville, rdv facile, etc.)",
+      "citoyens_count": 908,
+      "citoyens_pct": 1.79,
+      "pros_count": 205,
+      "pros_pct": 0.83,
+      "diff_pct": 0.96,
+      "abs_diff": 0.96
+    },
+    {
+      "group_id": 708,
+      "groupe": "Aller vers le 100% Sécu  (supprimer les mutuelles et complémentaires santé)",
+      "citoyens_count": 673,
+      "citoyens_pct": 1.33,
+      "pros_count": 91,
+      "pros_pct": 0.37,
+      "diff_pct": 0.96,
+      "abs_diff": 0.96
+    },
+    {
+      "group_id": 937,
+      "groupe": "Supprimer l'AME et l'accès des non-français à la protection sociale",
+      "citoyens_count": 535,
+      "citoyens_pct": 1.05,
+      "pros_count": 25,
+      "pros_pct": 0.1,
+      "diff_pct": 0.95,
+      "abs_diff": 0.95
+    },
+    {
+      "group_id": 668,
+      "groupe": "L'augmentation des charges",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 225,
+      "pros_pct": 0.91,
+      "diff_pct": -0.91,
+      "abs_diff": 0.91
+    },
+    {
+      "group_id": 649,
+      "groupe": "Le manque de prévention",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 224,
+      "pros_pct": 0.9,
+      "diff_pct": -0.9,
+      "abs_diff": 0.9
+    },
+    {
+      "group_id": 1164,
+      "groupe": "Lutter contre les fraudes et l'assistanat (renforcer les contrôles)",
+      "citoyens_count": 625,
+      "citoyens_pct": 1.23,
+      "pros_count": 84,
+      "pros_pct": 0.34,
+      "diff_pct": 0.89,
+      "abs_diff": 0.89
+    },
+    {
+      "group_id": 1092,
+      "groupe": "Responsabiliser les patients et les professionnels et lutter contre la surconsommation des médicaments et des soins",
+      "citoyens_count": 748,
+      "citoyens_pct": 1.47,
+      "pros_count": 144,
+      "pros_pct": 0.58,
+      "diff_pct": 0.89,
+      "abs_diff": 0.89
+    }
+  ],
+  "strong_divergences": [
+    {
+      "group_id": 640,
+      "groupe": "Le manque de moyens humains et financiers (personnels, budgets, matériels, etc.)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 2534,
+      "pros_pct": 10.23,
+      "diff_pct": -10.23,
+      "abs_diff": 10.23
+    },
+    {
+      "group_id": 605,
+      "groupe": "La lourdeur administrative et la bureaucratie",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 1263,
+      "pros_pct": 5.1,
+      "diff_pct": -5.1,
+      "abs_diff": 5.1
+    },
+    {
+      "group_id": 684,
+      "groupe": "Mieux contrôler les fraudes",
+      "citoyens_count": 2422,
+      "citoyens_pct": 4.77,
+      "pros_count": 273,
+      "pros_pct": 1.1,
+      "diff_pct": 3.67,
+      "abs_diff": 3.67
+    },
+    {
+      "group_id": 594,
+      "groupe": "Le manque de reconnaissance du métier",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 857,
+      "pros_pct": 3.46,
+      "diff_pct": -3.46,
+      "abs_diff": 3.46
+    },
+    {
+      "group_id": 596,
+      "groupe": "La rémunération insuffisante (honoraires et salaires faibles)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 752,
+      "pros_pct": 3.04,
+      "diff_pct": -3.04,
+      "abs_diff": 3.04
+    }
+  ]
+}

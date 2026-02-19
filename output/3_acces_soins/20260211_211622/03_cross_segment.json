@@ -1,0 +1,456 @@
+{
+  "chi2_global": {
+    "chi2": 15278.6852,
+    "p_value": 0.0,
+    "dof": 21,
+    "significant": true
+  },
+  "total_citoyens": 28259,
+  "total_pros": 2346,
+  "all_distributions": [
+    {
+      "group_id": 448,
+      "groupe": "Par mon médecin traitant / généraliste",
+      "citoyens_count": 4112,
+      "citoyens_pct": 14.55,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 14.55,
+      "abs_diff": 14.55
+    },
+    {
+      "group_id": 559,
+      "groupe": "Pour trouver un spécialiste",
+      "citoyens_count": 3381,
+      "citoyens_pct": 11.96,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 11.96,
+      "abs_diff": 11.96
+    },
+    {
+      "group_id": 1007,
+      "groupe": "Renforcer le financement et les actions de prévention",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 277,
+      "pros_pct": 11.81,
+      "diff_pct": -11.81,
+      "abs_diff": 11.81
+    },
+    {
+      "group_id": 1431,
+      "groupe": "Renforcer la reconnaissance des professionnels de santé",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 274,
+      "pros_pct": 11.68,
+      "diff_pct": -11.68,
+      "abs_diff": 11.68
+    },
+    {
+      "group_id": 446,
+      "groupe": "À l'hôpital public",
+      "citoyens_count": 2623,
+      "citoyens_pct": 9.28,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 9.28,
+      "abs_diff": 9.28
+    },
+    {
+      "group_id": 1021,
+      "groupe": "Faciliter et améliorer l'accès aux soins pour tous",
+      "citoyens_count": 1035,
+      "citoyens_pct": 3.66,
+      "pros_count": 302,
+      "pros_pct": 12.87,
+      "diff_pct": -9.21,
+      "abs_diff": 9.21
+    },
+    {
+      "group_id": 522,
+      "groupe": "Lors d'une hospitalisation ou une intervention chirurgicale",
+      "citoyens_count": 2274,
+      "citoyens_pct": 8.05,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 8.05,
+      "abs_diff": 8.05
+    },
+    {
+      "group_id": 657,
+      "groupe": "Les délais d'attente pour prendre un rendez-vous",
+      "citoyens_count": 2062,
+      "citoyens_pct": 7.3,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 7.3,
+      "abs_diff": 7.3
+    },
+    {
+      "group_id": 703,
+      "groupe": "Développer la prévention",
+      "citoyens_count": 915,
+      "citoyens_pct": 3.24,
+      "pros_count": 244,
+      "pros_pct": 10.4,
+      "diff_pct": -7.16,
+      "abs_diff": 7.16
+    },
+    {
+      "group_id": 555,
+      "groupe": "Pour trouver un médecin généraliste",
+      "citoyens_count": 1941,
+      "citoyens_pct": 6.87,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 6.87,
+      "abs_diff": 6.87
+    },
+    {
+      "group_id": 691,
+      "groupe": "Simplifier les démarches administratives",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 158,
+      "pros_pct": 6.73,
+      "diff_pct": -6.73,
+      "abs_diff": 6.73
+    },
+    {
+      "group_id": 1092,
+      "groupe": "Responsabiliser les patients et les professionnels",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 144,
+      "pros_pct": 6.14,
+      "diff_pct": -6.14,
+      "abs_diff": 6.14
+    },
+    {
+      "group_id": 556,
+      "groupe": "Pour trouver un médecin traitant",
+      "citoyens_count": 1607,
+      "citoyens_pct": 5.69,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 5.69,
+      "abs_diff": 5.69
+    },
+    {
+      "group_id": 523,
+      "groupe": "Pour une maladie grave, chronique",
+      "citoyens_count": 1574,
+      "citoyens_pct": 5.57,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 5.57,
+      "abs_diff": 5.57
+    },
+    {
+      "group_id": 759,
+      "groupe": "Mieux rémunérer les professionnels",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 121,
+      "pros_pct": 5.16,
+      "diff_pct": -5.16,
+      "abs_diff": 5.16
+    },
+    {
+      "group_id": 1015,
+      "groupe": "Préserver notre système de protection sociale",
+      "citoyens_count": 1646,
+      "citoyens_pct": 5.82,
+      "pros_count": 247,
+      "pros_pct": 10.53,
+      "diff_pct": -4.7,
+      "abs_diff": 4.7
+    },
+    {
+      "group_id": 708,
+      "groupe": "Aller vers le 100% Sécu",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 80,
+      "pros_pct": 3.41,
+      "diff_pct": -3.41,
+      "abs_diff": 3.41
+    },
+    {
+      "group_id": 551,
+      "groupe": "Le coût des soins",
+      "citoyens_count": 857,
+      "citoyens_pct": 3.03,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 3.03,
+      "abs_diff": 3.03
+    },
+    {
+      "group_id": 1046,
+      "groupe": "Responsabiliser les citoyens et professionnels",
+      "citoyens_count": 832,
+      "citoyens_pct": 2.94,
+      "pros_count": 135,
+      "pros_pct": 5.75,
+      "diff_pct": -2.81,
+      "abs_diff": 2.81
+    },
+    {
+      "group_id": 724,
+      "groupe": "Augmenter les effectifs et la formation",
+      "citoyens_count": 1021,
+      "citoyens_pct": 3.61,
+      "pros_count": 146,
+      "pros_pct": 6.22,
+      "diff_pct": -2.61,
+      "abs_diff": 2.61
+    },
+    {
+      "group_id": 684,
+      "groupe": "Mieux contrôler les fraudes",
+      "citoyens_count": 1551,
+      "citoyens_pct": 5.49,
+      "pros_count": 144,
+      "pros_pct": 6.14,
+      "diff_pct": -0.65,
+      "abs_diff": 0.65
+    },
+    {
+      "group_id": 865,
+      "groupe": "Contraindre l'installation des professionnels de santé",
+      "citoyens_count": 828,
+      "citoyens_pct": 2.93,
+      "pros_count": 74,
+      "pros_pct": 3.15,
+      "diff_pct": -0.22,
+      "abs_diff": 0.22
+    }
+  ],
+  "convergences": [
+    {
+      "group_id": 1046,
+      "groupe": "Responsabiliser les citoyens et professionnels",
+      "citoyens_count": 832,
+      "citoyens_pct": 2.94,
+      "pros_count": 135,
+      "pros_pct": 5.75,
+      "diff_pct": -2.81,
+      "abs_diff": 2.81
+    },
+    {
+      "group_id": 724,
+      "groupe": "Augmenter les effectifs et la formation",
+      "citoyens_count": 1021,
+      "citoyens_pct": 3.61,
+      "pros_count": 146,
+      "pros_pct": 6.22,
+      "diff_pct": -2.61,
+      "abs_diff": 2.61
+    },
+    {
+      "group_id": 684,
+      "groupe": "Mieux contrôler les fraudes",
+      "citoyens_count": 1551,
+      "citoyens_pct": 5.49,
+      "pros_count": 144,
+      "pros_pct": 6.14,
+      "diff_pct": -0.65,
+      "abs_diff": 0.65
+    },
+    {
+      "group_id": 865,
+      "groupe": "Contraindre l'installation des professionnels de santé",
+      "citoyens_count": 828,
+      "citoyens_pct": 2.93,
+      "pros_count": 74,
+      "pros_pct": 3.15,
+      "diff_pct": -0.22,
+      "abs_diff": 0.22
+    }
+  ],
+  "strong_divergences": [
+    {
+      "group_id": 448,
+      "groupe": "Par mon médecin traitant / généraliste",
+      "citoyens_count": 4112,
+      "citoyens_pct": 14.55,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 14.55,
+      "abs_diff": 14.55
+    },
+    {
+      "group_id": 559,
+      "groupe": "Pour trouver un spécialiste",
+      "citoyens_count": 3381,
+      "citoyens_pct": 11.96,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 11.96,
+      "abs_diff": 11.96
+    },
+    {
+      "group_id": 1007,
+      "groupe": "Renforcer le financement et les actions de prévention",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 277,
+      "pros_pct": 11.81,
+      "diff_pct": -11.81,
+      "abs_diff": 11.81
+    },
+    {
+      "group_id": 1431,
+      "groupe": "Renforcer la reconnaissance des professionnels de santé",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 274,
+      "pros_pct": 11.68,
+      "diff_pct": -11.68,
+      "abs_diff": 11.68
+    },
+    {
+      "group_id": 446,
+      "groupe": "À l'hôpital public",
+      "citoyens_count": 2623,
+      "citoyens_pct": 9.28,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 9.28,
+      "abs_diff": 9.28
+    },
+    {
+      "group_id": 1021,
+      "groupe": "Faciliter et améliorer l'accès aux soins pour tous",
+      "citoyens_count": 1035,
+      "citoyens_pct": 3.66,
+      "pros_count": 302,
+      "pros_pct": 12.87,
+      "diff_pct": -9.21,
+      "abs_diff": 9.21
+    },
+    {
+      "group_id": 522,
+      "groupe": "Lors d'une hospitalisation ou une intervention chirurgicale",
+      "citoyens_count": 2274,
+      "citoyens_pct": 8.05,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 8.05,
+      "abs_diff": 8.05
+    },
+    {
+      "group_id": 657,
+      "groupe": "Les délais d'attente pour prendre un rendez-vous",
+      "citoyens_count": 2062,
+      "citoyens_pct": 7.3,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 7.3,
+      "abs_diff": 7.3
+    },
+    {
+      "group_id": 703,
+      "groupe": "Développer la prévention",
+      "citoyens_count": 915,
+      "citoyens_pct": 3.24,
+      "pros_count": 244,
+      "pros_pct": 10.4,
+      "diff_pct": -7.16,
+      "abs_diff": 7.16
+    },
+    {
+      "group_id": 555,
+      "groupe": "Pour trouver un médecin généraliste",
+      "citoyens_count": 1941,
+      "citoyens_pct": 6.87,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 6.87,
+      "abs_diff": 6.87
+    },
+    {
+      "group_id": 691,
+      "groupe": "Simplifier les démarches administratives",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 158,
+      "pros_pct": 6.73,
+      "diff_pct": -6.73,
+      "abs_diff": 6.73
+    },
+    {
+      "group_id": 1092,
+      "groupe": "Responsabiliser les patients et les professionnels",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 144,
+      "pros_pct": 6.14,
+      "diff_pct": -6.14,
+      "abs_diff": 6.14
+    },
+    {
+      "group_id": 556,
+      "groupe": "Pour trouver un médecin traitant",
+      "citoyens_count": 1607,
+      "citoyens_pct": 5.69,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 5.69,
+      "abs_diff": 5.69
+    },
+    {
+      "group_id": 523,
+      "groupe": "Pour une maladie grave, chronique",
+      "citoyens_count": 1574,
+      "citoyens_pct": 5.57,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 5.57,
+      "abs_diff": 5.57
+    },
+    {
+      "group_id": 759,
+      "groupe": "Mieux rémunérer les professionnels",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 121,
+      "pros_pct": 5.16,
+      "diff_pct": -5.16,
+      "abs_diff": 5.16
+    },
+    {
+      "group_id": 1015,
+      "groupe": "Préserver notre système de protection sociale",
+      "citoyens_count": 1646,
+      "citoyens_pct": 5.82,
+      "pros_count": 247,
+      "pros_pct": 10.53,
+      "diff_pct": -4.7,
+      "abs_diff": 4.7
+    },
+    {
+      "group_id": 708,
+      "groupe": "Aller vers le 100% Sécu",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 80,
+      "pros_pct": 3.41,
+      "diff_pct": -3.41,
+      "abs_diff": 3.41
+    },
+    {
+      "group_id": 551,
+      "groupe": "Le coût des soins",
+      "citoyens_count": 857,
+      "citoyens_pct": 3.03,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff_pct": 3.03,
+      "abs_diff": 3.03
+    }
+  ]
+}

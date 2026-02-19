@@ -1,0 +1,41 @@
+{
+  "total": 93691,
+  "by_tonality": {
+    "constructif": 45939,
+    "revendicatif": 23347,
+    "indignation": 1708,
+    "factuel": 21203,
+    "témoignage vécu": 1419,
+    "indéterminé": 49,
+    "impossible à analyser": 2,
+    "temoignage vécu": 1,
+    "unknown": 12,
+    "temoignage vecu": 4,
+    "indetermine": 1,
+    "non classable": 1,
+    "Unable to analyze": 1,
+    "indéfini": 1,
+    "impossible à déterminer": 1,
+    "indéteminé - données insuffisantes": 1,
+    "non_disponible": 1
+  },
+  "by_tonality_pct": {
+    "constructif": 49.0,
+    "revendicatif": 24.9,
+    "indignation": 1.8,
+    "factuel": 22.6,
+    "témoignage vécu": 1.5,
+    "indéterminé": 0.1,
+    "impossible à analyser": 0.0,
+    "temoignage vécu": 0.0,
+    "unknown": 0.0,
+    "temoignage vecu": 0.0,
+    "indetermine": 0.0,
+    "non classable": 0.0,
+    "Unable to analyze": 0.0,
+    "indéfini": 0.0,
+    "impossible à déterminer": 0.0,
+    "indéteminé - données insuffisantes": 0.0,
+    "non_disponible": 0.0
+  }
+}

@@ -1,0 +1,898 @@
+{
+  "n_analyzed": 64254,
+  "n_valid": 59231,
+  "n_errors": 5023,
+  "model": "claude-haiku-4-5-20251001",
+  "method": "claude_batch_api",
+  "tonality": {
+    "distribution": {
+      "factuel": 33611,
+      "témoignage vécu": 8047,
+      "satisfaction": 4427,
+      "temoignage_vecu": 139,
+      "revendicatif": 4652,
+      "constructif": 215,
+      "inquiétude": 766,
+      "indignation": 7045,
+      "pragmatique": 261,
+      "constat": 46,
+      "temoignage vecu": 6,
+      "témoignage_vécu": 11,
+      "teemoignage_vecu": 5
+    },
+    "percentages": {
+      "factuel": 56.7,
+      "témoignage vécu": 13.6,
+      "indignation": 11.9,
+      "revendicatif": 7.9,
+      "satisfaction": 7.5,
+      "inquiétude": 1.3,
+      "pragmatique": 0.4,
+      "constructif": 0.4,
+      "temoignage_vecu": 0.2,
+      "constat": 0.1,
+      "témoignage_vécu": 0.0,
+      "temoignage vecu": 0.0,
+      "teemoignage_vecu": 0.0
+    },
+    "dominant": "factuel",
+    "by_public": {
+      "citoyens": {
+        "n": 59231,
+        "distribution": {
+          "factuel": 33611,
+          "témoignage vécu": 8047,
+          "satisfaction": 4427,
+          "temoignage_vecu": 139,
+          "revendicatif": 4652,
+          "constructif": 215,
+          "inquiétude": 766,
+          "indignation": 7045,
+          "pragmatique": 261,
+          "constat": 46,
+          "temoignage vecu": 6,
+          "témoignage_vécu": 11,
+          "teemoignage_vecu": 5
+        },
+        "percentages": {
+          "factuel": 56.7,
+          "témoignage vécu": 13.6,
+          "indignation": 11.9,
+          "revendicatif": 7.9,
+          "satisfaction": 7.5,
+          "inquiétude": 1.3,
+          "pragmatique": 0.4,
+          "constructif": 0.4,
+          "temoignage_vecu": 0.2,
+          "constat": 0.1,
+          "témoignage_vécu": 0.0,
+          "temoignage vecu": 0.0,
+          "teemoignage_vecu": 0.0
+        }
+      }
+    },
+    "avg_confidence": {
+      "revendicatif": 0.782,
+      "constructif": 0.771,
+      "pragmatique": 0.739,
+      "témoignage vécu": 0.787,
+      "inquiétude": 0.753,
+      "satisfaction": 0.859,
+      "indignation": 0.789,
+      "factuel": 0.719
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "41991",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.92,
+      "secondaire": "constructif"
+    },
+    {
+      "id": "41992",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.95,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "41993",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.65,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "41994",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\"tonalite\": \"factuel\", \"score\": 0.4, \"secondaire\": \"revendicatif\"}\n```\n\n*Note: Ce verbatim est extrêmement court et ambigu. \"A la faculté\" est une phrase fragmentaire qui pourrait être un déb"
+    },
+    {
+      "id": "41995",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.5,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "41996",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "témoignage vécu",
+      "score": 0.92,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "41997",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.78,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "41999",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42000",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42001",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\"tonalite\": \"factuel\", \"score\": 0.45, \"secondaire\": \"revendicatif\"}\n```\n\n**Justification** : Le mot \"Entorse\" est extrêmement lapidaire et ambigu. Il peut référer à :\n- Une blessure médicale "
+    },
+    {
+      "id": "42002",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42003",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42004",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42005",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42006",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42007",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "temoignage_vecu",
+      "score": 0.78,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42008",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.65,
+      "secondaire": "temoignage_vecu"
+    },
+    {
+      "id": "42009",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.55,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42010",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "témoignage vécu",
+      "score": 0.75,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42011",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.72,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42012",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.95,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42013",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\n  \"tonalite\": \"factuel\",\n  \"score\": 0.4,\n  \"secondaire\": \"revendicatif\"\n}\n```\n\n**Justification** : Le verbatim \"L'hopital\" est extrêmement court et ambigu. Il s'agit d'une simple mention san"
+    },
+    {
+      "id": "42014",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.7,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42015",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "témoignage vécu",
+      "score": 0.92,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42016",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42017",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42018",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "témoignage vécu",
+      "score": 0.92,
+      "secondaire": "satisfaction"
+    },
+    {
+      "id": "42019",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42020",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.88,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42021",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42022",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.92,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42023",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.65,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42024",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.88,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42025",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42026",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.7,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42027",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42028",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.88,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42029",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.92,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42030",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.9,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42031",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.5,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42032",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.92,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42033",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\n  \"tonalite\": \"factuel\",\n  \"score\": 0.4,\n  \"secondaire\": \"indignation\"\n}\n```\n\n**Justification** : Le verbatim \"au travail\" est extrêmement court et ambigu. Il pourrait être :\n- Un simple con"
+    },
+    {
+      "id": "42034",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42035",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.72,
+      "secondaire": "satisfaction"
+    },
+    {
+      "id": "42036",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.88,
+      "secondaire": "satisfaction"
+    },
+    {
+      "id": "42037",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.65,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42038",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "témoignage vécu",
+      "score": 0.92,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42039",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\n  \"tonalite\": \"factuel\",\n  \"score\": 0.4,\n  \"secondaire\": \"revendicatif\"\n}\n```\n\n**Note** : Le verbatim \"Opération\" est extrêmement court et ambigu. Sans contexte supplémentaire, il est diffic"
+    },
+    {
+      "id": "42040",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "inquiétude"
+    },
+    {
+      "id": "42041",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\n  \"tonalite\": \"factuel\",\n  \"score\": 0.4,\n  \"secondaire\": \"inquiétude\"\n}\n```\n\n**Justification** : Le verbatim \"COVID\" est trop court et ambigu pour permettre une classification fiable. Il s'a"
+    },
+    {
+      "id": "42042",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42043",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.88,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42044",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.92,
+      "secondaire": "temoignage_vecu"
+    },
+    {
+      "id": "42045",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42046",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.72,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42047",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.72,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42048",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.92,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42049",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.9,
+      "secondaire": "neutre"
+    },
+    {
+      "id": "42050",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42051",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "témoignage vécu",
+      "score": 0.92,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42052",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42053",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.88,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42054",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.65,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42055",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.72,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42056",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "{\"tonalite\": \"factuel\", \"score\": 0.4, \"secondaire\": \"revendicatif\"}\n\n**Note** : Le verbatim est extrêmement court et ambigu (un seul mot). Il pourrait s'agir d'un mot-clé incomplet, d'une liste, ou d'"
+    },
+    {
+      "id": "42057",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.72,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42059",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42060",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "constructif"
+    },
+    {
+      "id": "42061",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\"tonalite\": \"factuel\", \"score\": 0.45, \"secondaire\": \"témoignage vécu\"}\n```\n\n**Justification** : Le verbatim est extrêmement court et fragmentaire (\"Mon medecin traitant\"). Il s'agit d'une men"
+    },
+    {
+      "id": "42062",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "revendicatif",
+      "score": 0.82,
+      "secondaire": "inquiétude"
+    },
+    {
+      "id": "42063",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.7,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42064",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.92,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42065",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "temoignage_vecu"
+    },
+    {
+      "id": "42066",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.75,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42067",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.75,
+      "secondaire": "constructif"
+    },
+    {
+      "id": "42068",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.72,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42069",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.95,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42070",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42071",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.7,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42072",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.72,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42073",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.95,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42074",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.92,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42075",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "constructif",
+      "score": 0.75,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42076",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.45,
+      "secondaire": "revendicatif"
+    },
+    {
+      "id": "42077",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.95,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42078",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.92,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42079",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\"tonalite\": \"factuel\", \"score\": 0.45, \"secondaire\": \"revendicatif\"}\n```\n\n**Justification** : Le mot \"Orthodontiste\" seul est extrêmement minimaliste et ambigu. Sans contexte, il s'apparente à"
+    },
+    {
+      "id": "42081",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.45,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42082",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.92,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42083",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.82,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42085",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.6,
+      "secondaire": "indignation"
+    },
+    {
+      "id": "42086",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.78,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42087",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.4,
+      "secondaire": "indignation"
+    },
+    {
+      "id": "42088",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "pragmatique"
+    },
+    {
+      "id": "42089",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.88,
+      "secondaire": "factuel"
+    },
+    {
+      "id": "42090",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\"tonalite\": \"factuel\", \"score\": 0.4, \"secondaire\": \"revendicatif\"}\n```\n\nNote : Le verbatim \"hôpital\" est extrêmement court et dépourvu de contexte ou d'émotion explicite. Je le classe comme \""
+    },
+    {
+      "id": "42091",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "satisfaction",
+      "score": 0.92,
+      "secondaire": "témoignage vécu"
+    },
+    {
+      "id": "42092",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "factuel",
+      "score": 0.75,
+      "secondaire": "teemoignage_vecu"
+    },
+    {
+      "id": "42093",
+      "context_id": "361",
+      "public": "unknown",
+      "tonalite": "parse_error",
+      "score": 0.0,
+      "secondaire": "unknown",
+      "raw": "```json\n{\"tonalite\": \"factuel\", \"score\": 0.45, \"secondaire\": \"revendicatif\"}\n```\n\n**Justification** : Le mot \"Généraliste\" seul est un simple constat/étiquette sans contexte émotionnel clair. Il pourr"
+    },
+    {
+      "id": "42094",
+      "context_id": "361",
+      "public": "citoyens",
+      "tonalite": "inquiétude",
+      "score": 0.6,
+      "secondaire": "revendicatif"
+    }
+  ]
+}

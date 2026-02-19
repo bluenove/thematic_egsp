@@ -1,0 +1,866 @@
+{
+  "theme": "financement",
+  "strategy": "aggressive_hdbscan",
+  "parameters": {
+    "min_cluster_size": 20,
+    "min_samples": 5,
+    "cluster_selection_method": "eom"
+  },
+  "n_topics": 291,
+  "n_outliers": 11195,
+  "outlier_percent": 37.3,
+  "total_verbatims": 156672,
+  "sample_size": 30000,
+  "topics": [
+    {
+      "id": 0,
+      "count": 803,
+      "percent": 2.68,
+      "keywords": [
+        "sociale",
+        "sécurité sociale",
+        "sécurité",
+        "protection sociale",
+        "protection",
+        "système protection",
+        "mutuelles",
+        "universelle",
+        "securite sociale",
+        "securite"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 785,
+      "percent": 2.62,
+      "keywords": [
+        "france",
+        "français",
+        "française",
+        "étrangers",
+        "pays",
+        "étranger",
+        "viennent",
+        "réserver",
+        "système santé",
+        "système"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 472,
+      "percent": 1.57,
+      "keywords": [
+        "dermatologue",
+        "dermatologie",
+        "dermatologues",
+        "esthétique",
+        "impossible",
+        "beauté",
+        "dermato",
+        "impossible trouver",
+        "trouver",
+        "rdv"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 410,
+      "percent": 1.37,
+      "keywords": [
+        "dentiste",
+        "dentaires",
+        "dentaire",
+        "soins dentaires",
+        "dents",
+        "dentistes",
+        "trouver",
+        "ophtalmo",
+        "rendez",
+        "lunettes"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 342,
+      "percent": 1.14,
+      "keywords": [
+        "prévention",
+        "prévention prévention",
+        "développer prévention",
+        "prevention",
+        "développer",
+        "actions prévention",
+        "renforcer prévention",
+        "prévention primaire",
+        "augmenter prévention",
+        "améliorer prévention"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 263,
+      "percent": 0.88,
+      "keywords": [
+        "médecines",
+        "douces",
+        "médecines douces",
+        "medecin",
+        "alternatives",
+        "medecin traitant",
+        "médecines alternatives",
+        "traitements",
+        "médecine",
+        "thérapies"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 258,
+      "percent": 0.86,
+      "keywords": [
+        "éducation",
+        "éducation santé",
+        "école",
+        "jeune",
+        "jeune âge",
+        "éduquer",
+        "jeunes",
+        "âge",
+        "prévention",
+        "prévention éducation"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 224,
+      "percent": 0.75,
+      "keywords": [
+        "business",
+        "santé santé",
+        "marchandise",
+        "santé",
+        "rentable",
+        "lucratif",
+        "système santé",
+        "marché",
+        "profit",
+        "but"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 218,
+      "percent": 0.73,
+      "keywords": [
+        "fraude",
+        "fraudes",
+        "lutter fraude",
+        "lutter",
+        "fraudeurs",
+        "lutte",
+        "lutte fraude",
+        "efficacement",
+        "lutter efficacement",
+        "traquer"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 166,
+      "percent": 0.55,
+      "keywords": [
+        "former médecins",
+        "former",
+        "médecins",
+        "médecins généralistes",
+        "généralistes",
+        "médecins médecins",
+        "médecins spécialistes",
+        "médecins installer",
+        "spécialistes médecins",
+        "davantage médecins"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 160,
+      "percent": 0.53,
+      "keywords": [
+        "hôpitaux",
+        "hôpital",
+        "hôpital public",
+        "hopitaux",
+        "public",
+        "donner moyens",
+        "moyens",
+        "publics",
+        "entreprise",
+        "hospitalier"
+      ]
+    },
+    {
+      "id": 12,
+      "count": 159,
+      "percent": 0.53,
+      "keywords": [
+        "temps",
+        "manque temps",
+        "attente",
+        "temps attente",
+        "minutes",
+        "temps patient",
+        "délais",
+        "consacrer",
+        "réduire temps",
+        "patient"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 159,
+      "percent": 0.53,
+      "keywords": [
+        "délais",
+        "temps",
+        "attente",
+        "temps attente",
+        "long",
+        "rendez",
+        "orl",
+        "longs",
+        "délais attente",
+        "manque temps"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 157,
+      "percent": 0.52,
+      "keywords": [
+        "politique",
+        "politiques",
+        "gouvernement",
+        "long terme",
+        "pouvoirs publics",
+        "pouvoirs",
+        "démocratie",
+        "citoyenne",
+        "terme",
+        "élus"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 152,
+      "percent": 0.51,
+      "keywords": [
+        "solidarité",
+        "solidaire",
+        "fraternité",
+        "solidarité nationale",
+        "système solidaire",
+        "individualisme",
+        "société",
+        "nationale",
+        "solidaires",
+        "esprit"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 151,
+      "percent": 0.5,
+      "keywords": [
+        "sante",
+        "medecins",
+        "etrangers",
+        "medecin",
+        "reduire",
+        "etre",
+        "medecine",
+        "saint",
+        "depenses",
+        "91"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 150,
+      "percent": 0.5,
+      "keywords": [
+        "ai",
+        "avais",
+        "suis",
+        "me",
+        "urgences",
+        "étais",
+        "me suis",
+        "heures",
+        "lendemain",
+        "moi"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 143,
+      "percent": 0.48,
+      "keywords": [
+        "spécialistes",
+        "rdv spécialiste",
+        "rdv spécialistes",
+        "spécialiste",
+        "rdv",
+        "prendre rdv",
+        "specialiste",
+        "spécialistes trouver",
+        "trouver spécialistes",
+        "specialistes"
+      ]
+    },
+    {
+      "id": 18,
+      "count": 141,
+      "percent": 0.47,
+      "keywords": [
+        "acteur santé",
+        "acteur",
+        "responsable",
+        "chacun",
+        "santé",
+        "problèmes santé",
+        "santé santé",
+        "vis",
+        "individuelle",
+        "problèmes"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 138,
+      "percent": 0.46,
+      "keywords": [
+        "pharmaceutiques",
+        "laboratoires",
+        "laboratoires pharmaceutiques",
+        "pharmaceutique",
+        "industrie",
+        "industrie pharmaceutique",
+        "big",
+        "lobbies",
+        "profits",
+        "nationaliser"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 138,
+      "percent": 0.46,
+      "keywords": [
+        "santé mentale",
+        "mentale",
+        "dépression",
+        "psychologiques",
+        "psychologique",
+        "mentales",
+        "psychiatre",
+        "santé physique",
+        "suivi psychologique",
+        "compte santé"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 134,
+      "percent": 0.45,
+      "keywords": [
+        "trouver médecin",
+        "difficulté trouver",
+        "difficulté",
+        "trouver médecins",
+        "trouver",
+        "difficultés trouver",
+        "médecin traitant",
+        "médecin",
+        "traitant",
+        "médecin généraliste"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 130,
+      "percent": 0.43,
+      "keywords": [
+        "manque moyens",
+        "moyens matériels",
+        "matériels",
+        "matériel",
+        "moyens",
+        "considération",
+        "manque considération",
+        "manque",
+        "revalorisation",
+        "renouvellement"
+      ]
+    },
+    {
+      "id": 23,
+      "count": 128,
+      "percent": 0.43,
+      "keywords": [
+        "générations",
+        "futures",
+        "générations futures",
+        "génération",
+        "espoir",
+        "avenir",
+        "vie",
+        "futur",
+        "courage",
+        "vivre"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 123,
+      "percent": 0.41,
+      "keywords": [
+        "cataracte",
+        "écrit",
+        "rdv",
+        "post",
+        "dessus",
+        "partum",
+        "post partum",
+        "hernie",
+        "difficulte",
+        "delai"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 122,
+      "percent": 0.41,
+      "keywords": [
+        "pollution",
+        "polluants",
+        "air",
+        "eau",
+        "air eau",
+        "entreprises",
+        "environnement",
+        "réduire",
+        "principe",
+        "pesticides"
+      ]
+    },
+    {
+      "id": 26,
+      "count": 119,
+      "percent": 0.4,
+      "keywords": [
+        "psychologue",
+        "psychiatre",
+        "psychiatrie",
+        "psychologues",
+        "psychiatrique",
+        "psychiatres",
+        "remboursé",
+        "psychologie",
+        "séances",
+        "suivi"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 115,
+      "percent": 0.38,
+      "keywords": [
+        "cardiologue",
+        "cardiologie",
+        "cardio",
+        "mois",
+        "dermatologue cardiologue",
+        "an",
+        "rdv",
+        "spécialiste",
+        "trouver",
+        "dermatologue"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 114,
+      "percent": 0.38,
+      "keywords": [
+        "abus",
+        "sanctionner",
+        "lutter abus",
+        "arrêts",
+        "limiter abus",
+        "arrets",
+        "abusifs",
+        "arrêts maladies",
+        "cartes",
+        "vitales"
+      ]
+    },
+    {
+      "id": 29,
+      "count": 112,
+      "percent": 0.37,
+      "keywords": [
+        "carte",
+        "carte vitale",
+        "fraude",
+        "vitale",
+        "cartes",
+        "cartes vitales",
+        "vitales",
+        "fraudes",
+        "lutter fraude",
+        "lutter"
+      ]
+    },
+    {
+      "id": 30,
+      "count": 111,
+      "percent": 0.37,
+      "keywords": [
+        "manque médecins",
+        "manque médecin",
+        "manque",
+        "médecins",
+        "lyon",
+        "médecins spécialistes",
+        "médecins généralistes",
+        "médecins manque",
+        "pénurie",
+        "spécialistes"
+      ]
+    },
+    {
+      "id": 31,
+      "count": 111,
+      "percent": 0.37,
+      "keywords": [
+        "tabac",
+        "alcool",
+        "drogue",
+        "drogues",
+        "addictions",
+        "tabac alcool",
+        "alcool tabac",
+        "tabagisme",
+        "addiction",
+        "comportements"
+      ]
+    },
+    {
+      "id": 32,
+      "count": 110,
+      "percent": 0.37,
+      "keywords": [
+        "accès soins",
+        "soins qualité",
+        "accès",
+        "soins",
+        "qualité",
+        "soins chacun",
+        "chacun puisse",
+        "puisse",
+        "accéder soins",
+        "soins accès"
+      ]
+    },
+    {
+      "id": 33,
+      "count": 108,
+      "percent": 0.36,
+      "keywords": [
+        "formation",
+        "étudiants",
+        "étudiants médecine",
+        "jeunes médecins",
+        "formation médecins",
+        "jeunes",
+        "médecine",
+        "formations",
+        "professions médicales",
+        "aider jeunes"
+      ]
+    },
+    {
+      "id": 34,
+      "count": 107,
+      "percent": 0.36,
+      "keywords": [
+        "système actuel",
+        "actuel",
+        "système perdure",
+        "système",
+        "perdure",
+        "conserver système",
+        "préserver système",
+        "conserver",
+        "préserver",
+        "système qu"
+      ]
+    },
+    {
+      "id": 36,
+      "count": 104,
+      "percent": 0.35,
+      "keywords": [
+        "enfants",
+        "parents",
+        "enfance",
+        "enfants puissent",
+        "enfant",
+        "puissent",
+        "petits enfants",
+        "enfants petits",
+        "demain",
+        "petits"
+      ]
+    },
+    {
+      "id": 35,
+      "count": 104,
+      "percent": 0.35,
+      "keywords": [
+        "abus",
+        "violence",
+        "abusifs",
+        "violences",
+        "contrôler",
+        "punir",
+        "sanctionner",
+        "maltraitance",
+        "contrôle abus",
+        "harcèlement"
+      ]
+    },
+    {
+      "id": 37,
+      "count": 104,
+      "percent": 0.35,
+      "keywords": [
+        "alimentation",
+        "aliments",
+        "saine",
+        "alimentation saine",
+        "transformés",
+        "produits",
+        "alimentaire",
+        "bio",
+        "manger",
+        "sains"
+      ]
+    },
+    {
+      "id": 38,
+      "count": 103,
+      "percent": 0.34,
+      "keywords": [
+        "patient",
+        "responsabiliser patients",
+        "responsabiliser",
+        "patients",
+        "client",
+        "responsabilisation",
+        "cœur",
+        "charge patients",
+        "cœur système",
+        "ch"
+      ]
+    },
+    {
+      "id": 39,
+      "count": 102,
+      "percent": 0.34,
+      "keywords": [
+        "déserts",
+        "déserts médicaux",
+        "désert",
+        "médicaux",
+        "désert médical",
+        "installer",
+        "obliger",
+        "obliger médecins",
+        "jeunes médecins",
+        "médical"
+      ]
+    },
+    {
+      "id": 41,
+      "count": 101,
+      "percent": 0.34,
+      "keywords": [
+        "sport",
+        "pratique",
+        "sportive",
+        "sportives",
+        "sports",
+        "salles",
+        "promouvoir",
+        "école",
+        "activité",
+        "inciter"
+      ]
+    },
+    {
+      "id": 40,
+      "count": 101,
+      "percent": 0.34,
+      "keywords": [
+        "remboursement",
+        "remboursements",
+        "mutuelle",
+        "rembourser",
+        "cotisations",
+        "payer",
+        "taux",
+        "baisse",
+        "déterminer",
+        "rembourse"
+      ]
+    },
+    {
+      "id": 42,
+      "count": 100,
+      "percent": 0.33,
+      "keywords": [
+        "prévention",
+        "prévention santé",
+        "santé prévention",
+        "promotion santé",
+        "promotion",
+        "prévention soins",
+        "santé mettre",
+        "favoriser prévention",
+        "investir prévention",
+        "prevention"
+      ]
+    },
+    {
+      "id": 43,
+      "count": 99,
+      "percent": 0.33,
+      "keywords": [
+        "handicap",
+        "situation handicap",
+        "personnes situation",
+        "situation",
+        "handicapés",
+        "perte autonomie",
+        "personnes",
+        "autonomie",
+        "perte",
+        "accompagnement personnes"
+      ]
+    },
+    {
+      "id": 44,
+      "count": 97,
+      "percent": 0.32,
+      "keywords": [
+        "dépenses",
+        "dépenses inutiles",
+        "achat",
+        "maîtriser dépenses",
+        "inutiles",
+        "maîtriser",
+        "gérer dépenses",
+        "rationaliser",
+        "baisse",
+        "mieux gérer"
+      ]
+    },
+    {
+      "id": 45,
+      "count": 95,
+      "percent": 0.32,
+      "keywords": [
+        "système santé",
+        "santé perdure",
+        "perdure",
+        "garder",
+        "système",
+        "conserver système",
+        "santé système",
+        "garder système",
+        "santé actuel",
+        "maintenir système"
+      ]
+    },
+    {
+      "id": 46,
+      "count": 92,
+      "percent": 0.31,
+      "keywords": [
+        "patients",
+        "exigences",
+        "certains patients",
+        "patient",
+        "patients patients",
+        "mauvaise prise",
+        "charge patients",
+        "orientation",
+        "incivilités",
+        "rendez non"
+      ]
+    },
+    {
+      "id": 47,
+      "count": 91,
+      "percent": 0.3,
+      "keywords": [
+        "libéraux",
+        "libérale",
+        "médecins libéraux",
+        "libéral",
+        "infirmières",
+        "médecine",
+        "désengorger urgences",
+        "désengorger",
+        "infirmiers",
+        "installation"
+      ]
+    },
+    {
+      "id": 48,
+      "count": 89,
+      "percent": 0.3,
+      "keywords": [
+        "retraites",
+        "retraite",
+        "retraités",
+        "pensions",
+        "fonds",
+        "maisons retraite",
+        "cotisations",
+        "contrat",
+        "ans",
+        "ans ai"
+      ]
+    },
+    {
+      "id": 49,
+      "count": 89,
+      "percent": 0.3,
+      "keywords": [
+        "douleurs",
+        "douleur",
+        "fracture",
+        "avais",
+        "ai",
+        "traitement",
+        "me",
+        "endométriose",
+        "ans",
+        "diagnostic"
+      ]
+    }
+  ]
+}

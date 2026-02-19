@@ -1,0 +1,35 @@
+{
+  "total": 133642,
+  "by_tonality": {
+    "indignation": 5896,
+    "constructif": 46274,
+    "revendicatif": 64962,
+    "factuel": 15759,
+    "témoignage vécu": 688,
+    "indéterminé": 53,
+    "impossible à analyser - verbatim absent": 1,
+    "hors_sujet": 1,
+    "impossible à analyser": 2,
+    "indéterminé - phrase incomplète": 1,
+    "indéterminé - verbatim incomplet": 2,
+    "indéterminable": 1,
+    "conservateur": 1,
+    "indéterminé - verbatim non classable": 1
+  },
+  "by_tonality_pct": {
+    "indignation": 4.4,
+    "constructif": 34.6,
+    "revendicatif": 48.6,
+    "factuel": 11.8,
+    "témoignage vécu": 0.5,
+    "indéterminé": 0.0,
+    "impossible à analyser - verbatim absent": 0.0,
+    "hors_sujet": 0.0,
+    "impossible à analyser": 0.0,
+    "indéterminé - phrase incomplète": 0.0,
+    "indéterminé - verbatim incomplet": 0.0,
+    "indéterminable": 0.0,
+    "conservateur": 0.0,
+    "indéterminé - verbatim non classable": 0.0
+  }
+}

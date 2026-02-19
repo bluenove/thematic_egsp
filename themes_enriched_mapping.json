@@ -1,0 +1,1909 @@
+{
+  "description": "Mapping enrichi: thème → questions → context_ids → analysis_ids",
+  "source_html": "MCP_Fiches_thématiques.htm",
+  "source_referentiel": "referentiel_mutualite.json",
+  "source_db": "pg-mt",
+  "question_to_contexts": {
+    "14": {
+      "text": "Où vous vous êtes senti pleinement soutenu...",
+      "context_ids": [
+        361
+      ],
+      "public": "citoyens"
+    },
+    "16": {
+      "text": "Où vous avez rencontré des difficultés...",
+      "context_ids": [
+        362
+      ],
+      "public": "citoyens"
+    },
+    "19": {
+      "text": "Pourquoi ? (attaché protection sociale - citoyens)",
+      "context_ids": [
+        365
+      ],
+      "public": "citoyens"
+    },
+    "20": {
+      "text": "Pourquoi ? (non attaché - citoyens)",
+      "context_ids": [
+        366
+      ],
+      "public": "citoyens"
+    },
+    "23": {
+      "text": "Autre - Précisez (priorités citoyens)",
+      "context_ids": [
+        369
+      ],
+      "public": "citoyens"
+    },
+    "40": {
+      "text": "Pourquoi ? (attaché modèle - pros)",
+      "context_ids": [
+        402
+      ],
+      "public": "professionnels"
+    },
+    "41": {
+      "text": "Pourquoi ? (non attaché - pros)",
+      "context_ids": [
+        403
+      ],
+      "public": "professionnels"
+    },
+    "44": {
+      "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+      "context_ids": [
+        393
+      ],
+      "public": "citoyens"
+    },
+    "45": {
+      "text": "Selon vous, que faudrait-il faire pour mieux prendre soin de la santé mentale ?",
+      "context_ids": [
+        394
+      ],
+      "public": "citoyens"
+    },
+    "46": {
+      "text": "Vos idées (citoyens)",
+      "context_ids": [
+        396
+      ],
+      "public": "citoyens"
+    },
+    "47": {
+      "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+      "context_ids": [
+        397
+      ],
+      "public": "citoyens"
+    },
+    "51": {
+      "text": "Pourquoi ? (perte autonomie préparé - citoyens)",
+      "context_ids": [
+        389
+      ],
+      "public": "citoyens"
+    },
+    "52": {
+      "text": "Pourquoi ? (perte autonomie non préparé - citoyens)",
+      "context_ids": [
+        390
+      ],
+      "public": "citoyens"
+    },
+    "53": {
+      "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+      "context_ids": [
+        404
+      ],
+      "public": "professionnels"
+    },
+    "55": {
+      "text": "Autre - Précisez (priorités pros)",
+      "context_ids": [
+        406
+      ],
+      "public": "professionnels"
+    },
+    "57": {
+      "text": "Pourquoi ? (rémunérations conventionnelles non adaptées)",
+      "context_ids": [
+        408
+      ],
+      "public": "professionnels"
+    },
+    "58": {
+      "text": "Pourquoi ? (rémunérations conventionnelles adaptées)",
+      "context_ids": [
+        409
+      ],
+      "public": "professionnels"
+    },
+    "60": {
+      "text": "Pourquoi ? (rémunération non adaptée)",
+      "context_ids": [
+        411
+      ],
+      "public": "professionnels"
+    },
+    "61": {
+      "text": "Pourquoi ? (rémunération adaptée)",
+      "context_ids": [
+        412
+      ],
+      "public": "professionnels"
+    },
+    "74": {
+      "text": "Autre - Précisez (permanence soins pros)",
+      "context_ids": [
+        429
+      ],
+      "public": "professionnels"
+    },
+    "76": {
+      "text": "Autre - Précisez (réduire médicaments)",
+      "context_ids": [
+        427
+      ],
+      "public": "professionnels"
+    },
+    "80": {
+      "text": "Autre - Précisez (vieillissement/accompagnement)",
+      "context_ids": [
+        434
+      ],
+      "public": "professionnels"
+    },
+    "83": {
+      "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+      "context_ids": [
+        437
+      ],
+      "public": "professionnels"
+    },
+    "84": {
+      "text": "Vos idées (professionnels)",
+      "context_ids": [
+        439
+      ],
+      "public": "professionnels"
+    },
+    "85": {
+      "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+      "context_ids": [
+        440
+      ],
+      "public": "professionnels"
+    }
+  },
+  "analysis_by_context_id": {
+    "429": [
+      409
+    ],
+    "365": [
+      436
+    ],
+    "402": [
+      436
+    ],
+    "389": [
+      369
+    ],
+    "427": [
+      407
+    ],
+    "393": [
+      373
+    ],
+    "366": [
+      435
+    ],
+    "403": [
+      435
+    ],
+    "394": [
+      374
+    ],
+    "440": [
+      420,
+      439
+    ],
+    "396": [
+      437
+    ],
+    "439": [
+      437
+    ],
+    "390": [
+      370
+    ],
+    "397": [
+      439
+    ],
+    "404": [
+      384
+    ],
+    "412": [
+      392
+    ],
+    "454": [
+      434
+    ],
+    "408": [
+      388
+    ],
+    "362": [
+      342
+    ],
+    "409": [
+      389
+    ],
+    "437": [
+      417
+    ],
+    "361": [
+      341
+    ],
+    "434": [
+      414
+    ],
+    "411": [
+      391
+    ],
+    "369": [
+      438
+    ],
+    "406": [
+      438
+    ]
+  },
+  "themes": {
+    "1_prevention": {
+      "name": "Prévention",
+      "questions": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 45,
+          "text": "Selon vous, que faudrait-il faire pour mieux prendre soin de la santé mentale ?",
+          "public": "citoyens",
+          "context_ids": [
+            394
+          ],
+          "analysis_ids": [
+            374
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        }
+      ],
+      "all_context_ids": [
+        393,
+        394,
+        396,
+        437,
+        439
+      ],
+      "all_analysis_ids": [
+        373,
+        374,
+        417,
+        437
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 45,
+          "text": "Selon vous, que faudrait-il faire pour mieux prendre soin de la santé mentale ?",
+          "public": "citoyens",
+          "context_ids": [
+            394
+          ],
+          "analysis_ids": [
+            374
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        }
+      ]
+    },
+    "2_risques_prevoyance": {
+      "name": "Risques santé, prévoyance, perte d'autonomie",
+      "questions": [
+        {
+          "q_num": 40,
+          "text": "Pourquoi ? (attaché modèle - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            402
+          ],
+          "analysis_ids": [
+            436
+          ]
+        },
+        {
+          "q_num": 41,
+          "text": "Pourquoi ? (non attaché - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            403
+          ],
+          "analysis_ids": [
+            435
+          ]
+        },
+        {
+          "q_num": 80,
+          "text": "Autre - Précisez (vieillissement/accompagnement)",
+          "public": "professionnels",
+          "context_ids": [
+            434
+          ],
+          "analysis_ids": [
+            414
+          ]
+        }
+      ],
+      "all_context_ids": [
+        402,
+        403,
+        434
+      ],
+      "all_analysis_ids": [
+        414,
+        435,
+        436
+      ],
+      "questions_citoyens": [],
+      "questions_professionnels": [
+        {
+          "q_num": 40,
+          "text": "Pourquoi ? (attaché modèle - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            402
+          ],
+          "analysis_ids": [
+            436
+          ]
+        },
+        {
+          "q_num": 41,
+          "text": "Pourquoi ? (non attaché - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            403
+          ],
+          "analysis_ids": [
+            435
+          ]
+        },
+        {
+          "q_num": 80,
+          "text": "Autre - Précisez (vieillissement/accompagnement)",
+          "public": "professionnels",
+          "context_ids": [
+            434
+          ],
+          "analysis_ids": [
+            414
+          ]
+        }
+      ]
+    },
+    "3_acces_soins": {
+      "name": "Accès aux soins et accompagnement à tous les âges de la vie",
+      "questions": [
+        {
+          "q_num": 14,
+          "text": "Où vous vous êtes senti pleinement soutenu...",
+          "public": "citoyens",
+          "context_ids": [
+            361
+          ],
+          "analysis_ids": [
+            341
+          ]
+        },
+        {
+          "q_num": 16,
+          "text": "Où vous avez rencontré des difficultés...",
+          "public": "citoyens",
+          "context_ids": [
+            362
+          ],
+          "analysis_ids": [
+            342
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ],
+      "all_context_ids": [
+        361,
+        362,
+        396,
+        397,
+        439,
+        440
+      ],
+      "all_analysis_ids": [
+        341,
+        342,
+        420,
+        437,
+        439
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 14,
+          "text": "Où vous vous êtes senti pleinement soutenu...",
+          "public": "citoyens",
+          "context_ids": [
+            361
+          ],
+          "analysis_ids": [
+            341
+          ]
+        },
+        {
+          "q_num": 16,
+          "text": "Où vous avez rencontré des difficultés...",
+          "public": "citoyens",
+          "context_ids": [
+            362
+          ],
+          "analysis_ids": [
+            342
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ]
+    },
+    "4_handicap": {
+      "name": "Handicap",
+      "questions": [
+        {
+          "q_num": 40,
+          "text": "Pourquoi ? (attaché modèle - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            402
+          ],
+          "analysis_ids": [
+            436
+          ]
+        },
+        {
+          "q_num": 41,
+          "text": "Pourquoi ? (non attaché - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            403
+          ],
+          "analysis_ids": [
+            435
+          ]
+        },
+        {
+          "q_num": 80,
+          "text": "Autre - Précisez (vieillissement/accompagnement)",
+          "public": "professionnels",
+          "context_ids": [
+            434
+          ],
+          "analysis_ids": [
+            414
+          ]
+        }
+      ],
+      "all_context_ids": [
+        402,
+        403,
+        434
+      ],
+      "all_analysis_ids": [
+        414,
+        435,
+        436
+      ],
+      "questions_citoyens": [],
+      "questions_professionnels": [
+        {
+          "q_num": 40,
+          "text": "Pourquoi ? (attaché modèle - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            402
+          ],
+          "analysis_ids": [
+            436
+          ]
+        },
+        {
+          "q_num": 41,
+          "text": "Pourquoi ? (non attaché - pros)",
+          "public": "professionnels",
+          "context_ids": [
+            403
+          ],
+          "analysis_ids": [
+            435
+          ]
+        },
+        {
+          "q_num": 80,
+          "text": "Autre - Précisez (vieillissement/accompagnement)",
+          "public": "professionnels",
+          "context_ids": [
+            434
+          ],
+          "analysis_ids": [
+            414
+          ]
+        }
+      ]
+    },
+    "5_sante_travail": {
+      "name": "Santé au travail",
+      "questions": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 45,
+          "text": "Selon vous, que faudrait-il faire pour mieux prendre soin de la santé mentale ?",
+          "public": "citoyens",
+          "context_ids": [
+            394
+          ],
+          "analysis_ids": [
+            374
+          ]
+        },
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        }
+      ],
+      "all_context_ids": [
+        393,
+        394,
+        404,
+        437
+      ],
+      "all_analysis_ids": [
+        373,
+        374,
+        384,
+        417
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 45,
+          "text": "Selon vous, que faudrait-il faire pour mieux prendre soin de la santé mentale ?",
+          "public": "citoyens",
+          "context_ids": [
+            394
+          ],
+          "analysis_ids": [
+            374
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        }
+      ]
+    },
+    "6_innovation": {
+      "name": "Innovation",
+      "questions": [
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        }
+      ],
+      "all_context_ids": [
+        396,
+        439
+      ],
+      "all_analysis_ids": [
+        437
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        }
+      ]
+    },
+    "7_efficience": {
+      "name": "Efficience",
+      "questions": [
+        {
+          "q_num": 23,
+          "text": "Autre - Précisez (priorités citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            369
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        },
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 55,
+          "text": "Autre - Précisez (priorités pros)",
+          "public": "professionnels",
+          "context_ids": [
+            406
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 74,
+          "text": "Autre - Précisez (permanence soins pros)",
+          "public": "professionnels",
+          "context_ids": [
+            429
+          ],
+          "analysis_ids": [
+            409
+          ]
+        },
+        {
+          "q_num": 76,
+          "text": "Autre - Précisez (réduire médicaments)",
+          "public": "professionnels",
+          "context_ids": [
+            427
+          ],
+          "analysis_ids": [
+            407
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ],
+      "all_context_ids": [
+        369,
+        396,
+        397,
+        404,
+        406,
+        427,
+        429,
+        439,
+        440
+      ],
+      "all_analysis_ids": [
+        384,
+        407,
+        409,
+        420,
+        437,
+        438,
+        439
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 23,
+          "text": "Autre - Précisez (priorités citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            369
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 55,
+          "text": "Autre - Précisez (priorités pros)",
+          "public": "professionnels",
+          "context_ids": [
+            406
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 74,
+          "text": "Autre - Précisez (permanence soins pros)",
+          "public": "professionnels",
+          "context_ids": [
+            429
+          ],
+          "analysis_ids": [
+            409
+          ]
+        },
+        {
+          "q_num": 76,
+          "text": "Autre - Précisez (réduire médicaments)",
+          "public": "professionnels",
+          "context_ids": [
+            427
+          ],
+          "analysis_ids": [
+            407
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ]
+    },
+    "8_gouvernance": {
+      "name": "Gouvernance, organisation, coordination",
+      "questions": [
+        {
+          "q_num": 23,
+          "text": "Autre - Précisez (priorités citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            369
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        },
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 55,
+          "text": "Autre - Précisez (priorités pros)",
+          "public": "professionnels",
+          "context_ids": [
+            406
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ],
+      "all_context_ids": [
+        369,
+        396,
+        397,
+        404,
+        406,
+        439,
+        440
+      ],
+      "all_analysis_ids": [
+        384,
+        420,
+        437,
+        438,
+        439
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 23,
+          "text": "Autre - Précisez (priorités citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            369
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 55,
+          "text": "Autre - Précisez (priorités pros)",
+          "public": "professionnels",
+          "context_ids": [
+            406
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ]
+    },
+    "9_financement": {
+      "name": "Financement et épargne : coûts, dépenses / recettes",
+      "questions": [
+        {
+          "q_num": 16,
+          "text": "Où vous avez rencontré des difficultés...",
+          "public": "citoyens",
+          "context_ids": [
+            362
+          ],
+          "analysis_ids": [
+            342
+          ]
+        },
+        {
+          "q_num": 19,
+          "text": "Pourquoi ? (attaché protection sociale - citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            365
+          ],
+          "analysis_ids": [
+            436
+          ]
+        },
+        {
+          "q_num": 23,
+          "text": "Autre - Précisez (priorités citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            369
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        },
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ],
+      "all_context_ids": [
+        362,
+        365,
+        369,
+        396,
+        397,
+        404,
+        439,
+        440
+      ],
+      "all_analysis_ids": [
+        342,
+        384,
+        420,
+        436,
+        437,
+        438,
+        439
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 16,
+          "text": "Où vous avez rencontré des difficultés...",
+          "public": "citoyens",
+          "context_ids": [
+            362
+          ],
+          "analysis_ids": [
+            342
+          ]
+        },
+        {
+          "q_num": 19,
+          "text": "Pourquoi ? (attaché protection sociale - citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            365
+          ],
+          "analysis_ids": [
+            436
+          ]
+        },
+        {
+          "q_num": 23,
+          "text": "Autre - Précisez (priorités citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            369
+          ],
+          "analysis_ids": [
+            438
+          ]
+        },
+        {
+          "q_num": 46,
+          "text": "Vos idées (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            396
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 84,
+          "text": "Vos idées (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            439
+          ],
+          "analysis_ids": [
+            437
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ]
+    },
+    "10_sante_mentale": {
+      "name": "Santé mentale",
+      "questions": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 45,
+          "text": "Selon vous, que faudrait-il faire pour mieux prendre soin de la santé mentale ?",
+          "public": "citoyens",
+          "context_ids": [
+            394
+          ],
+          "analysis_ids": [
+            374
+          ]
+        },
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        }
+      ],
+      "all_context_ids": [
+        393,
+        394,
+        437
+      ],
+      "all_analysis_ids": [
+        373,
+        374,
+        417
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 45,
+          "text": "Selon vous, que faudrait-il faire pour mieux prendre soin de la santé mentale ?",
+          "public": "citoyens",
+          "context_ids": [
+            394
+          ],
+          "analysis_ids": [
+            374
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        }
+      ]
+    },
+    "11_environnement": {
+      "name": "Santé et environnement",
+      "questions": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        },
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ],
+      "all_context_ids": [
+        393,
+        397,
+        437,
+        440
+      ],
+      "all_analysis_ids": [
+        373,
+        417,
+        420,
+        439
+      ],
+      "questions_citoyens": [
+        {
+          "q_num": 44,
+          "text": "Si vous vouliez changer certaines habitudes pour protéger votre santé...",
+          "public": "citoyens",
+          "context_ids": [
+            393
+          ],
+          "analysis_ids": [
+            373
+          ]
+        },
+        {
+          "q_num": 47,
+          "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+          "public": "citoyens",
+          "context_ids": [
+            397
+          ],
+          "analysis_ids": [
+            439
+          ]
+        }
+      ],
+      "questions_professionnels": [
+        {
+          "q_num": 83,
+          "text": "Quelles sont les actions pour renforcer la prévention auprès de vos patients ?",
+          "public": "professionnels",
+          "context_ids": [
+            437
+          ],
+          "analysis_ids": [
+            417
+          ]
+        },
+        {
+          "q_num": 85,
+          "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+          "public": "professionnels",
+          "context_ids": [
+            440
+          ],
+          "analysis_ids": [
+            420,
+            439
+          ]
+        }
+      ]
+    },
+    "12_conditions_travail_pros": {
+      "name": "Conditions de travail et valorisation des professionnels",
+      "questions": [
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 57,
+          "text": "Pourquoi ? (rémunérations conventionnelles non adaptées)",
+          "public": "professionnels",
+          "context_ids": [
+            408
+          ],
+          "analysis_ids": [
+            388
+          ]
+        },
+        {
+          "q_num": 58,
+          "text": "Pourquoi ? (rémunérations conventionnelles adaptées)",
+          "public": "professionnels",
+          "context_ids": [
+            409
+          ],
+          "analysis_ids": [
+            389
+          ]
+        },
+        {
+          "q_num": 60,
+          "text": "Pourquoi ? (rémunération non adaptée)",
+          "public": "professionnels",
+          "context_ids": [
+            411
+          ],
+          "analysis_ids": [
+            391
+          ]
+        },
+        {
+          "q_num": 61,
+          "text": "Pourquoi ? (rémunération adaptée)",
+          "public": "professionnels",
+          "context_ids": [
+            412
+          ],
+          "analysis_ids": [
+            392
+          ]
+        },
+        {
+          "q_num": 74,
+          "text": "Autre - Précisez (permanence soins pros)",
+          "public": "professionnels",
+          "context_ids": [
+            429
+          ],
+          "analysis_ids": [
+            409
+          ]
+        },
+        {
+          "q_num": 76,
+          "text": "Autre - Précisez (réduire médicaments)",
+          "public": "professionnels",
+          "context_ids": [
+            427
+          ],
+          "analysis_ids": [
+            407
+          ]
+        },
+        {
+          "q_num": 80,
+          "text": "Autre - Précisez (vieillissement/accompagnement)",
+          "public": "professionnels",
+          "context_ids": [
+            434
+          ],
+          "analysis_ids": [
+            414
+          ]
+        }
+      ],
+      "all_context_ids": [
+        404,
+        408,
+        409,
+        411,
+        412,
+        427,
+        429,
+        434
+      ],
+      "all_analysis_ids": [
+        384,
+        388,
+        389,
+        391,
+        392,
+        407,
+        409,
+        414
+      ],
+      "questions_citoyens": [],
+      "questions_professionnels": [
+        {
+          "q_num": 53,
+          "text": "Quelles sont les 3 principales difficultés dans l'exercice de votre métier ?",
+          "public": "professionnels",
+          "context_ids": [
+            404
+          ],
+          "analysis_ids": [
+            384
+          ]
+        },
+        {
+          "q_num": 57,
+          "text": "Pourquoi ? (rémunérations conventionnelles non adaptées)",
+          "public": "professionnels",
+          "context_ids": [
+            408
+          ],
+          "analysis_ids": [
+            388
+          ]
+        },
+        {
+          "q_num": 58,
+          "text": "Pourquoi ? (rémunérations conventionnelles adaptées)",
+          "public": "professionnels",
+          "context_ids": [
+            409
+          ],
+          "analysis_ids": [
+            389
+          ]
+        },
+        {
+          "q_num": 60,
+          "text": "Pourquoi ? (rémunération non adaptée)",
+          "public": "professionnels",
+          "context_ids": [
+            411
+          ],
+          "analysis_ids": [
+            391
+          ]
+        },
+        {
+          "q_num": 61,
+          "text": "Pourquoi ? (rémunération adaptée)",
+          "public": "professionnels",
+          "context_ids": [
+            412
+          ],
+          "analysis_ids": [
+            392
+          ]
+        },
+        {
+          "q_num": 74,
+          "text": "Autre - Précisez (permanence soins pros)",
+          "public": "professionnels",
+          "context_ids": [
+            429
+          ],
+          "analysis_ids": [
+            409
+          ]
+        },
+        {
+          "q_num": 76,
+          "text": "Autre - Précisez (réduire médicaments)",
+          "public": "professionnels",
+          "context_ids": [
+            427
+          ],
+          "analysis_ids": [
+            407
+          ]
+        },
+        {
+          "q_num": 80,
+          "text": "Autre - Précisez (vieillissement/accompagnement)",
+          "public": "professionnels",
+          "context_ids": [
+            434
+          ],
+          "analysis_ids": [
+            414
+          ]
+        }
+      ]
+    }
+  }
+}

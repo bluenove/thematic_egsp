@@ -1,0 +1,156 @@
+{
+  "theme": "efficience",
+  "total_verbatims": 135132,
+  "tfidf_results": [
+    {
+      "term": "manque",
+      "score": 3084.3726,
+      "count": 6407,
+      "df": 6067
+    },
+    {
+      "term": "prévention",
+      "score": 2777.5047,
+      "count": 5220,
+      "df": 5017
+    },
+    {
+      "term": "santé",
+      "score": 2724.8413,
+      "count": 24981,
+      "df": 22764
+    },
+    {
+      "term": "médecins",
+      "score": 1931.1581,
+      "count": 7629,
+      "df": 7155
+    },
+    {
+      "term": "soins",
+      "score": 1898.2674,
+      "count": 10399,
+      "df": 9771
+    },
+    {
+      "term": "système",
+      "score": 1626.6097,
+      "count": 11178,
+      "df": 10526
+    },
+    {
+      "term": "moyens",
+      "score": 1388.0221,
+      "count": 3302,
+      "df": 3230
+    },
+    {
+      "term": "accès",
+      "score": 1371.9145,
+      "count": 4759,
+      "df": 4643
+    },
+    {
+      "term": "professionnels",
+      "score": 1315.3439,
+      "count": 5450,
+      "df": 5292
+    },
+    {
+      "term": "patients",
+      "score": 1282.5938,
+      "count": 5483,
+      "df": 5283
+    },
+    {
+      "term": "reconnaissance",
+      "score": 1268.685,
+      "count": 1542,
+      "df": 1534
+    },
+    {
+      "term": "solidarité",
+      "score": 1267.9481,
+      "count": 1473,
+      "df": 1460
+    },
+    {
+      "term": "administratif",
+      "score": 1256.3527,
+      "count": 1154,
+      "df": 1140
+    },
+    {
+      "term": "charge",
+      "score": 1237.7104,
+      "count": 6661,
+      "df": 6354
+    },
+    {
+      "term": "travail",
+      "score": 1167.0998,
+      "count": 4159,
+      "df": 3884
+    },
+    {
+      "term": "personnel",
+      "score": 1135.67,
+      "count": 2377,
+      "df": 2285
+    },
+    {
+      "term": "soignants",
+      "score": 1105.3396,
+      "count": 3111,
+      "df": 3002
+    },
+    {
+      "term": "sociale",
+      "score": 1070.8816,
+      "count": 6124,
+      "df": 5824
+    },
+    {
+      "term": "temps",
+      "score": 1048.0215,
+      "count": 3093,
+      "df": 2906
+    },
+    {
+      "term": "mieux",
+      "score": 967.397,
+      "count": 4243,
+      "df": 4058
+    },
+    {
+      "term": "lutter",
+      "score": 940.1153,
+      "count": 1945,
+      "df": 1927
+    },
+    {
+      "term": "supprimer",
+      "score": 933.5274,
+      "count": 2343,
+      "df": 2304
+    },
+    {
+      "term": "prise",
+      "score": 916.7927,
+      "count": 4843,
+      "df": 4712
+    },
+    {
+      "term": "notre",
+      "score": 862.8747,
+      "count": 5396,
+      "df": 4989
+    },
+    {
+      "term": "système santé",
+      "score": 860.6026,
+      "count": 4819,
+      "df": 4734
+    }
+  ]
+}

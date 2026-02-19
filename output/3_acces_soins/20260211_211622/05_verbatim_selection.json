@@ -1,0 +1,86 @@
+{
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "params": {
+    "mmr_lambda": 0.6,
+    "n_candidates": 50,
+    "n_select": 5,
+    "min_length": 50,
+    "max_length": 500
+  },
+  "selected_verbatims": {
+    "citoyens": [
+      {
+        "id": "1596186",
+        "value_text": "Qu'on arrive à trouver l'équilibre dans notre système de santé, permettant une santé accessible mais pas aux dépens des soignants",
+        "context_id": "397",
+        "similarity_to_centroid": 0.829,
+        "length": 129
+      },
+      {
+        "id": "1650499",
+        "value_text": "Embaucher urgemment des médecins étrangers compétents (et les payer correctement !), en attendant d'avoir de nouveau des médecins locaux !!!",
+        "context_id": "396",
+        "similarity_to_centroid": 0.627,
+        "length": 140
+      },
+      {
+        "id": "1109420",
+        "value_text": "Rendre plus accessible les complémentaire santé sont devenus trop chères",
+        "context_id": "396",
+        "similarity_to_centroid": 0.6827,
+        "length": 72
+      },
+      {
+        "id": "590399",
+        "value_text": "Mieux rembourser les médecines alternatives et complémentaires.",
+        "context_id": "396",
+        "similarity_to_centroid": 0.7146,
+        "length": 63
+      },
+      {
+        "id": "872157",
+        "value_text": "Simplifier l'accès aux études de santé pour diminuer le recours aux soignants étrangers, obliger les jeunes diplômés à s'installer dans les déserts médicaux.",
+        "context_id": "396",
+        "similarity_to_centroid": 0.6911,
+        "length": 157
+      }
+    ],
+    "professionnels": [
+      {
+        "id": "1850282",
+        "value_text": "Privilégier l'accès aux soins plutôt que le rendement économique",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8,
+        "length": 64
+      },
+      {
+        "id": "1608865",
+        "value_text": "Adapter la formation des professionnels de santé pour que le système produise les professionnels dont le pays a besoin",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7683,
+        "length": 118
+      },
+      {
+        "id": "2709173",
+        "value_text": "Un système de santé avec plus de moyens et réellement accessible à tous et toutes",
+        "context_id": "440",
+        "similarity_to_centroid": 0.7665,
+        "length": 81
+      },
+      {
+        "id": "51257",
+        "value_text": "écouter les acteurs du soin notamment médecin plutôt que les mutuelles aux velléités politiques pécuniaires",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7331,
+        "length": 107
+      },
+      {
+        "id": "2746577",
+        "value_text": "Redonner l'envie de soigner, d'accompagner, de soutenir le patient dans de bonnes conditions.",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7436,
+        "length": 93
+      }
+    ]
+  }
+}

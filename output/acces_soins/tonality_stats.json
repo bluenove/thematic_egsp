@@ -1,0 +1,23 @@
+{
+  "total": 64225,
+  "by_tonality": {
+    "factuel": 38605,
+    "témoignage vécu": 8235,
+    "satisfaction": 4431,
+    "revendicatif": 4655,
+    "constructif": 215,
+    "inquiétude": 767,
+    "indignation": 7055,
+    "pragmatique": 262
+  },
+  "by_tonality_pct": {
+    "factuel": 60.1,
+    "témoignage vécu": 12.8,
+    "indignation": 11.0,
+    "revendicatif": 7.2,
+    "satisfaction": 6.9,
+    "inquiétude": 1.2,
+    "pragmatique": 0.4,
+    "constructif": 0.3
+  }
+}

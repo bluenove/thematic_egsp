@@ -1,0 +1,126 @@
+{
+  "citoyens": [
+    {
+      "id": 893102,
+      "text": "Plus aucun acte médical sans reste à charge. Même modéré ou très modéré, chaque acte ou médicament doit avoir un coût, être vraiment perçu par l’assuré comme un service payant auquel il faut prêter attention et ne pas être un libre service gratuit. La santé est de l’avis de tous un bien précieux, il est normal que chacun contribue même modestement au maintien du système de santé.",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 2545202,
+      "text": "Alléger les démarches administratives pour les professionnels de santé",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 1388745,
+      "text": "Arrêter le gaspillage de l’argent public (on donne trop à l’Europe et aux étrangers)",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 2856922,
+      "text": "L'excès de précautions finit par se retourner contre les patients",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 2564116,
+      "text": "Tirer vers le haut le niveau de vie des plus défavoriser pour permettre à tout le monde de mener une vie saine.",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 2379353,
+      "text": "Ça ne me dérangerait pas de devoir payer certains médicaments pour des petites maladies, bien sûr pas pour des maladies graves.",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 1000197,
+      "text": "Avant tout il faut s'occupé sérieusement de la fraude a la SS et arrêter la gratuité des soins a tous ceux qui ne cotisent pas",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 2339070,
+      "text": "les campagnes de préventions, les incitations à faire des examens préventifs c'est bien, mais ils doivent être liés à une réelle possibilité de soin, donc un système de soin non surchargé, ni saturé.",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 1189590,
+      "text": "Permettre la prise en charge de séances de sport avec des coachs pour les gens qui ont des difficultés et la rééducation cardiaque, l'hypertension, la dépression, etc., etc., soit via la sécurité sociale, soit via les mutuelles, mais qu'il y ait une aide financière parce que malheureusement les kinés ne jouent plus du tout ce rôle-là. Voilà.",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 871587,
+      "text": "davantage de prévention, plus de budget pour la santé, obliger les médecins à s'installer dans les déserts médicaux sinon ils remboursent leurs années d'études, arrêter de fermer des lits dans les hôpitaux, lutter contre la fraude...",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    }
+  ],
+  "professionnels": [
+    {
+      "id": 1812587,
+      "text": "mieux rémunérer les professionnels de santé pour attirer",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 65269,
+      "text": "Le financement de politiques de préventions à la hauteur des enjeux de santé publique",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 1969043,
+      "text": "Débattre sur le temps et les horaires de travail qui sont parfois inadaptés aux besoins des patients",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 2964179,
+      "text": "Renforcer la notion d'intérêt général (garde médecins, pharmacies... qui ont disparu ou presque)",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 2746456,
+      "text": "Il faut retrouver un équilibre entre les cotisants et les bénéficiaires",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 2261766,
+      "text": "Ne pas utiliser l outils informatique comme moyen exclusif de communication",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 2493199,
+      "text": "Envisager des structures accompagnant des enfants présentant des profils psychiatriques",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 2493115,
+      "text": "Ne pas oublier l’humanité  et faire en fonction de chacun au lieu de systématiquement faire des protocoles soi disant pour optimiser les soins",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 2708940,
+      "text": "libérer les professionnels du carcan administratif",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 1361908,
+      "text": "désenclaver les territoires sous-dotés en permettant aux patient(e)s de se rendre plus facilement dans les structures de soins existantes",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    }
+  ]
+}

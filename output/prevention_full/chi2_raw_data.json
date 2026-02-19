@@ -1,0 +1,1604 @@
+[
+  {
+    "segment": "citoyens",
+    "groupe": "Conseil et accompagnement individualisés, personnalisés",
+    "group_id": "777",
+    "cnt": "6499"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmenter le nombre de spécialistes (psychologues, psychiatres, etc.)",
+    "group_id": "611",
+    "cnt": "1940"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer la prise en charge et l'accompagnement des troubles psychiques",
+    "group_id": "615",
+    "cnt": "1895"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Sensibiliser dès le plus jeune âge (à l'école)",
+    "group_id": "731",
+    "cnt": "1684"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer l’information et la sensibilisation du public",
+    "group_id": "610",
+    "cnt": "1660"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Mieux contrôler les fraudes",
+    "group_id": "684",
+    "cnt": "1553"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Limiter l'accès aux écrans et aux réseaux sociaux",
+    "group_id": "617",
+    "cnt": "1489"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Faciliter l'accès aux spécialistes de la santé mentale",
+    "group_id": "823",
+    "cnt": "1485"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer les conditions de travail",
+    "group_id": "616",
+    "cnt": "1340"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Rembourser les soins en santé mentale (psychologues, psychothérapie, etc.)",
+    "group_id": "824",
+    "cnt": "1235"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer la détection des troubles de santé mentale",
+    "group_id": "614",
+    "cnt": "1220"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Former davantage les soignants à la santé mentale",
+    "group_id": "622",
+    "cnt": "1218"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Incitation",
+    "group_id": "781",
+    "cnt": "1187"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmenter le nombre de structures et les capacités d'accueil",
+    "group_id": "870",
+    "cnt": "1153"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Développer la prévention autour de la santé mentale",
+    "group_id": "621",
+    "cnt": "1129"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Information",
+    "group_id": "772",
+    "cnt": "1098"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Développer les espaces d’écoute et renforcer l’écoute interpersonnelle",
+    "group_id": "730",
+    "cnt": "1059"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmenter les effectifs et la formation des professionnels de santé",
+    "group_id": "724",
+    "cnt": "1021"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Suivi et conseil à la pratique sportive adaptée",
+    "group_id": "1310",
+    "cnt": "1014"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Développer une vraie politique de la santé mentale et y allouer davantage de moyens financiers (grande cause nationale, mon soutienpsy)",
+    "group_id": "737",
+    "cnt": "1012"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réduire la charge mentale et le stress",
+    "group_id": "970",
+    "cnt": "971"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Promotion de l'activité physique et lutte contre la sédentarité (marche, vélo, activités douces, etc.)",
+    "group_id": "830",
+    "cnt": "965"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutter contre la stigmatisation et lever le tabou autour de la santé mentale en en parlant davantage",
+    "group_id": "971",
+    "cnt": "937"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Développer la prévention",
+    "group_id": "703",
+    "cnt": "919"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Supprimer l'AME",
+    "group_id": "714",
+    "cnt": "892"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Promouvoir l’activité physique",
+    "group_id": "608",
+    "cnt": "883"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Conseils et accompagnement",
+    "group_id": "1399",
+    "cnt": "865"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Responsabiliser les citoyens et professionnels",
+    "group_id": "1046",
+    "cnt": "834"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Contraindre l'installation et le choix des pratiques des professionnels de santé",
+    "group_id": "865",
+    "cnt": "804"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Rien, j'ai besoin de rien",
+    "group_id": "773",
+    "cnt": "781"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Absence d’opinion / Je ne sais pas",
+    "group_id": "721",
+    "cnt": "757"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Maintenir un climat social et économique sain",
+    "group_id": "884",
+    "cnt": "755"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Encourager le lien social",
+    "group_id": "733",
+    "cnt": "692"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Délivrer des médicaments à l'unité",
+    "group_id": "1836",
+    "cnt": "681"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Conseils alimentaires, nutritionnels, diététiques",
+    "group_id": "1701",
+    "cnt": "679"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Des actions d'information et d'éducation auprès des patients",
+    "group_id": "844",
+    "cnt": "665"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Aller vers le 100% Sécu  (supprimer les mutuelles et complémentaires santé)",
+    "group_id": "708",
+    "cnt": "644"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Simplifier les démarches administratives",
+    "group_id": "691",
+    "cnt": "594"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutte contre le stress et l'anxiété",
+    "group_id": "770",
+    "cnt": "590"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Plus de temps pour faire plus de sport",
+    "group_id": "1202",
+    "cnt": "578"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutte contre les addictions avec ou sans substances (tabac, alcool, écran, etc.)",
+    "group_id": "771",
+    "cnt": "561"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Prévention, sensibilisation, dépistage",
+    "group_id": "763",
+    "cnt": "556"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Promouvoir une qualité de vie saine et équilibré (hygiène, temps pour soi, etc.)",
+    "group_id": "734",
+    "cnt": "533"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Aides financières ou accompagnement gratuit",
+    "group_id": "1224",
+    "cnt": "486"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Éducation thérapeutique (ETP)",
+    "group_id": "834",
+    "cnt": "472"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Promotion d'une alimentation équilibrée",
+    "group_id": "837",
+    "cnt": "472"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Investir davantage dans la recherche publique et mieux encadrer la recherche privée",
+    "group_id": "907",
+    "cnt": "458"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer les contrôles des arrêts maladie",
+    "group_id": "698",
+    "cnt": "456"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Mieux maîtriser les dépenses de santé",
+    "group_id": "756",
+    "cnt": "440"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutter contre l'isolement",
+    "group_id": "748",
+    "cnt": "431"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Conseils de mon médecin traitant ou de professionnels",
+    "group_id": "774",
+    "cnt": "429"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Promotion de l'équilibre de vie : plus de temps, meilleure qualité du sommeil, etc.",
+    "group_id": "766",
+    "cnt": "427"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Supprimer le tiers-payant, la CMU, le \"tout gratuit\"",
+    "group_id": "695",
+    "cnt": "421"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer la volonté politique",
+    "group_id": "1130",
+    "cnt": "414"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutte contre la pollution, les pesticides et les perturbateurs endocriniens",
+    "group_id": "1314",
+    "cnt": "410"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer la prise en charge et l'accompagnement de la santé mentale",
+    "group_id": "1197",
+    "cnt": "397"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer l'accès aux soins pour tous (maison de santé, médecine de ville, rdv facile, etc.)",
+    "group_id": "701",
+    "cnt": "393"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutter contre les addictions (drogue et alcool)",
+    "group_id": "872",
+    "cnt": "388"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Consultations et conseils individualisés dédiés à la prévention",
+    "group_id": "851",
+    "cnt": "388"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Supprimer les dépassements d'honoraires (secteurs 2 et 3)",
+    "group_id": "697",
+    "cnt": "384"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renouer avec les valeurs fondatrices",
+    "group_id": "696",
+    "cnt": "382"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Mieux former les professionnels de santé (notamment aux problèmes spécifiques des femmes)",
+    "group_id": "1552",
+    "cnt": "366"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Adoption d'une alimentation plus saine et équilibrée",
+    "group_id": "768",
+    "cnt": "364"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Accès à des produits de meilleure qualité (bio, locaux, etc.)",
+    "group_id": "811",
+    "cnt": "363"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Approche globale : bilan de santé, suivi régulier, accompagnement global, etc.",
+    "group_id": "762",
+    "cnt": "354"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmenter les cotisations et impôts et réduire les exonérations",
+    "group_id": "1123",
+    "cnt": "347"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Promotion d'une hygiène de vie saine et équilibrée (sommeil, stress ...)",
+    "group_id": "829",
+    "cnt": "332"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmentation du nombre de médecins et lutte contre les déserts médicaux",
+    "group_id": "784",
+    "cnt": "323"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Remettre l'humain au coeur de la société",
+    "group_id": "882",
+    "cnt": "313"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Désengorger les urgences",
+    "group_id": "712",
+    "cnt": "307"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmenter les budgets de santé",
+    "group_id": "757",
+    "cnt": "306"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Bilan personnalisé (bilan médical, suivi régulier, etc.)",
+    "group_id": "848",
+    "cnt": "291"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Former des citoyens et des collaborateurs dans les entreprises",
+    "group_id": "972",
+    "cnt": "280"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Mieux rémunérer les professionnels",
+    "group_id": "759",
+    "cnt": "274"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Lutte et accompagnement contre les addictions (tabac, alcool, drogue, etc.)",
+    "group_id": "831",
+    "cnt": "269"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Développer la recherche médicale",
+    "group_id": "973",
+    "cnt": "267"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer la prise en charge en santé mentale",
+    "group_id": "710",
+    "cnt": "262"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Faire de la prévention dans les écoles",
+    "group_id": "854",
+    "cnt": "261"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Taxer les hauts revenus, les pollueurs, les plus riches",
+    "group_id": "704",
+    "cnt": "258"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Accompagner les aidants",
+    "group_id": "607",
+    "cnt": "257"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Réaliser des dépistages systématiques",
+    "group_id": "840",
+    "cnt": "252"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Ateliers pratiques (premiers secours, alimentation, etc.)",
+    "group_id": "842",
+    "cnt": "252"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Développer la prévention",
+    "group_id": "703",
+    "cnt": "244"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmenter les financements des hôpitaux publics",
+    "group_id": "910",
+    "cnt": "243"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Responsabiliser davantage les hommes et femmes politiques",
+    "group_id": "1659",
+    "cnt": "241"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réduction du coût des activités sportives",
+    "group_id": "1201",
+    "cnt": "228"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutte contre les produits nocifs pour la santé (taxe, etc.)",
+    "group_id": "1304",
+    "cnt": "227"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Inciter à pratiquer une activité physique",
+    "group_id": "690",
+    "cnt": "227"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réserver la protection sociale aux seuls cotisants",
+    "group_id": "887",
+    "cnt": "225"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Meilleure information et transparence des étiquetages alimentaires (nutri-score)",
+    "group_id": "1322",
+    "cnt": "221"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Taxer les grandes entreprises, les pollueurs",
+    "group_id": "895",
+    "cnt": "219"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer l'accompagnement et le suivi des patients",
+    "group_id": "1133",
+    "cnt": "219"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Limiter la privatisation et la financiarisation des services publics",
+    "group_id": "713",
+    "cnt": "216"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Lutte contre l'isolement social",
+    "group_id": "863",
+    "cnt": "213"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Campagnes d'affichage, de communication sur les réseaux sociaux ou les médias",
+    "group_id": "841",
+    "cnt": "195"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Remboursement de la médecine douce (ostéo...)",
+    "group_id": "1263",
+    "cnt": "195"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Incitation financière à l'activité physique",
+    "group_id": "1199",
+    "cnt": "195"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Dérembourser les soins et médecines \"de confort\"(médecine douce, cure thermale, etc..)",
+    "group_id": "849",
+    "cnt": "195"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Plus de volonté personnelle",
+    "group_id": "788",
+    "cnt": "192"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Plus de motivation",
+    "group_id": "787",
+    "cnt": "190"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Préservation d'un environnement sain",
+    "group_id": "1323",
+    "cnt": "183"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutte contre la sédentarité (transport en commun, pédagogie, etc.)",
+    "group_id": "1300",
+    "cnt": "181"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Coaching",
+    "group_id": "793",
+    "cnt": "180"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réduire les profits et le pouvoir des laboratoires pharmaceutiques (lobbies)",
+    "group_id": "918",
+    "cnt": "179"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Mieux valoriser les métiers",
+    "group_id": "688",
+    "cnt": "174"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer l'intervention de la médecine du travail",
+    "group_id": "619",
+    "cnt": "171"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutter contre les pesticides et la pollution",
+    "group_id": "905",
+    "cnt": "168"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Apprendre à prendre soin de soi et des autres",
+    "group_id": "968",
+    "cnt": "168"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Protéger les enfants du harcèlement",
+    "group_id": "881",
+    "cnt": "167"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Favoriser une alimentation plus saine",
+    "group_id": "739",
+    "cnt": "165"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Oui",
+    "group_id": "743",
+    "cnt": "164"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Temps de dialogue et d'écoute dédié pendant les consultations",
+    "group_id": "1107",
+    "cnt": "163"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer l'écoute et le temps alloué par le médecin traitant à la santé mentale de ses patients",
+    "group_id": "880",
+    "cnt": "161"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Simplifier les démarches administratives",
+    "group_id": "691",
+    "cnt": "158"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutter contre les produits addictifs",
+    "group_id": "719",
+    "cnt": "152"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Repérage précoce de la dépression, de l'anxiété, accompagnent psychologique",
+    "group_id": "1157",
+    "cnt": "151"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Politiques de réduction des risques (comportement, prévention ....)",
+    "group_id": "1152",
+    "cnt": "146"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Augmenter les effectifs et la formation des professionnels de santé",
+    "group_id": "724",
+    "cnt": "146"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Mieux contrôler les fraudes",
+    "group_id": "684",
+    "cnt": "144"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Suivi de la vaccination des personnes",
+    "group_id": "838",
+    "cnt": "143"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Responsabiliser les citoyens et professionnels",
+    "group_id": "1046",
+    "cnt": "136"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Addiction aux écrans",
+    "group_id": "1106",
+    "cnt": "134"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Rendre les métiers de la santé mentale plus attractifs",
+    "group_id": "969",
+    "cnt": "133"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Augmenter le reste à charge",
+    "group_id": "1039",
+    "cnt": "133"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Des politiques compétents",
+    "group_id": "1222",
+    "cnt": "131"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Privatiser et mettre en place un système par capitalisation",
+    "group_id": "996",
+    "cnt": "129"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Autre",
+    "group_id": "683",
+    "cnt": "128"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer la démocratie en santé",
+    "group_id": "1125",
+    "cnt": "125"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Autre",
+    "group_id": "374",
+    "cnt": "122"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Mieux rémunérer les professionnels",
+    "group_id": "759",
+    "cnt": "121"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Éducation à la santé",
+    "group_id": "1318",
+    "cnt": "118"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Écouter davantage les patients",
+    "group_id": "911",
+    "cnt": "117"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "C'est ma responsabilité",
+    "group_id": "1321",
+    "cnt": "116"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Déployer l'IA pour mieux accompagner les professionnels",
+    "group_id": "889",
+    "cnt": "114"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Groupes de parole thématiques",
+    "group_id": "1139",
+    "cnt": "114"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Anticiper les évolutions démographiques et le vieillissement",
+    "group_id": "994",
+    "cnt": "112"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Accompagnement des jeunes enfants et des familles",
+    "group_id": "1113",
+    "cnt": "111"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Formation des professionnels de santé à la prévention",
+    "group_id": "843",
+    "cnt": "110"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Prévention de la santé au travail (risque professionnels, trouble musculosquelettiques, etc.)",
+    "group_id": "1153",
+    "cnt": "110"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Développer les soins à domicile (aides financières, obligation de réaliser des visites à domicile, etc.)",
+    "group_id": "997",
+    "cnt": "108"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Autre",
+    "group_id": "373",
+    "cnt": "106"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer les conditions de travail des professions du social et médico-social",
+    "group_id": "732",
+    "cnt": "106"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Promouvoir la méditation et pratiques de bien-être",
+    "group_id": "740",
+    "cnt": "105"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Supprimer l'AME",
+    "group_id": "714",
+    "cnt": "104"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer la volonté politique",
+    "group_id": "1130",
+    "cnt": "103"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Améliorer la prise en charge en santé mentale",
+    "group_id": "710",
+    "cnt": "103"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Sport sur ordonnance et soutien des programmes APA",
+    "group_id": "1150",
+    "cnt": "102"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Revoir le rôle et la participation des mutuelles",
+    "group_id": "861",
+    "cnt": "100"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réduire les délais d'attente",
+    "group_id": "999",
+    "cnt": "100"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutte contre la surconsommation médicamenteuse",
+    "group_id": "1265",
+    "cnt": "98"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Orientation vers d'autres professionnels ou structures",
+    "group_id": "1124",
+    "cnt": "98"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Mieux former les professionnels de santé (notamment aux problèmes spécifiques des femmes)",
+    "group_id": "1552",
+    "cnt": "97"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Développer la médecine douce (prouvée ou non prouvée scientifiquement)",
+    "group_id": "1393",
+    "cnt": "97"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Lutte contre les pesticides, la pollution et les perturbateurs endocriniens",
+    "group_id": "1114",
+    "cnt": "95"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Repérage systématique des fragilité et de la perte d'autonomie et maintien à domicile",
+    "group_id": "1119",
+    "cnt": "94"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Délivrer des médicaments à l'unité",
+    "group_id": "1836",
+    "cnt": "94"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Des espaces publics adaptés aux mobilités alternatives",
+    "group_id": "1317",
+    "cnt": "93"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer les conditions de vie en Ehpad et leurs accès",
+    "group_id": "754",
+    "cnt": "92"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Faire participer l’ensemble de la population",
+    "group_id": "1267",
+    "cnt": "91"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Adaptation et amélioration du logement (isolation, confort, etc.)",
+    "group_id": "1320",
+    "cnt": "91"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Lutter contre l'isolement",
+    "group_id": "1700",
+    "cnt": "90"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer les contrôles, les dépistages (cancer...) et la vaccination",
+    "group_id": "741",
+    "cnt": "90"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Je suis suffisamment informée",
+    "group_id": "816",
+    "cnt": "89"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réformer le système des retraites (reculer ou abaisser l'âge de départ, suppression âge légal…)",
+    "group_id": "1553",
+    "cnt": "88"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Accompagner la dépendance et la perte d'autonomie",
+    "group_id": "1036",
+    "cnt": "87"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Améliorer l'accompagnement et le suivi des patients",
+    "group_id": "1133",
+    "cnt": "85"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Rembourser l'ensemble des soins et médicaments prouvés ou non-prouvés scientifiquement (psychologie, ostéopathie, médecine douce, etc.)",
+    "group_id": "896",
+    "cnt": "85"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Cesser de considérer la santé comme une entreprise qui devrait être rentable",
+    "group_id": "1831",
+    "cnt": "84"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Prévention des chutes",
+    "group_id": "1109",
+    "cnt": "83"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Aide financière et facilité d'accès pour mieux prendre soin de sa santé",
+    "group_id": "1120",
+    "cnt": "83"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Aller vers le 100% Sécu  (supprimer les mutuelles et complémentaires santé)",
+    "group_id": "708",
+    "cnt": "81"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Organisation de portes ouvertes, de conférences",
+    "group_id": "1135",
+    "cnt": "78"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Systématiser  l'utilisation des outils numériques et de \"mon espace santé\"",
+    "group_id": "1250",
+    "cnt": "75"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Aucune idée",
+    "group_id": "1050",
+    "cnt": "74"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renouer avec les valeurs fondatrices",
+    "group_id": "696",
+    "cnt": "73"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Contraindre l'installation et le choix des pratiques des professionnels de santé",
+    "group_id": "865",
+    "cnt": "72"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer l'accès aux soins pour tous (maison de santé, médecine de ville, rdv facile, etc.)",
+    "group_id": "701",
+    "cnt": "72"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Lutte contre les produits transformés ou nocifs pour la santé (taxe, nutri-score, interdiction de la publicité, etc.)",
+    "group_id": "1103",
+    "cnt": "72"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Mieux valoriser les métiers",
+    "group_id": "688",
+    "cnt": "71"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Supprimer le tiers-payant, la CMU, le \"tout gratuit\"",
+    "group_id": "695",
+    "cnt": "69"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Communiquer et sensibiliser sur les comportements à risques",
+    "group_id": "1043",
+    "cnt": "67"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Augmentation des moyens et ressources dédiés à la prévention (rémunération, temps, etc.)",
+    "group_id": "864",
+    "cnt": "67"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réorganiser ou supprimer le système des ARS",
+    "group_id": "709",
+    "cnt": "66"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Accès à la médecine alternative",
+    "group_id": "1122",
+    "cnt": "65"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer les contrôles des arrêts maladie",
+    "group_id": "698",
+    "cnt": "63"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer la transparence du système (mutuelle, budget, etc..)",
+    "group_id": "1110",
+    "cnt": "63"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Développer les soins à domicile (aides financières, obligation de réaliser des visites à domicile, etc.)",
+    "group_id": "997",
+    "cnt": "62"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Augmenter les budgets de santé",
+    "group_id": "757",
+    "cnt": "61"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Travail en coordination entre professionnels de santé",
+    "group_id": "1117",
+    "cnt": "61"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Incitation financière pour adopter des comportements plus vertueux (responsabiliser)",
+    "group_id": "853",
+    "cnt": "60"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer l'aide et l'accompagnement des aidants",
+    "group_id": "867",
+    "cnt": "58"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Mieux maîtriser les dépenses de santé",
+    "group_id": "756",
+    "cnt": "57"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réduction des délais d'attente",
+    "group_id": "1302",
+    "cnt": "54"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Améliorer les conditions de travail des professions du social et médico-social",
+    "group_id": "732",
+    "cnt": "53"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Investir davantage dans la recherche publique et mieux encadrer la recherche privée",
+    "group_id": "907",
+    "cnt": "51"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Créer une taxe sur le numérique, les robots et l'IA",
+    "group_id": "990",
+    "cnt": "51"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "J’ai déjà changé d’habitudes",
+    "group_id": "776",
+    "cnt": "50"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Sensibiliser au prix des soins",
+    "group_id": "1834",
+    "cnt": "47"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Éviter de médicamenter à tout prix",
+    "group_id": "965",
+    "cnt": "46"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Accompagnement des aidants",
+    "group_id": "1115",
+    "cnt": "46"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Mettre fin au système de médecin traitant et privilégier les équipes traitantes et le transfert de compétences aux autres professions",
+    "group_id": "1863",
+    "cnt": "45"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Légaliser le droit à mourir dans la dignité",
+    "group_id": "991",
+    "cnt": "44"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer la coordination entre acteurs",
+    "group_id": "717",
+    "cnt": "43"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Désengorger les urgences",
+    "group_id": "712",
+    "cnt": "41"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Supprimer les dépassements d'honoraires (secteurs 2 et 3)",
+    "group_id": "697",
+    "cnt": "40"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer l'autonomie des professionnels de santé et leur place dans la gouvernance",
+    "group_id": "1137",
+    "cnt": "39"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer l'autonomie des professionnels de santé et leur place dans la gouvernance",
+    "group_id": "1137",
+    "cnt": "38"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Augmenter les financements des hôpitaux publics",
+    "group_id": "910",
+    "cnt": "38"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Déployer l'IA pour mieux accompagner les professionnels",
+    "group_id": "889",
+    "cnt": "37"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Autre",
+    "group_id": "417",
+    "cnt": "37"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Améliorer les conditions de travail et prévenir le stress",
+    "group_id": "894",
+    "cnt": "37"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Augmenter les cotisations et impôts et réduire les exonérations",
+    "group_id": "1123",
+    "cnt": "35"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Taxer les hauts revenus, les pollueurs, les plus riches",
+    "group_id": "704",
+    "cnt": "34"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Accompagner la dépendance et la perte d'autonomie",
+    "group_id": "1036",
+    "cnt": "34"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Autre",
+    "group_id": "683",
+    "cnt": "33"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Améliorer les conditions de vie en Ehpad et leurs accès",
+    "group_id": "754",
+    "cnt": "32"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Développer une politique de \"l'aller vers\"",
+    "group_id": "1104",
+    "cnt": "29"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Réorganiser ou supprimer le système des ARS",
+    "group_id": "709",
+    "cnt": "29"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer la démocratie en santé",
+    "group_id": "1125",
+    "cnt": "28"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Créer une sécurité sociale alimentaire",
+    "group_id": "886",
+    "cnt": "27"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Sortir de la logique de profit, de bénéfice, de rentabilité",
+    "group_id": "1833",
+    "cnt": "27"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Favoriser la téléconsultation mais de manière encadrée",
+    "group_id": "1038",
+    "cnt": "27"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Taxer les grandes entreprises, les pollueurs",
+    "group_id": "895",
+    "cnt": "27"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Dérembourser les soins et médecines \"de confort\"(médecine douce, cure thermale, etc..)",
+    "group_id": "849",
+    "cnt": "27"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Accès  à une alimentation saine et équilibrée",
+    "group_id": "1303",
+    "cnt": "26"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Favoriser une alimentation plus saine",
+    "group_id": "739",
+    "cnt": "26"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Inciter à pratiquer une activité physique",
+    "group_id": "690",
+    "cnt": "26"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Limiter la privatisation et la financiarisation des services publics",
+    "group_id": "713",
+    "cnt": "26"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Renforcer la collaboration public / privé",
+    "group_id": "1047",
+    "cnt": "25"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Lutter contre les pesticides et la pollution",
+    "group_id": "905",
+    "cnt": "25"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Améliorer la coordination entre acteurs",
+    "group_id": "717",
+    "cnt": "24"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Revoir le rôle et la participation des mutuelles",
+    "group_id": "861",
+    "cnt": "22"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Anticiper les évolutions démographiques et le vieillissement",
+    "group_id": "994",
+    "cnt": "21"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Cesser de considérer la santé comme une entreprise qui devrait être rentable",
+    "group_id": "1831",
+    "cnt": "20"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer l'aide et l'accompagnement des aidants",
+    "group_id": "867",
+    "cnt": "20"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Arrêter les campagnes de vaccination obligatoire",
+    "group_id": "955",
+    "cnt": "20"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Arrêter le gaspillage  des ressources",
+    "group_id": "1838",
+    "cnt": "19"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Favoriser la téléconsultation mais de manière encadrée",
+    "group_id": "1038",
+    "cnt": "17"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Lutter contre les produits addictifs",
+    "group_id": "719",
+    "cnt": "16"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Réduire les profits et le pouvoir des laboratoires pharmaceutiques (lobbies)",
+    "group_id": "918",
+    "cnt": "16"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Augmenter le reste à charge",
+    "group_id": "1039",
+    "cnt": "16"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Réduire les délais d'attente",
+    "group_id": "999",
+    "cnt": "16"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Rembourser l'ensemble des soins et médicaments prouvés ou non-prouvés scientifiquement (psychologie, ostéopathie, médecine douce, etc.)",
+    "group_id": "896",
+    "cnt": "16"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Réserver la protection sociale aux seuls cotisants",
+    "group_id": "887",
+    "cnt": "16"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer les contrôles, les dépistages (cancer...) et la vaccination",
+    "group_id": "741",
+    "cnt": "15"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Surveiller et encadrer l'utilisation de Doctolib",
+    "group_id": "1037",
+    "cnt": "14"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Promotion du lien avec la nature",
+    "group_id": "845",
+    "cnt": "13"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Réduire les cotisations et le coût pour les travailleurs",
+    "group_id": "1362",
+    "cnt": "12"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Systématiser  l'utilisation des outils numériques et de \"mon espace santé\"",
+    "group_id": "1250",
+    "cnt": "12"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Communiquer et sensibiliser sur les comportements à risques",
+    "group_id": "1043",
+    "cnt": "11"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Améliorer les conditions de travail et prévenir le stress",
+    "group_id": "894",
+    "cnt": "11"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Mettre fin au système de médecin traitant et privilégier les équipes traitantes et le transfert de compétences aux autres professions",
+    "group_id": "1863",
+    "cnt": "11"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Écouter davantage les patients",
+    "group_id": "911",
+    "cnt": "9"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Sensibiliser au prix des soins",
+    "group_id": "1834",
+    "cnt": "9"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Faire participer l’ensemble de la population",
+    "group_id": "1267",
+    "cnt": "9"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Arrêter le gaspillage  des ressources",
+    "group_id": "1838",
+    "cnt": "8"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Améliorer la transparence du système (mutuelle, budget, etc..)",
+    "group_id": "1110",
+    "cnt": "8"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Privatiser et mettre en place un système par capitalisation",
+    "group_id": "996",
+    "cnt": "8"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Réformer le système des retraites (reculer ou abaisser l'âge de départ, suppression âge légal…)",
+    "group_id": "1553",
+    "cnt": "7"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Renforcer la collaboration public / privé",
+    "group_id": "1047",
+    "cnt": "5"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Créer une sécurité sociale alimentaire",
+    "group_id": "886",
+    "cnt": "4"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Légaliser le droit à mourir dans la dignité",
+    "group_id": "991",
+    "cnt": "4"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Aucune idée",
+    "group_id": "1050",
+    "cnt": "3"
+  },
+  {
+    "segment": "citoyens",
+    "groupe": "Ne pas remplacer les professionnels par des robots",
+    "group_id": "1832",
+    "cnt": "3"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Sortir de la logique de profit, de bénéfice, de rentabilité",
+    "group_id": "1833",
+    "cnt": "2"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Arrêter les campagnes de vaccination obligatoire",
+    "group_id": "955",
+    "cnt": "1"
+  },
+  {
+    "segment": "professionnels",
+    "groupe": "Revaloriser les métiers de la santé, du social et du médico-social",
+    "group_id": "916",
+    "cnt": "1"
+  }
+]

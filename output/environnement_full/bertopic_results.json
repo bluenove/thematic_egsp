@@ -1,0 +1,866 @@
+{
+  "theme": "environnement",
+  "strategy": "aggressive_hdbscan",
+  "parameters": {
+    "min_cluster_size": 20,
+    "min_samples": 5,
+    "cluster_selection_method": "eom"
+  },
+  "n_topics": 313,
+  "n_outliers": 9938,
+  "outlier_percent": 33.1,
+  "total_verbatims": 73755,
+  "sample_size": 30000,
+  "topics": [
+    {
+      "id": 0,
+      "count": 363,
+      "percent": 1.21,
+      "keywords": [
+        "politiques",
+        "dirigeants",
+        "gouvernement",
+        "politique",
+        "citoyens",
+        "politiciens",
+        "élus",
+        "responsables",
+        "long terme",
+        "pouvoirs publics"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 308,
+      "percent": 1.03,
+      "keywords": [
+        "système actuel",
+        "actuel",
+        "système",
+        "système perdure",
+        "perdure",
+        "conserver",
+        "systeme",
+        "conserver système",
+        "répartition",
+        "bénéficier système"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 297,
+      "percent": 0.99,
+      "keywords": [
+        "solidarité",
+        "solidaire",
+        "système solidaire",
+        "fraternité",
+        "système solidarité",
+        "esprit",
+        "solidarité nationale",
+        "entraide",
+        "égalité",
+        "valeurs"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 252,
+      "percent": 0.84,
+      "keywords": [
+        "alimentation saine",
+        "saine",
+        "bio",
+        "sains",
+        "manger",
+        "prix",
+        "nourriture",
+        "nourriture saine",
+        "alimentation",
+        "légumes"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 235,
+      "percent": 0.78,
+      "keywords": [
+        "prévention",
+        "prévention prévention",
+        "actions prévention",
+        "prevention",
+        "développer prévention",
+        "améliorer prévention",
+        "actions",
+        "politique prévention",
+        "sensibilisation prévention",
+        "augmenter prévention"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 232,
+      "percent": 0.77,
+      "keywords": [
+        "personnes âgées",
+        "âgées",
+        "seniors",
+        "âge",
+        "personnes",
+        "vieillissement",
+        "anciens",
+        "vieillir",
+        "aînés",
+        "domicile"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 232,
+      "percent": 0.77,
+      "keywords": [
+        "france",
+        "français",
+        "francais",
+        "pays",
+        "étrangers",
+        "quitter",
+        "europe",
+        "chance",
+        "redevienne",
+        "française"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 230,
+      "percent": 0.77,
+      "keywords": [
+        "suis",
+        "sais",
+        "me",
+        "ai",
+        "ai besoin",
+        "pense",
+        "moi",
+        "informée",
+        "instant",
+        "fais"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 228,
+      "percent": 0.76,
+      "keywords": [
+        "sport",
+        "sportive",
+        "incitation sport",
+        "activité sportive",
+        "sport accompagnement",
+        "sport sport",
+        "pratique",
+        "pratique sportive",
+        "incitation",
+        "sportives"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 225,
+      "percent": 0.75,
+      "keywords": [
+        "voiture",
+        "transports",
+        "vélo",
+        "mobilité",
+        "transport",
+        "commun",
+        "déplacer",
+        "ville",
+        "marcher",
+        "déplacements"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 211,
+      "percent": 0.7,
+      "keywords": [
+        "santé mentale",
+        "mentale",
+        "veiller santé",
+        "charge santé",
+        "mentales",
+        "maladies mentales",
+        "veiller",
+        "santé mental",
+        "santé physique",
+        "soins santé"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 203,
+      "percent": 0.68,
+      "keywords": [
+        "conseils",
+        "conseil",
+        "accompagnement conseils",
+        "conseils accompagnement",
+        "accompagnement conseil",
+        "besoin conseil",
+        "besoin conseils",
+        "conseil accompagnement",
+        "conseils conseils",
+        "conseils adaptés"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 196,
+      "percent": 0.65,
+      "keywords": [
+        "activité physique",
+        "physique",
+        "activité",
+        "activités physiques",
+        "physique adaptée",
+        "physiques",
+        "accompagnement activité",
+        "adaptée",
+        "physique accompagnement",
+        "activités"
+      ]
+    },
+    {
+      "id": 12,
+      "count": 196,
+      "percent": 0.65,
+      "keywords": [
+        "santé santé",
+        "profits",
+        "santé devienne",
+        "business",
+        "argent",
+        "profit",
+        "devienne",
+        "rentabilité",
+        "santé",
+        "considérée"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 191,
+      "percent": 0.64,
+      "keywords": [
+        "professionnels santé",
+        "professionnels",
+        "santé professionnels",
+        "professionnel santé",
+        "personnels santé",
+        "médico",
+        "médico social",
+        "professionnel",
+        "reconnaissance",
+        "personnels"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 188,
+      "percent": 0.63,
+      "keywords": [
+        "professionnel",
+        "professionnels",
+        "accompagnement professionnel",
+        "accompagnement professionnels",
+        "coordination",
+        "accompagnement",
+        "professionnels sante",
+        "formés",
+        "compétences",
+        "formation professionnels"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 188,
+      "percent": 0.63,
+      "keywords": [
+        "français",
+        "france",
+        "française",
+        "système santé",
+        "partout",
+        "système",
+        "étranger",
+        "puisse",
+        "santé",
+        "soins"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 179,
+      "percent": 0.6,
+      "keywords": [
+        "système santé",
+        "système",
+        "santé perdure",
+        "maintenir système",
+        "garder système",
+        "santé maintenir",
+        "santé actuel",
+        "garder",
+        "préserver système",
+        "santé système"
+      ]
+    },
+    {
+      "id": 18,
+      "count": 179,
+      "percent": 0.6,
+      "keywords": [
+        "protection sociale",
+        "protection",
+        "système protection",
+        "sociale",
+        "couverture sociale",
+        "securite sociale",
+        "maintien",
+        "garder",
+        "securite",
+        "garder protection"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 167,
+      "percent": 0.56,
+      "keywords": [
+        "éducation santé",
+        "éducation",
+        "école",
+        "santé éducation",
+        "education",
+        "scolaire",
+        "prévention éducation",
+        "programmes",
+        "santé santé",
+        "santé"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 166,
+      "percent": 0.55,
+      "keywords": [
+        "générations",
+        "futures",
+        "générations futures",
+        "génération",
+        "nouvelles générations",
+        "évolution",
+        "courage",
+        "futur",
+        "générations suivantes",
+        "suivantes"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 163,
+      "percent": 0.54,
+      "keywords": [
+        "sécurité sociale",
+        "sécurité",
+        "sociale",
+        "système sécurité",
+        "sociale perdure",
+        "garder",
+        "sociale qu",
+        "perdure",
+        "équilibre",
+        "comptes"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 158,
+      "percent": 0.53,
+      "keywords": [
+        "sommeil",
+        "dormir",
+        "préserver qualité",
+        "qualité",
+        "préserver",
+        "amélioration qualité",
+        "conseil",
+        "améliorer",
+        "améliorer qualité",
+        "manque sommeil"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 155,
+      "percent": 0.52,
+      "keywords": [
+        "médecines",
+        "médecine",
+        "douces",
+        "médecine douce",
+        "médecines douces",
+        "douce",
+        "alternatives",
+        "medecin",
+        "médecine préventive",
+        "médecines alternatives"
+      ]
+    },
+    {
+      "id": 23,
+      "count": 155,
+      "percent": 0.52,
+      "keywords": [
+        "fais",
+        "ai",
+        "protéger santé",
+        "pense",
+        "habitudes",
+        "me",
+        "mange",
+        "bois",
+        "vie saine",
+        "protéger"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 154,
+      "percent": 0.51,
+      "keywords": [
+        "stress",
+        "gestion stress",
+        "réduire stress",
+        "gestion",
+        "gérer",
+        "réduire",
+        "situations",
+        "anxiété",
+        "stressante",
+        "stress quotidien"
+      ]
+    },
+    {
+      "id": 26,
+      "count": 153,
+      "percent": 0.51,
+      "keywords": [
+        "hôpital",
+        "hôpitaux",
+        "hôpital public",
+        "public",
+        "hospitalier",
+        "hopitaux",
+        "lits",
+        "moyens",
+        "hopital",
+        "publics"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 152,
+      "percent": 0.51,
+      "keywords": [
+        "travail",
+        "conditions travail",
+        "travail travail",
+        "monde travail",
+        "arrêts",
+        "conditions",
+        "travailler",
+        "travailleurs",
+        "employeur",
+        "envie travailler"
+      ]
+    },
+    {
+      "id": 29,
+      "count": 151,
+      "percent": 0.5,
+      "keywords": [
+        "médecins",
+        "généralistes",
+        "médecins généralistes",
+        "former médecins",
+        "médecins spécialistes",
+        "former",
+        "spécialistes",
+        "médecins médecins",
+        "formation",
+        "territoire"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 151,
+      "percent": 0.5,
+      "keywords": [
+        "médecins",
+        "honoraires",
+        "pénurie",
+        "dépassements",
+        "métier",
+        "dépassements honoraires",
+        "rendez",
+        "spécialistes",
+        "médecin",
+        "manque"
+      ]
+    },
+    {
+      "id": 30,
+      "count": 150,
+      "percent": 0.5,
+      "keywords": [
+        "espoir",
+        "avenir",
+        "vivre monde",
+        "pire",
+        "monde",
+        "qu vivent",
+        "malheureusement",
+        "serein",
+        "futur",
+        "vivent"
+      ]
+    },
+    {
+      "id": 31,
+      "count": 146,
+      "percent": 0.49,
+      "keywords": [
+        "sante",
+        "medecins",
+        "preserver",
+        "systeme sante",
+        "hopitaux",
+        "etre",
+        "systeme",
+        "examens",
+        "controle",
+        "medical"
+      ]
+    },
+    {
+      "id": 32,
+      "count": 144,
+      "percent": 0.48,
+      "keywords": [
+        "pollution",
+        "pollutions",
+        "polluants",
+        "pollueurs",
+        "sols",
+        "air",
+        "eau",
+        "pollution eau",
+        "eau sols",
+        "air eau"
+      ]
+    },
+    {
+      "id": 33,
+      "count": 131,
+      "percent": 0.44,
+      "keywords": [
+        "responsabilisation",
+        "responsable",
+        "chacun",
+        "sente",
+        "responsabilité",
+        "chacun sente",
+        "individuelle",
+        "responsabilité individuelle",
+        "soigné",
+        "responsabiliser"
+      ]
+    },
+    {
+      "id": 34,
+      "count": 128,
+      "percent": 0.43,
+      "keywords": [
+        "informations",
+        "information",
+        "informations claires",
+        "information accompagnement",
+        "claires",
+        "précises",
+        "claire",
+        "meilleure information",
+        "ligne",
+        "objective"
+      ]
+    },
+    {
+      "id": 35,
+      "count": 126,
+      "percent": 0.42,
+      "keywords": [
+        "cancers",
+        "cancer",
+        "cancer sein",
+        "dépistage",
+        "sein",
+        "recherche",
+        "maladies",
+        "éradiquer",
+        "remède",
+        "guérir"
+      ]
+    },
+    {
+      "id": 36,
+      "count": 126,
+      "percent": 0.42,
+      "keywords": [
+        "hygiène",
+        "hygiène vie",
+        "bonne hygiène",
+        "vie",
+        "meilleure hygiène",
+        "bonne",
+        "hygiene vie",
+        "hygiene",
+        "bucco dentaire",
+        "bucco"
+      ]
+    },
+    {
+      "id": 37,
+      "count": 124,
+      "percent": 0.41,
+      "keywords": [
+        "vaccination",
+        "vaccins",
+        "grippe",
+        "covid",
+        "obligatoire",
+        "calendrier",
+        "obligation",
+        "dépistage",
+        "obligatoires",
+        "suivi"
+      ]
+    },
+    {
+      "id": 38,
+      "count": 124,
+      "percent": 0.41,
+      "keywords": [
+        "dépenses santé",
+        "dépenses",
+        "budget santé",
+        "budget",
+        "coût",
+        "budgets",
+        "coût santé",
+        "coûte",
+        "santé augmenter",
+        "système santé"
+      ]
+    },
+    {
+      "id": 39,
+      "count": 120,
+      "percent": 0.4,
+      "keywords": [
+        "déserts",
+        "déserts médicaux",
+        "médicaux",
+        "désert",
+        "désert médical",
+        "medicaux",
+        "disparition",
+        "installer",
+        "médical",
+        "supprimer"
+      ]
+    },
+    {
+      "id": 40,
+      "count": 119,
+      "percent": 0.4,
+      "keywords": [
+        "médicaments",
+        "médicament",
+        "medicaments",
+        "gaspillage",
+        "prescription",
+        "pharmaceutique",
+        "pharmaceutiques",
+        "ordonnance",
+        "traitement",
+        "pharmacien"
+      ]
+    },
+    {
+      "id": 41,
+      "count": 118,
+      "percent": 0.39,
+      "keywords": [
+        "soignants",
+        "soignant",
+        "personnel soignant",
+        "personnel",
+        "reconnaissance",
+        "personnels soignants",
+        "valoriser",
+        "professions",
+        "disponibilité",
+        "valorisation"
+      ]
+    },
+    {
+      "id": 42,
+      "count": 115,
+      "percent": 0.38,
+      "keywords": [
+        "alcool",
+        "tabac",
+        "tabac alcool",
+        "alcool tabac",
+        "drogue",
+        "drogues",
+        "alcool drogues",
+        "sevrage",
+        "taxer",
+        "tabac drogue"
+      ]
+    },
+    {
+      "id": 43,
+      "count": 114,
+      "percent": 0.38,
+      "keywords": [
+        "école",
+        "éducation",
+        "écoles",
+        "education",
+        "éducatif",
+        "système éducatif",
+        "apprendre",
+        "scolaire",
+        "apprentissage",
+        "scolarité"
+      ]
+    },
+    {
+      "id": 44,
+      "count": 113,
+      "percent": 0.38,
+      "keywords": [
+        "générations",
+        "futures",
+        "générations futures",
+        "futures puissent",
+        "puissent",
+        "bénéficier système",
+        "bénéficier",
+        "génération",
+        "puissent bénéficier",
+        "souhaite"
+      ]
+    },
+    {
+      "id": 45,
+      "count": 112,
+      "percent": 0.37,
+      "keywords": [
+        "jeune âge",
+        "jeune",
+        "jeunes",
+        "santé jeune",
+        "âge",
+        "éducation santé",
+        "enfance",
+        "soin santé",
+        "prendre soin",
+        "scolaire"
+      ]
+    },
+    {
+      "id": 46,
+      "count": 111,
+      "percent": 0.37,
+      "keywords": [
+        "fraude",
+        "fraudeurs",
+        "fraudes",
+        "lutter fraude",
+        "sanctionner",
+        "abus",
+        "lutte",
+        "lutter",
+        "contrôle",
+        "dépense"
+      ]
+    },
+    {
+      "id": 49,
+      "count": 107,
+      "percent": 0.36,
+      "keywords": [
+        "accès soins",
+        "soins accès",
+        "soins",
+        "accès",
+        "soins qualité",
+        "accessibilité soins",
+        "qualité soins",
+        "accessibilité",
+        "prévention soins",
+        "qualité"
+      ]
+    },
+    {
+      "id": 47,
+      "count": 107,
+      "percent": 0.36,
+      "keywords": [
+        "addictions",
+        "addiction",
+        "drogues",
+        "addictologie",
+        "conduites",
+        "lutte",
+        "dépendance",
+        "alcool",
+        "comportements risques",
+        "jeunes"
+      ]
+    },
+    {
+      "id": 48,
+      "count": 107,
+      "percent": 0.36,
+      "keywords": [
+        "habitudes",
+        "changer",
+        "habitudes vie",
+        "habitude",
+        "mauvaises habitudes",
+        "mauvaises",
+        "certaines habitudes",
+        "changer habitudes",
+        "mode",
+        "mode vie"
+      ]
+    }
+  ]
+}

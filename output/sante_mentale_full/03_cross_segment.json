@@ -1,0 +1,393 @@
+{
+  "divergences": [
+    {
+      "theme": "Promotion de l'activité physique",
+      "citoyens_pct": 0,
+      "pros_pct": 8.3,
+      "diff": -8.3,
+      "abs_diff": 8.3
+    },
+    {
+      "theme": "Conseil et accompagnement individualisés, personnalisés",
+      "citoyens_pct": 7.9,
+      "pros_pct": 0,
+      "diff": 7.9,
+      "abs_diff": 7.9
+    },
+    {
+      "theme": "Information et éducation patients",
+      "citoyens_pct": 0,
+      "pros_pct": 5.7,
+      "diff": -5.7,
+      "abs_diff": 5.7
+    },
+    {
+      "theme": "Éducation thérapeutique (ETP)",
+      "citoyens_pct": 0,
+      "pros_pct": 4.1,
+      "diff": -4.1,
+      "abs_diff": 4.1
+    },
+    {
+      "theme": "Promotion alimentation équilibrée",
+      "citoyens_pct": 0,
+      "pros_pct": 4.1,
+      "diff": -4.1,
+      "abs_diff": 4.1
+    },
+    {
+      "theme": "Consultations dédiées à la prévention",
+      "citoyens_pct": 0,
+      "pros_pct": 3.3,
+      "diff": -3.3,
+      "abs_diff": 3.3
+    }
+  ],
+  "convergences": [
+    {
+      "theme": "Promotion hygiène de vie saine",
+      "citoyens_pct": 0,
+      "pros_pct": 2.9,
+      "diff": -2.9,
+      "abs_diff": 2.9
+    },
+    {
+      "theme": "Bilan personnalisé",
+      "citoyens_pct": 0,
+      "pros_pct": 2.5,
+      "diff": -2.5,
+      "abs_diff": 2.5
+    },
+    {
+      "theme": "Augmenter le nombre de spécialistes (psy)",
+      "citoyens_pct": 2.4,
+      "pros_pct": 0,
+      "diff": 2.4,
+      "abs_diff": 2.4
+    },
+    {
+      "theme": "Améliorer la prise en charge troubles psychiques",
+      "citoyens_pct": 2.3,
+      "pros_pct": 0,
+      "diff": 2.3,
+      "abs_diff": 2.3
+    },
+    {
+      "theme": "Prévention dans les écoles",
+      "citoyens_pct": 0,
+      "pros_pct": 2.2,
+      "diff": -2.2,
+      "abs_diff": 2.2
+    },
+    {
+      "theme": "Ateliers pratiques",
+      "citoyens_pct": 0,
+      "pros_pct": 2.2,
+      "diff": -2.2,
+      "abs_diff": 2.2
+    },
+    {
+      "theme": "Dépistages systématiques",
+      "citoyens_pct": 0,
+      "pros_pct": 2.2,
+      "diff": -2.2,
+      "abs_diff": 2.2
+    },
+    {
+      "theme": "Sensibiliser dès le plus jeune âge",
+      "citoyens_pct": 2.1,
+      "pros_pct": 0,
+      "diff": 2.1,
+      "abs_diff": 2.1
+    },
+    {
+      "theme": "Améliorer l'information et sensibilisation",
+      "citoyens_pct": 2.0,
+      "pros_pct": 0,
+      "diff": 2.0,
+      "abs_diff": 2.0
+    },
+    {
+      "theme": "Faciliter l'accès aux spécialistes",
+      "citoyens_pct": 1.8,
+      "pros_pct": 0,
+      "diff": 1.8,
+      "abs_diff": 1.8
+    },
+    {
+      "theme": "Lutte contre l'isolement social",
+      "citoyens_pct": 0,
+      "pros_pct": 1.8,
+      "diff": -1.8,
+      "abs_diff": 1.8
+    },
+    {
+      "theme": "Limiter l'accès aux écrans et réseaux sociaux",
+      "citoyens_pct": 1.8,
+      "pros_pct": 0,
+      "diff": 1.8,
+      "abs_diff": 1.8
+    },
+    {
+      "theme": "Campagnes de communication",
+      "citoyens_pct": 0,
+      "pros_pct": 1.7,
+      "diff": -1.7,
+      "abs_diff": 1.7
+    },
+    {
+      "theme": "Améliorer les conditions de travail",
+      "citoyens_pct": 1.6,
+      "pros_pct": 0,
+      "diff": 1.6,
+      "abs_diff": 1.6
+    },
+    {
+      "theme": "Lutte contre les addictions",
+      "citoyens_pct": 0.7,
+      "pros_pct": 2.3,
+      "diff": -1.6,
+      "abs_diff": 1.6
+    },
+    {
+      "theme": "Rembourser les soins en santé mentale",
+      "citoyens_pct": 1.5,
+      "pros_pct": 0,
+      "diff": 1.5,
+      "abs_diff": 1.5
+    },
+    {
+      "theme": "Améliorer la détection des troubles",
+      "citoyens_pct": 1.5,
+      "pros_pct": 0,
+      "diff": 1.5,
+      "abs_diff": 1.5
+    },
+    {
+      "theme": "Former davantage les soignants",
+      "citoyens_pct": 1.5,
+      "pros_pct": 0,
+      "diff": 1.5,
+      "abs_diff": 1.5
+    },
+    {
+      "theme": "Augmenter les structures et capacités d'accueil",
+      "citoyens_pct": 1.4,
+      "pros_pct": 0,
+      "diff": 1.4,
+      "abs_diff": 1.4
+    },
+    {
+      "theme": "Développer la prévention santé mentale",
+      "citoyens_pct": 1.4,
+      "pros_pct": 0,
+      "diff": 1.4,
+      "abs_diff": 1.4
+    },
+    {
+      "theme": "Temps de dialogue et d'écoute",
+      "citoyens_pct": 0,
+      "pros_pct": 1.4,
+      "diff": -1.4,
+      "abs_diff": 1.4
+    },
+    {
+      "theme": "Incitation",
+      "citoyens_pct": 1.4,
+      "pros_pct": 0,
+      "diff": 1.4,
+      "abs_diff": 1.4
+    },
+    {
+      "theme": "Information",
+      "citoyens_pct": 1.3,
+      "pros_pct": 0,
+      "diff": 1.3,
+      "abs_diff": 1.3
+    },
+    {
+      "theme": "Développer les espaces d'écoute",
+      "citoyens_pct": 1.3,
+      "pros_pct": 0,
+      "diff": 1.3,
+      "abs_diff": 1.3
+    },
+    {
+      "theme": "Réduction des risques",
+      "citoyens_pct": 0,
+      "pros_pct": 1.3,
+      "diff": -1.3,
+      "abs_diff": 1.3
+    },
+    {
+      "theme": "Repérage dépression, anxiété",
+      "citoyens_pct": 0,
+      "pros_pct": 1.3,
+      "diff": -1.3,
+      "abs_diff": 1.3
+    },
+    {
+      "theme": "Réduire la charge mentale et le stress",
+      "citoyens_pct": 1.2,
+      "pros_pct": 0,
+      "diff": 1.2,
+      "abs_diff": 1.2
+    },
+    {
+      "theme": "Développer une vraie politique de santé mentale",
+      "citoyens_pct": 1.2,
+      "pros_pct": 0,
+      "diff": 1.2,
+      "abs_diff": 1.2
+    },
+    {
+      "theme": "Suivi vaccination",
+      "citoyens_pct": 0,
+      "pros_pct": 1.2,
+      "diff": -1.2,
+      "abs_diff": 1.2
+    },
+    {
+      "theme": "Addiction aux écrans",
+      "citoyens_pct": 0,
+      "pros_pct": 1.2,
+      "diff": -1.2,
+      "abs_diff": 1.2
+    },
+    {
+      "theme": "Suivi et conseil à la pratique sportive adaptée",
+      "citoyens_pct": 1.2,
+      "pros_pct": 0,
+      "diff": 1.2,
+      "abs_diff": 1.2
+    },
+    {
+      "theme": "Conseils et accompagnement",
+      "citoyens_pct": 1.1,
+      "pros_pct": 0,
+      "diff": 1.1,
+      "abs_diff": 1.1
+    },
+    {
+      "theme": "Lutter contre la stigmatisation",
+      "citoyens_pct": 1.1,
+      "pros_pct": 0,
+      "diff": 1.1,
+      "abs_diff": 1.1
+    },
+    {
+      "theme": "Promouvoir l'activité physique",
+      "citoyens_pct": 1.1,
+      "pros_pct": 0,
+      "diff": 1.1,
+      "abs_diff": 1.1
+    },
+    {
+      "theme": "Rien, j'ai besoin de rien",
+      "citoyens_pct": 1.0,
+      "pros_pct": 0,
+      "diff": 1.0,
+      "abs_diff": 1.0
+    },
+    {
+      "theme": "Groupes de parole",
+      "citoyens_pct": 0,
+      "pros_pct": 1.0,
+      "diff": -1.0,
+      "abs_diff": 1.0
+    },
+    {
+      "theme": "Accompagnement jeunes et familles",
+      "citoyens_pct": 0,
+      "pros_pct": 1.0,
+      "diff": -1.0,
+      "abs_diff": 1.0
+    },
+    {
+      "theme": "Absence d'opinion",
+      "citoyens_pct": 0.9,
+      "pros_pct": 0,
+      "diff": 0.9,
+      "abs_diff": 0.9
+    },
+    {
+      "theme": "Maintenir un climat social et économique sain",
+      "citoyens_pct": 0.9,
+      "pros_pct": 0,
+      "diff": 0.9,
+      "abs_diff": 0.9
+    },
+    {
+      "theme": "Conseils alimentaires, nutritionnels, diététiques",
+      "citoyens_pct": 0.8,
+      "pros_pct": 0,
+      "diff": 0.8,
+      "abs_diff": 0.8
+    },
+    {
+      "theme": "Encourager le lien social",
+      "citoyens_pct": 0.8,
+      "pros_pct": 0,
+      "diff": 0.8,
+      "abs_diff": 0.8
+    },
+    {
+      "theme": "Lutte contre le stress et l'anxiété",
+      "citoyens_pct": 0.7,
+      "pros_pct": 0,
+      "diff": 0.7,
+      "abs_diff": 0.7
+    },
+    {
+      "theme": "Plus de temps pour faire plus de sport",
+      "citoyens_pct": 0.7,
+      "pros_pct": 0,
+      "diff": 0.7,
+      "abs_diff": 0.7
+    },
+    {
+      "theme": "Prévention, sensibilisation, dépistage",
+      "citoyens_pct": 0.7,
+      "pros_pct": 0,
+      "diff": 0.7,
+      "abs_diff": 0.7
+    },
+    {
+      "theme": "Aides financières ou accompagnement gratuit",
+      "citoyens_pct": 0.6,
+      "pros_pct": 0,
+      "diff": 0.6,
+      "abs_diff": 0.6
+    },
+    {
+      "theme": "Lutte contre la pollution",
+      "citoyens_pct": 0.5,
+      "pros_pct": 0,
+      "diff": 0.5,
+      "abs_diff": 0.5
+    },
+    {
+      "theme": "Promotion de l'équilibre de vie",
+      "citoyens_pct": 0.5,
+      "pros_pct": 0,
+      "diff": 0.5,
+      "abs_diff": 0.5
+    },
+    {
+      "theme": "Conseils de mon médecin traitant",
+      "citoyens_pct": 0.5,
+      "pros_pct": 0,
+      "diff": 0.5,
+      "abs_diff": 0.5
+    },
+    {
+      "theme": "Améliorer la prise en charge santé mentale",
+      "citoyens_pct": 0.5,
+      "pros_pct": 0,
+      "diff": 0.5,
+      "abs_diff": 0.5
+    }
+  ],
+  "total_citoyens": 82077,
+  "total_pros": 11614
+}

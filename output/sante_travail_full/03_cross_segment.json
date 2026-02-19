@@ -1,0 +1,914 @@
+{
+  "theme": "5_sante_travail",
+  "total_citoyens": 41638,
+  "total_professionnels": 10797,
+  "seuil_divergence": 3.0,
+  "n_convergences": 29,
+  "n_divergences": 21,
+  "convergences": [
+    {
+      "groupe": "Rembourser les soins santé mentale",
+      "group_id": "824",
+      "citoyens_count": 1235,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.97,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.97,
+      "abs_diff": 2.97
+    },
+    {
+      "groupe": "Améliorer la détection des troubles santé mentale",
+      "group_id": "614",
+      "citoyens_count": 1220,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.93,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.93,
+      "abs_diff": 2.93
+    },
+    {
+      "groupe": "Former davantage les soignants à la santé mentale",
+      "group_id": "622",
+      "citoyens_count": 1218,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.93,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.93,
+      "abs_diff": 2.93
+    },
+    {
+      "groupe": "Incitation",
+      "group_id": "781",
+      "citoyens_count": 1187,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.85,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.85,
+      "abs_diff": 2.85
+    },
+    {
+      "groupe": "Augmenter les structures et capacités d'accueil",
+      "group_id": "870",
+      "citoyens_count": 1153,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.77,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.77,
+      "abs_diff": 2.77
+    },
+    {
+      "groupe": "Développer la prévention santé mentale",
+      "group_id": "621",
+      "citoyens_count": 1129,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.71,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.71,
+      "abs_diff": 2.71
+    },
+    {
+      "groupe": "Information",
+      "group_id": "772",
+      "citoyens_count": 1098,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.64,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.64,
+      "abs_diff": 2.64
+    },
+    {
+      "groupe": "Développer les espaces d'écoute",
+      "group_id": "730",
+      "citoyens_count": 1059,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.54,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.54,
+      "abs_diff": 2.54
+    },
+    {
+      "groupe": "Suivi et conseil pratique sportive",
+      "group_id": "1310",
+      "citoyens_count": 1014,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.44,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.44,
+      "abs_diff": 2.44
+    },
+    {
+      "groupe": "Développer une vraie politique santé mentale",
+      "group_id": "737",
+      "citoyens_count": 1012,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.43,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.43,
+      "abs_diff": 2.43
+    },
+    {
+      "groupe": "Réduire la charge mentale et le stress",
+      "group_id": "970",
+      "citoyens_count": 971,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.33,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.33,
+      "abs_diff": 2.33
+    },
+    {
+      "groupe": "Lutter contre la stigmatisation santé mentale",
+      "group_id": "971",
+      "citoyens_count": 937,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.25,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.25,
+      "abs_diff": 2.25
+    },
+    {
+      "groupe": "Promouvoir l'activité physique",
+      "group_id": "608",
+      "citoyens_count": 883,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.12,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.12,
+      "abs_diff": 2.12
+    },
+    {
+      "groupe": "Conseils et accompagnement",
+      "group_id": "1399",
+      "citoyens_count": 865,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.08,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.08,
+      "abs_diff": 2.08
+    },
+    {
+      "groupe": "Rien, j'ai besoin de rien",
+      "group_id": "773",
+      "citoyens_count": 781,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.88,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.88,
+      "abs_diff": 1.88
+    },
+    {
+      "groupe": "Absence d'opinion / Je ne sais pas",
+      "group_id": "721",
+      "citoyens_count": 757,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.82,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.82,
+      "abs_diff": 1.82
+    },
+    {
+      "groupe": "Maintenir un climat social et économique sain",
+      "group_id": "884",
+      "citoyens_count": 755,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.81,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.81,
+      "abs_diff": 1.81
+    },
+    {
+      "groupe": "Encourager le lien social",
+      "group_id": "733",
+      "citoyens_count": 692,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.66,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.66,
+      "abs_diff": 1.66
+    },
+    {
+      "groupe": "Conseils alimentaires, nutritionnels",
+      "group_id": "1701",
+      "citoyens_count": 679,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.63,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.63,
+      "abs_diff": 1.63
+    },
+    {
+      "groupe": "Lutte contre le stress et l'anxiété",
+      "group_id": "770",
+      "citoyens_count": 590,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.42,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.42,
+      "abs_diff": 1.42
+    }
+  ],
+  "divergences": [
+    {
+      "groupe": "Le manque de moyens humains et financiers",
+      "group_id": "640",
+      "citoyens_count": 0,
+      "professionnels_count": 2534,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 23.47,
+      "diff_pct": -23.47,
+      "abs_diff": 23.47
+    },
+    {
+      "groupe": "Conseil et accompagnement individualisés, personnalisés",
+      "group_id": "777",
+      "citoyens_count": 6499,
+      "professionnels_count": 0,
+      "citoyens_pct": 15.61,
+      "professionnels_pct": 0.0,
+      "diff_pct": 15.61,
+      "abs_diff": 15.61
+    },
+    {
+      "groupe": "La lourdeur administrative et bureaucratie",
+      "group_id": "605",
+      "citoyens_count": 0,
+      "professionnels_count": 1263,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 11.7,
+      "diff_pct": -11.7,
+      "abs_diff": 11.7
+    },
+    {
+      "groupe": "Promotion activité physique et lutte sédentarité",
+      "group_id": "830",
+      "citoyens_count": 0,
+      "professionnels_count": 965,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 8.94,
+      "diff_pct": -8.94,
+      "abs_diff": 8.94
+    },
+    {
+      "groupe": "Le manque de reconnaissance du métier",
+      "group_id": "594",
+      "citoyens_count": 0,
+      "professionnels_count": 857,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 7.94,
+      "diff_pct": -7.94,
+      "abs_diff": 7.94
+    },
+    {
+      "groupe": "La rémunération insuffisante",
+      "group_id": "596",
+      "citoyens_count": 0,
+      "professionnels_count": 752,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 6.96,
+      "diff_pct": -6.96,
+      "abs_diff": 6.96
+    },
+    {
+      "groupe": "Les difficultés d'accès aux soins",
+      "group_id": "600",
+      "citoyens_count": 0,
+      "professionnels_count": 674,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 6.24,
+      "diff_pct": -6.24,
+      "abs_diff": 6.24
+    },
+    {
+      "groupe": "Actions d'information et d'éducation patients",
+      "group_id": "844",
+      "citoyens_count": 0,
+      "professionnels_count": 665,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 6.16,
+      "diff_pct": -6.16,
+      "abs_diff": 6.16
+    },
+    {
+      "groupe": "Le manque de temps et travail en urgence",
+      "group_id": "604",
+      "citoyens_count": 0,
+      "professionnels_count": 623,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 5.77,
+      "diff_pct": -5.77,
+      "abs_diff": 5.77
+    },
+    {
+      "groupe": "La surcharge de travail",
+      "group_id": "625",
+      "citoyens_count": 0,
+      "professionnels_count": 578,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 5.35,
+      "diff_pct": -5.35,
+      "abs_diff": 5.35
+    },
+    {
+      "groupe": "Augmenter le nombre de spécialistes (psychologues, psychiatres)",
+      "group_id": "611",
+      "citoyens_count": 1940,
+      "professionnels_count": 0,
+      "citoyens_pct": 4.66,
+      "professionnels_pct": 0.0,
+      "diff_pct": 4.66,
+      "abs_diff": 4.66
+    },
+    {
+      "groupe": "Améliorer la prise en charge des troubles psychiques",
+      "group_id": "615",
+      "citoyens_count": 1895,
+      "professionnels_count": 0,
+      "citoyens_pct": 4.55,
+      "professionnels_pct": 0.0,
+      "diff_pct": 4.55,
+      "abs_diff": 4.55
+    },
+    {
+      "groupe": "Les délais de prise en charge",
+      "group_id": "597",
+      "citoyens_count": 0,
+      "professionnels_count": 481,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.45,
+      "diff_pct": -4.45,
+      "abs_diff": 4.45
+    },
+    {
+      "groupe": "Promotion alimentation équilibrée",
+      "group_id": "837",
+      "citoyens_count": 0,
+      "professionnels_count": 472,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.37,
+      "diff_pct": -4.37,
+      "abs_diff": 4.37
+    },
+    {
+      "groupe": "Éducation thérapeutique (ETP)",
+      "group_id": "834",
+      "citoyens_count": 0,
+      "professionnels_count": 472,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.37,
+      "diff_pct": -4.37,
+      "abs_diff": 4.37
+    },
+    {
+      "groupe": "Le manque de médecins généralistes",
+      "group_id": "595",
+      "citoyens_count": 0,
+      "professionnels_count": 461,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.27,
+      "diff_pct": -4.27,
+      "abs_diff": 4.27
+    },
+    {
+      "groupe": "Sensibiliser dès le plus jeune âge (à l'école)",
+      "group_id": "731",
+      "citoyens_count": 1684,
+      "professionnels_count": 0,
+      "citoyens_pct": 4.04,
+      "professionnels_pct": 0.0,
+      "diff_pct": 4.04,
+      "abs_diff": 4.04
+    },
+    {
+      "groupe": "Améliorer l'information et la sensibilisation du public",
+      "group_id": "610",
+      "citoyens_count": 1660,
+      "professionnels_count": 0,
+      "citoyens_pct": 3.99,
+      "professionnels_pct": 0.0,
+      "diff_pct": 3.99,
+      "abs_diff": 3.99
+    },
+    {
+      "groupe": "Limiter l'accès aux écrans et réseaux sociaux",
+      "group_id": "617",
+      "citoyens_count": 1489,
+      "professionnels_count": 0,
+      "citoyens_pct": 3.58,
+      "professionnels_pct": 0.0,
+      "diff_pct": 3.58,
+      "abs_diff": 3.58
+    },
+    {
+      "groupe": "Faciliter l'accès aux spécialistes santé mentale",
+      "group_id": "823",
+      "citoyens_count": 1485,
+      "professionnels_count": 0,
+      "citoyens_pct": 3.57,
+      "professionnels_pct": 0.0,
+      "diff_pct": 3.57,
+      "abs_diff": 3.57
+    }
+  ],
+  "all_results": [
+    {
+      "groupe": "Le manque de moyens humains et financiers",
+      "group_id": "640",
+      "citoyens_count": 0,
+      "professionnels_count": 2534,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 23.47,
+      "diff_pct": -23.47,
+      "abs_diff": 23.47
+    },
+    {
+      "groupe": "Conseil et accompagnement individualisés, personnalisés",
+      "group_id": "777",
+      "citoyens_count": 6499,
+      "professionnels_count": 0,
+      "citoyens_pct": 15.61,
+      "professionnels_pct": 0.0,
+      "diff_pct": 15.61,
+      "abs_diff": 15.61
+    },
+    {
+      "groupe": "La lourdeur administrative et bureaucratie",
+      "group_id": "605",
+      "citoyens_count": 0,
+      "professionnels_count": 1263,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 11.7,
+      "diff_pct": -11.7,
+      "abs_diff": 11.7
+    },
+    {
+      "groupe": "Promotion activité physique et lutte sédentarité",
+      "group_id": "830",
+      "citoyens_count": 0,
+      "professionnels_count": 965,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 8.94,
+      "diff_pct": -8.94,
+      "abs_diff": 8.94
+    },
+    {
+      "groupe": "Le manque de reconnaissance du métier",
+      "group_id": "594",
+      "citoyens_count": 0,
+      "professionnels_count": 857,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 7.94,
+      "diff_pct": -7.94,
+      "abs_diff": 7.94
+    },
+    {
+      "groupe": "La rémunération insuffisante",
+      "group_id": "596",
+      "citoyens_count": 0,
+      "professionnels_count": 752,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 6.96,
+      "diff_pct": -6.96,
+      "abs_diff": 6.96
+    },
+    {
+      "groupe": "Les difficultés d'accès aux soins",
+      "group_id": "600",
+      "citoyens_count": 0,
+      "professionnels_count": 674,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 6.24,
+      "diff_pct": -6.24,
+      "abs_diff": 6.24
+    },
+    {
+      "groupe": "Actions d'information et d'éducation patients",
+      "group_id": "844",
+      "citoyens_count": 0,
+      "professionnels_count": 665,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 6.16,
+      "diff_pct": -6.16,
+      "abs_diff": 6.16
+    },
+    {
+      "groupe": "Le manque de temps et travail en urgence",
+      "group_id": "604",
+      "citoyens_count": 0,
+      "professionnels_count": 623,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 5.77,
+      "diff_pct": -5.77,
+      "abs_diff": 5.77
+    },
+    {
+      "groupe": "La surcharge de travail",
+      "group_id": "625",
+      "citoyens_count": 0,
+      "professionnels_count": 578,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 5.35,
+      "diff_pct": -5.35,
+      "abs_diff": 5.35
+    },
+    {
+      "groupe": "Augmenter le nombre de spécialistes (psychologues, psychiatres)",
+      "group_id": "611",
+      "citoyens_count": 1940,
+      "professionnels_count": 0,
+      "citoyens_pct": 4.66,
+      "professionnels_pct": 0.0,
+      "diff_pct": 4.66,
+      "abs_diff": 4.66
+    },
+    {
+      "groupe": "Améliorer la prise en charge des troubles psychiques",
+      "group_id": "615",
+      "citoyens_count": 1895,
+      "professionnels_count": 0,
+      "citoyens_pct": 4.55,
+      "professionnels_pct": 0.0,
+      "diff_pct": 4.55,
+      "abs_diff": 4.55
+    },
+    {
+      "groupe": "Les délais de prise en charge",
+      "group_id": "597",
+      "citoyens_count": 0,
+      "professionnels_count": 481,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.45,
+      "diff_pct": -4.45,
+      "abs_diff": 4.45
+    },
+    {
+      "groupe": "Promotion alimentation équilibrée",
+      "group_id": "837",
+      "citoyens_count": 0,
+      "professionnels_count": 472,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.37,
+      "diff_pct": -4.37,
+      "abs_diff": 4.37
+    },
+    {
+      "groupe": "Éducation thérapeutique (ETP)",
+      "group_id": "834",
+      "citoyens_count": 0,
+      "professionnels_count": 472,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.37,
+      "diff_pct": -4.37,
+      "abs_diff": 4.37
+    },
+    {
+      "groupe": "Le manque de médecins généralistes",
+      "group_id": "595",
+      "citoyens_count": 0,
+      "professionnels_count": 461,
+      "citoyens_pct": 0.0,
+      "professionnels_pct": 4.27,
+      "diff_pct": -4.27,
+      "abs_diff": 4.27
+    },
+    {
+      "groupe": "Sensibiliser dès le plus jeune âge (à l'école)",
+      "group_id": "731",
+      "citoyens_count": 1684,
+      "professionnels_count": 0,
+      "citoyens_pct": 4.04,
+      "professionnels_pct": 0.0,
+      "diff_pct": 4.04,
+      "abs_diff": 4.04
+    },
+    {
+      "groupe": "Améliorer l'information et la sensibilisation du public",
+      "group_id": "610",
+      "citoyens_count": 1660,
+      "professionnels_count": 0,
+      "citoyens_pct": 3.99,
+      "professionnels_pct": 0.0,
+      "diff_pct": 3.99,
+      "abs_diff": 3.99
+    },
+    {
+      "groupe": "Limiter l'accès aux écrans et réseaux sociaux",
+      "group_id": "617",
+      "citoyens_count": 1489,
+      "professionnels_count": 0,
+      "citoyens_pct": 3.58,
+      "professionnels_pct": 0.0,
+      "diff_pct": 3.58,
+      "abs_diff": 3.58
+    },
+    {
+      "groupe": "Faciliter l'accès aux spécialistes santé mentale",
+      "group_id": "823",
+      "citoyens_count": 1485,
+      "professionnels_count": 0,
+      "citoyens_pct": 3.57,
+      "professionnels_pct": 0.0,
+      "diff_pct": 3.57,
+      "abs_diff": 3.57
+    },
+    {
+      "groupe": "Améliorer les conditions de travail",
+      "group_id": "616",
+      "citoyens_count": 1340,
+      "professionnels_count": 0,
+      "citoyens_pct": 3.22,
+      "professionnels_pct": 0.0,
+      "diff_pct": 3.22,
+      "abs_diff": 3.22
+    },
+    {
+      "groupe": "Rembourser les soins santé mentale",
+      "group_id": "824",
+      "citoyens_count": 1235,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.97,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.97,
+      "abs_diff": 2.97
+    },
+    {
+      "groupe": "Améliorer la détection des troubles santé mentale",
+      "group_id": "614",
+      "citoyens_count": 1220,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.93,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.93,
+      "abs_diff": 2.93
+    },
+    {
+      "groupe": "Former davantage les soignants à la santé mentale",
+      "group_id": "622",
+      "citoyens_count": 1218,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.93,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.93,
+      "abs_diff": 2.93
+    },
+    {
+      "groupe": "Incitation",
+      "group_id": "781",
+      "citoyens_count": 1187,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.85,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.85,
+      "abs_diff": 2.85
+    },
+    {
+      "groupe": "Augmenter les structures et capacités d'accueil",
+      "group_id": "870",
+      "citoyens_count": 1153,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.77,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.77,
+      "abs_diff": 2.77
+    },
+    {
+      "groupe": "Développer la prévention santé mentale",
+      "group_id": "621",
+      "citoyens_count": 1129,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.71,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.71,
+      "abs_diff": 2.71
+    },
+    {
+      "groupe": "Information",
+      "group_id": "772",
+      "citoyens_count": 1098,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.64,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.64,
+      "abs_diff": 2.64
+    },
+    {
+      "groupe": "Développer les espaces d'écoute",
+      "group_id": "730",
+      "citoyens_count": 1059,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.54,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.54,
+      "abs_diff": 2.54
+    },
+    {
+      "groupe": "Suivi et conseil pratique sportive",
+      "group_id": "1310",
+      "citoyens_count": 1014,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.44,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.44,
+      "abs_diff": 2.44
+    },
+    {
+      "groupe": "Développer une vraie politique santé mentale",
+      "group_id": "737",
+      "citoyens_count": 1012,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.43,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.43,
+      "abs_diff": 2.43
+    },
+    {
+      "groupe": "Réduire la charge mentale et le stress",
+      "group_id": "970",
+      "citoyens_count": 971,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.33,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.33,
+      "abs_diff": 2.33
+    },
+    {
+      "groupe": "Lutter contre la stigmatisation santé mentale",
+      "group_id": "971",
+      "citoyens_count": 937,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.25,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.25,
+      "abs_diff": 2.25
+    },
+    {
+      "groupe": "Promouvoir l'activité physique",
+      "group_id": "608",
+      "citoyens_count": 883,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.12,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.12,
+      "abs_diff": 2.12
+    },
+    {
+      "groupe": "Conseils et accompagnement",
+      "group_id": "1399",
+      "citoyens_count": 865,
+      "professionnels_count": 0,
+      "citoyens_pct": 2.08,
+      "professionnels_pct": 0.0,
+      "diff_pct": 2.08,
+      "abs_diff": 2.08
+    },
+    {
+      "groupe": "Rien, j'ai besoin de rien",
+      "group_id": "773",
+      "citoyens_count": 781,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.88,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.88,
+      "abs_diff": 1.88
+    },
+    {
+      "groupe": "Absence d'opinion / Je ne sais pas",
+      "group_id": "721",
+      "citoyens_count": 757,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.82,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.82,
+      "abs_diff": 1.82
+    },
+    {
+      "groupe": "Maintenir un climat social et économique sain",
+      "group_id": "884",
+      "citoyens_count": 755,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.81,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.81,
+      "abs_diff": 1.81
+    },
+    {
+      "groupe": "Encourager le lien social",
+      "group_id": "733",
+      "citoyens_count": 692,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.66,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.66,
+      "abs_diff": 1.66
+    },
+    {
+      "groupe": "Conseils alimentaires, nutritionnels",
+      "group_id": "1701",
+      "citoyens_count": 679,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.63,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.63,
+      "abs_diff": 1.63
+    },
+    {
+      "groupe": "Lutte contre le stress et l'anxiété",
+      "group_id": "770",
+      "citoyens_count": 590,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.42,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.42,
+      "abs_diff": 1.42
+    },
+    {
+      "groupe": "Plus de temps pour faire du sport",
+      "group_id": "1202",
+      "citoyens_count": 578,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.39,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.39,
+      "abs_diff": 1.39
+    },
+    {
+      "groupe": "Lutte contre les addictions",
+      "group_id": "771",
+      "citoyens_count": 561,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.35,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.35,
+      "abs_diff": 1.35
+    },
+    {
+      "groupe": "Prévention, sensibilisation, dépistage",
+      "group_id": "763",
+      "citoyens_count": 556,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.34,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.34,
+      "abs_diff": 1.34
+    },
+    {
+      "groupe": "Promouvoir une qualité de vie saine",
+      "group_id": "734",
+      "citoyens_count": 533,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.28,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.28,
+      "abs_diff": 1.28
+    },
+    {
+      "groupe": "Aides financières ou accompagnement gratuit",
+      "group_id": "1224",
+      "citoyens_count": 486,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.17,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.17,
+      "abs_diff": 1.17
+    },
+    {
+      "groupe": "Lutter contre l'isolement",
+      "group_id": "748",
+      "citoyens_count": 431,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.04,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.04,
+      "abs_diff": 1.04
+    },
+    {
+      "groupe": "Conseils de mon médecin traitant",
+      "group_id": "774",
+      "citoyens_count": 429,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.03,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.03,
+      "abs_diff": 1.03
+    },
+    {
+      "groupe": "Promotion équilibre de vie",
+      "group_id": "766",
+      "citoyens_count": 427,
+      "professionnels_count": 0,
+      "citoyens_pct": 1.03,
+      "professionnels_pct": 0.0,
+      "diff_pct": 1.03,
+      "abs_diff": 1.03
+    },
+    {
+      "groupe": "Lutte contre pollution et pesticides",
+      "group_id": "1314",
+      "citoyens_count": 410,
+      "professionnels_count": 0,
+      "citoyens_pct": 0.98,
+      "professionnels_pct": 0.0,
+      "diff_pct": 0.98,
+      "abs_diff": 0.98
+    }
+  ]
+}

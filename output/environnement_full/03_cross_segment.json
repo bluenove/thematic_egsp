@@ -1,0 +1,178 @@
+{
+  "totals": {
+    "citoyens": 41553,
+    "professionnels": 11263
+  },
+  "divergences": [
+    {
+      "theme": "Conseil et accompagnement individualisés, personnalisés",
+      "citoyens_count": 6499,
+      "citoyens_pct": 15.6,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 15.6
+    },
+    {
+      "theme": "Promotion de l'activité physique et lutte contre la sédentarité",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 965,
+      "pros_pct": 8.6,
+      "diff": -8.6
+    },
+    {
+      "theme": "Des actions d'information et d'éducation auprès des patients",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 665,
+      "pros_pct": 5.9,
+      "diff": -5.9
+    },
+    {
+      "theme": "Éducation thérapeutique (ETP)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 472,
+      "pros_pct": 4.2,
+      "diff": -4.2
+    },
+    {
+      "theme": "Promotion d'une alimentation équilibrée",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 472,
+      "pros_pct": 4.2,
+      "diff": -4.2
+    },
+    {
+      "theme": "Consultations et conseils dédiés à la prévention",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 388,
+      "pros_pct": 3.4,
+      "diff": -3.4
+    }
+  ],
+  "convergences": [
+    {
+      "theme": "Incitation",
+      "citoyens_count": 1187,
+      "citoyens_pct": 2.9,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 2.9
+    },
+    {
+      "theme": "Promotion d'une hygiène de vie saine",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 332,
+      "pros_pct": 2.9,
+      "diff": -2.9
+    },
+    {
+      "theme": "Information",
+      "citoyens_count": 1098,
+      "citoyens_pct": 2.6,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 2.6
+    },
+    {
+      "theme": "Préserver et respecter l'environnement pour réduire l'impact sur la santé",
+      "citoyens_count": 1078,
+      "citoyens_pct": 2.6,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 2.6
+    },
+    {
+      "theme": "Bilan personnalisé",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 291,
+      "pros_pct": 2.6,
+      "diff": -2.6
+    },
+    {
+      "theme": "Suivi et conseil à la pratique sportive adaptée",
+      "citoyens_count": 1014,
+      "citoyens_pct": 2.4,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 2.4
+    },
+    {
+      "theme": "Lutte et accompagnement contre les addictions",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 269,
+      "pros_pct": 2.4,
+      "diff": -2.4
+    },
+    {
+      "theme": "Faire de la prévention dans les écoles",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 261,
+      "pros_pct": 2.3,
+      "diff": -2.3
+    },
+    {
+      "theme": "Réaliser des dépistages systématiques",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 252,
+      "pros_pct": 2.2,
+      "diff": -2.2
+    },
+    {
+      "theme": "Ateliers pratiques (premiers secours, alimentation)",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 252,
+      "pros_pct": 2.2,
+      "diff": -2.2
+    },
+    {
+      "theme": "Conseils et accompagnement",
+      "citoyens_count": 865,
+      "citoyens_pct": 2.1,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 2.1
+    },
+    {
+      "theme": "Rien, j'ai besoin de rien",
+      "citoyens_count": 781,
+      "citoyens_pct": 1.9,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 1.9
+    },
+    {
+      "theme": "Avoir une meilleure qualité et hygiène de vie",
+      "citoyens_count": 779,
+      "citoyens_pct": 1.9,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 1.9
+    },
+    {
+      "theme": "Lutte contre l'isolement social",
+      "citoyens_count": 0,
+      "citoyens_pct": 0.0,
+      "pros_count": 213,
+      "pros_pct": 1.9,
+      "diff": -1.9
+    },
+    {
+      "theme": "Préserver notre système de protection sociale",
+      "citoyens_count": 1646,
+      "citoyens_pct": 4.0,
+      "pros_count": 247,
+      "pros_pct": 2.2,
+      "diff": 1.8
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "citoyens": [
+    {
+      "id": "877240",
+      "text": "Encourager l'activité physique : gymnastique, yoga ...",
+      "context_id": "396"
+    },
+    {
+      "id": "2484873",
+      "text": "Une sécurité Sociale intégrale (comme il me semble en Alsace)",
+      "context_id": "396"
+    },
+    {
+      "id": "699056",
+      "text": "Le retour de l'espérance et de la joie  collective",
+      "context_id": "397"
+    },
+    {
+      "id": "1261550",
+      "text": "L'âge de la retraite doit être augmenté à 67 ans comme dans les autres pays européens.",
+      "context_id": "396"
+    },
+    {
+      "id": "1412899",
+      "text": "La gestion qui conduit à des déficits nous entraine vers une catastrophe .",
+      "context_id": "365"
+    },
+    {
+      "id": "2856884",
+      "text": "La santé devrait être une des 3 priorités de l' Etat.",
+      "context_id": "396"
+    },
+    {
+      "id": "2907347",
+      "text": "Arrêter de regarder les réseaux sociaux et en particulier les infox",
+      "context_id": "397"
+    },
+    {
+      "id": "1651305",
+      "text": "Stopper la marche néo-libérale en matière de santé en France",
+      "context_id": "396"
+    },
+    {
+      "id": "510031",
+      "text": "Mettre fin à la corruption au sein du gouvernement",
+      "context_id": "397"
+    },
+    {
+      "id": "79483",
+      "text": "Améliorer la qualité de l'air dans les écoles (aussi bien contre la pollution que contre les viroses)",
+      "context_id": "396"
+    }
+  ],
+  "professionnels": [
+    {
+      "id": "68440",
+      "text": "Respect des engagements environnementaux de la France",
+      "context_id": "440"
+    },
+    {
+      "id": "2512999",
+      "text": "La complexité administrative et la fragmentation des dispositifs",
+      "context_id": "404"
+    },
+    {
+      "id": "1704830",
+      "text": "Arrêter de privilégier la médecine libérale au détriment de la médecine publique",
+      "context_id": "439"
+    },
+    {
+      "id": "2261975",
+      "text": "Malheureusement je suis pessimiste pour le monde de demain",
+      "context_id": "440"
+    },
+    {
+      "id": "2530282",
+      "text": "Une écoute vraie, de l'empathie, des sourires ,de la bientraitance, du respect.",
+      "context_id": "440"
+    },
+    {
+      "id": "2335244",
+      "text": "Mauvaises conditions  de travail,  faible rémunération  stress",
+      "context_id": "404"
+    },
+    {
+      "id": "1822237",
+      "text": "Renouveller la sécurité sociale pour la garantir aux générations futures",
+      "context_id": "440"
+    },
+    {
+      "id": "2393795",
+      "text": "Violence verbale en officine de la part des patients.",
+      "context_id": "404"
+    },
+    {
+      "id": "114229",
+      "text": "Renforcer la solidarité et les environnements favorables à la santé",
+      "context_id": "440"
+    },
+    {
+      "id": "170096",
+      "text": "Une tutelle administrative souvent hostile aux médecins hospitaliers",
+      "context_id": "404"
+    }
+  ]
+}

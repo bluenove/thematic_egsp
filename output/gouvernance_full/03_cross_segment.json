@@ -1,0 +1,141 @@
+{
+  "divergences": [
+    {
+      "theme": "Manque de moyens humains et financiers",
+      "citoyens_pct": 0,
+      "pros_pct": 5.9,
+      "diff": -5.9,
+      "abs_diff": 5.9
+    },
+    {
+      "theme": "Développer la prévention",
+      "citoyens_pct": 3.4,
+      "pros_pct": 0,
+      "diff": 3.4,
+      "abs_diff": 3.4
+    },
+    {
+      "theme": "Contrôler les fraudes",
+      "citoyens_pct": 3.0,
+      "pros_pct": 0,
+      "diff": 3.0,
+      "abs_diff": 3.0
+    }
+  ],
+  "convergences": [
+    {
+      "theme": "Lourdeur administrative et bureaucratie",
+      "citoyens_pct": 0,
+      "pros_pct": 2.9,
+      "diff": -2.9,
+      "abs_diff": 2.9
+    },
+    {
+      "theme": "Manque de reconnaissance du métier",
+      "citoyens_pct": 0,
+      "pros_pct": 2.0,
+      "diff": -2.0,
+      "abs_diff": 2.0
+    },
+    {
+      "theme": "Rémunération insuffisante",
+      "citoyens_pct": 0,
+      "pros_pct": 1.7,
+      "diff": -1.7,
+      "abs_diff": 1.7
+    },
+    {
+      "theme": "Difficultés d'accès aux soins",
+      "citoyens_pct": 0,
+      "pros_pct": 1.6,
+      "diff": -1.6,
+      "abs_diff": 1.6
+    },
+    {
+      "theme": "Responsabiliser citoyens et professionnels",
+      "citoyens_pct": 1.5,
+      "pros_pct": 0,
+      "diff": 1.5,
+      "abs_diff": 1.5
+    },
+    {
+      "theme": "Contraindre l'installation des professionnels",
+      "citoyens_pct": 1.5,
+      "pros_pct": 0,
+      "diff": 1.5,
+      "abs_diff": 1.5
+    },
+    {
+      "theme": "Manque de temps",
+      "citoyens_pct": 0,
+      "pros_pct": 1.4,
+      "diff": -1.4,
+      "abs_diff": 1.4
+    },
+    {
+      "theme": "Augmenter effectifs et formation",
+      "citoyens_pct": 1.3,
+      "pros_pct": 0,
+      "diff": 1.3,
+      "abs_diff": 1.3
+    },
+    {
+      "theme": "Surcharge de travail",
+      "citoyens_pct": 0,
+      "pros_pct": 1.3,
+      "diff": -1.3,
+      "abs_diff": 1.3
+    },
+    {
+      "theme": "Renforcer l'accès aux soins",
+      "citoyens_pct": 1.2,
+      "pros_pct": 0,
+      "diff": 1.2,
+      "abs_diff": 1.2
+    },
+    {
+      "theme": "Délivrer médicaments à l'unité",
+      "citoyens_pct": 1.2,
+      "pros_pct": 0,
+      "diff": 1.2,
+      "abs_diff": 1.2
+    },
+    {
+      "theme": "Supprimer dépassements d'honoraires",
+      "citoyens_pct": 1.1,
+      "pros_pct": 0,
+      "diff": 1.1,
+      "abs_diff": 1.1
+    },
+    {
+      "theme": "Supprimer l'AME",
+      "citoyens_pct": 1.1,
+      "pros_pct": 0,
+      "diff": 1.1,
+      "abs_diff": 1.1
+    },
+    {
+      "theme": "Délais de prise en charge",
+      "citoyens_pct": 0,
+      "pros_pct": 1.1,
+      "diff": -1.1,
+      "abs_diff": 1.1
+    },
+    {
+      "theme": "Manque de médecins généralistes",
+      "citoyens_pct": 0,
+      "pros_pct": 1.1,
+      "diff": -1.1,
+      "abs_diff": 1.1
+    },
+    {
+      "theme": "Contrôler arrêts maladie",
+      "citoyens_pct": 0.8,
+      "pros_pct": 0,
+      "diff": 0.8,
+      "abs_diff": 0.8
+    }
+  ],
+  "total_citoyens": 90448,
+  "total_pros": 43194
+}

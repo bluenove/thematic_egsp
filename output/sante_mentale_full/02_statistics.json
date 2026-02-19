@@ -1,0 +1,212 @@
+{
+  "tfidf": {
+    "n_features": 500,
+    "top_terms": [
+      {
+        "term": "accompagnement",
+        "score": 4905.39
+      },
+      {
+        "term": "conseil",
+        "score": 2992.64
+      },
+      {
+        "term": "conseils",
+        "score": 2684.54
+      },
+      {
+        "term": "santé",
+        "score": 2493.51
+      },
+      {
+        "term": "prévention",
+        "score": 2236.68
+      },
+      {
+        "term": "incitation",
+        "score": 1542.27
+      },
+      {
+        "term": "travail",
+        "score": 1449.12
+      },
+      {
+        "term": "temps",
+        "score": 1412.88
+      },
+      {
+        "term": "mentale",
+        "score": 1405.48
+      },
+      {
+        "term": "sport",
+        "score": 1303.53
+      },
+      {
+        "term": "mieux",
+        "score": 1275.21
+      },
+      {
+        "term": "santé mentale",
+        "score": 1218.49
+      },
+      {
+        "term": "professionnels",
+        "score": 1211.45
+      },
+      {
+        "term": "vie",
+        "score": 1174.41
+      },
+      {
+        "term": "information",
+        "score": 1133.82
+      },
+      {
+        "term": "personnes",
+        "score": 1083.28
+      },
+      {
+        "term": "charge",
+        "score": 1073.21
+      },
+      {
+        "term": "physique",
+        "score": 1019.24
+      },
+      {
+        "term": "accès",
+        "score": 994.37
+      },
+      {
+        "term": "stress",
+        "score": 979.81
+      },
+      {
+        "term": "informations",
+        "score": 944.09
+      },
+      {
+        "term": "activité",
+        "score": 930.0
+      },
+      {
+        "term": "alimentation",
+        "score": 915.94
+      },
+      {
+        "term": "prise",
+        "score": 846.7
+      },
+      {
+        "term": "sais",
+        "score": 835.26
+      },
+      {
+        "term": "qu",
+        "score": 825.79
+      },
+      {
+        "term": "sociaux",
+        "score": 777.0
+      },
+      {
+        "term": "arrêter",
+        "score": 769.37
+      },
+      {
+        "term": "activité physique",
+        "score": 765.09
+      },
+      {
+        "term": "former",
+        "score": 764.93
+      },
+      {
+        "term": "soins",
+        "score": 737.67
+      },
+      {
+        "term": "écoute",
+        "score": 711.97
+      },
+      {
+        "term": "éducation",
+        "score": 711.42
+      },
+      {
+        "term": "développer",
+        "score": 700.27
+      },
+      {
+        "term": "suivi",
+        "score": 697.34
+      },
+      {
+        "term": "besoin",
+        "score": 688.29
+      },
+      {
+        "term": "prise charge",
+        "score": 684.37
+      },
+      {
+        "term": "médecins",
+        "score": 677.44
+      },
+      {
+        "term": "psy",
+        "score": 673.08
+      },
+      {
+        "term": "réseaux",
+        "score": 652.89
+      },
+      {
+        "term": "gens",
+        "score": 636.74
+      },
+      {
+        "term": "produits",
+        "score": 635.34
+      },
+      {
+        "term": "augmenter",
+        "score": 632.51
+      },
+      {
+        "term": "psychologues",
+        "score": 624.38
+      },
+      {
+        "term": "moyens",
+        "score": 619.04
+      },
+      {
+        "term": "contre",
+        "score": 618.65
+      },
+      {
+        "term": "patients",
+        "score": 616.27
+      },
+      {
+        "term": "réseaux sociaux",
+        "score": 588.57
+      },
+      {
+        "term": "informer",
+        "score": 572.78
+      },
+      {
+        "term": "réduire",
+        "score": 568.61
+      }
+    ]
+  },
+  "volume": {
+    "total": 93691,
+    "citoyens": 82077,
+    "professionnels": 11614
+  }
+}

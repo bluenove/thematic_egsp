@@ -1,0 +1,212 @@
+{
+  "tfidf": {
+    "n_features": 500,
+    "top_terms": [
+      {
+        "term": "santé",
+        "score": 3192.2
+      },
+      {
+        "term": "système",
+        "score": 1579.56
+      },
+      {
+        "term": "médecins",
+        "score": 1567.35
+      },
+      {
+        "term": "prévention",
+        "score": 1513.36
+      },
+      {
+        "term": "soins",
+        "score": 1492.76
+      },
+      {
+        "term": "professionnels",
+        "score": 1093.89
+      },
+      {
+        "term": "mieux",
+        "score": 1014.3
+      },
+      {
+        "term": "sociale",
+        "score": 939.05
+      },
+      {
+        "term": "arrêter",
+        "score": 888.11
+      },
+      {
+        "term": "médicaments",
+        "score": 861.62
+      },
+      {
+        "term": "patients",
+        "score": 861.53
+      },
+      {
+        "term": "charge",
+        "score": 850.78
+      },
+      {
+        "term": "augmenter",
+        "score": 790.0
+      },
+      {
+        "term": "personnes",
+        "score": 789.42
+      },
+      {
+        "term": "système santé",
+        "score": 786.23
+      },
+      {
+        "term": "soignants",
+        "score": 783.07
+      },
+      {
+        "term": "supprimer",
+        "score": 759.05
+      },
+      {
+        "term": "lutter",
+        "score": 741.56
+      },
+      {
+        "term": "sécurité",
+        "score": 725.3
+      },
+      {
+        "term": "sécurité sociale",
+        "score": 690.88
+      },
+      {
+        "term": "professionnels santé",
+        "score": 660.52
+      },
+      {
+        "term": "travail",
+        "score": 640.45
+      },
+      {
+        "term": "accès",
+        "score": 617.1
+      },
+      {
+        "term": "médecine",
+        "score": 611.39
+      },
+      {
+        "term": "prise",
+        "score": 610.98
+      },
+      {
+        "term": "limiter",
+        "score": 606.84
+      },
+      {
+        "term": "mettre",
+        "score": 574.29
+      },
+      {
+        "term": "médicaux",
+        "score": 570.75
+      },
+      {
+        "term": "développer",
+        "score": 570.0
+      },
+      {
+        "term": "réduire",
+        "score": 561.51
+      },
+      {
+        "term": "hôpitaux",
+        "score": 553.29
+      },
+      {
+        "term": "former",
+        "score": 546.77
+      },
+      {
+        "term": "médecin",
+        "score": 546.61
+      },
+      {
+        "term": "fraude",
+        "score": 541.94
+      },
+      {
+        "term": "prendre",
+        "score": 537.94
+      },
+      {
+        "term": "fraudes",
+        "score": 529.51
+      },
+      {
+        "term": "moyens",
+        "score": 524.89
+      },
+      {
+        "term": "payer",
+        "score": 523.81
+      },
+      {
+        "term": "dépenses",
+        "score": 522.3
+      },
+      {
+        "term": "abus",
+        "score": 515.91
+      },
+      {
+        "term": "rendre",
+        "score": 506.14
+      },
+      {
+        "term": "nombre",
+        "score": 501.7
+      },
+      {
+        "term": "ont",
+        "score": 485.35
+      },
+      {
+        "term": "prise charge",
+        "score": 482.57
+      },
+      {
+        "term": "mutuelles",
+        "score": 481.22
+      },
+      {
+        "term": "éviter",
+        "score": 476.47
+      },
+      {
+        "term": "responsabiliser",
+        "score": 462.64
+      },
+      {
+        "term": "améliorer",
+        "score": 461.77
+      },
+      {
+        "term": "doit",
+        "score": 454.11
+      },
+      {
+        "term": "donner",
+        "score": 445.05
+      }
+    ]
+  },
+  "volume": {
+    "total": 61936,
+    "citoyens": 50048,
+    "professionnels": 11888
+  }
+}

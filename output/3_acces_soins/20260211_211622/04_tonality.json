@@ -1,0 +1,456 @@
+{
+  "n_analyzed": 60,
+  "sentiment": {
+    "distribution": {
+      "5 stars": 37,
+      "3 stars": 4,
+      "1 star": 7,
+      "2 stars": 3,
+      "4 stars": 9
+    },
+    "by_public": {
+      "citoyens": {
+        "5 stars": 17,
+        "3 stars": 2,
+        "1 star": 5,
+        "2 stars": 3,
+        "4 stars": 3
+      },
+      "professionnels": {
+        "5 stars": 20,
+        "4 stars": 6,
+        "1 star": 2,
+        "3 stars": 2
+      }
+    }
+  },
+  "tonality": {
+    "distribution": {
+      "témoignage vécu": 7,
+      "inquiétude": 7,
+      "revendicatif": 32,
+      "indignation": 5,
+      "satisfaction": 3,
+      "constructif": 6
+    },
+    "percentages": {
+      "revendicatif": 53.3,
+      "témoignage vécu": 11.7,
+      "inquiétude": 11.7,
+      "constructif": 10.0,
+      "indignation": 8.3,
+      "satisfaction": 5.0
+    },
+    "by_public": {
+      "citoyens": {
+        "témoignage vécu": 5,
+        "inquiétude": 6,
+        "revendicatif": 15,
+        "indignation": 2,
+        "satisfaction": 1,
+        "constructif": 1
+      },
+      "professionnels": {
+        "satisfaction": 2,
+        "revendicatif": 17,
+        "témoignage vécu": 2,
+        "constructif": 5,
+        "indignation": 3,
+        "inquiétude": 1
+      }
+    },
+    "dominant": "revendicatif"
+  },
+  "detailed_sample": [
+    {
+      "id": "142995",
+      "public": "citoyens",
+      "text_preview": "trouver un médecin spécialiste et aux urgences hospitalières",
+      "sentiment_top": "5 stars",
+      "tonality_top": "témoignage vécu",
+      "tonality_score": 0.1961,
+      "tonality_all": {
+        "témoignage vécu": 0.1961,
+        "constructif": 0.1657,
+        "revendicatif": 0.1447
+      }
+    },
+    {
+      "id": "1512810",
+      "public": "citoyens",
+      "text_preview": "il est difficile de trouver des rendez vous pour certains spécialistes (rhumato / dermato / neuropéd",
+      "sentiment_top": "3 stars",
+      "tonality_top": "inquiétude",
+      "tonality_score": 0.3022,
+      "tonality_all": {
+        "inquiétude": 0.3022,
+        "témoignage vécu": 0.179,
+        "revendicatif": 0.1354
+      }
+    },
+    {
+      "id": "1422343",
+      "public": "citoyens",
+      "text_preview": "Longue attente et prise en charge très médiocre aux urgences de Saint-Nazaire.",
+      "sentiment_top": "1 star",
+      "tonality_top": "inquiétude",
+      "tonality_score": 0.3528,
+      "tonality_all": {
+        "inquiétude": 0.3528,
+        "indignation": 0.3132,
+        "revendicatif": 0.1195
+      }
+    },
+    {
+      "id": "532073",
+      "public": "citoyens",
+      "text_preview": "6h d'attente aux urgences",
+      "sentiment_top": "1 star",
+      "tonality_top": "inquiétude",
+      "tonality_score": 0.317,
+      "tonality_all": {
+        "inquiétude": 0.317,
+        "indignation": 0.1944,
+        "témoignage vécu": 0.1676
+      }
+    },
+    {
+      "id": "1081428",
+      "public": "citoyens",
+      "text_preview": "au Brésil où j'ai habité, que ce soit chez le médecin généraliste ou chez le gynécologue, les profes",
+      "sentiment_top": "5 stars",
+      "tonality_top": "témoignage vécu",
+      "tonality_score": 0.2695,
+      "tonality_all": {
+        "témoignage vécu": 0.2695,
+        "constructif": 0.2157,
+        "revendicatif": 0.1468
+      }
+    },
+    {
+      "id": "520423",
+      "public": "citoyens",
+      "text_preview": "avoir de meilleurs remboursements de la sécu sans passer par une mutuelle",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.1771,
+      "tonality_all": {
+        "revendicatif": 0.1771,
+        "indignation": 0.1531,
+        "témoignage vécu": 0.1441
+      }
+    },
+    {
+      "id": "723176",
+      "public": "citoyens",
+      "text_preview": "Consacrer des moyens importants à nos systèmes de santé plutôt qu'augmenter nos budgets militaires.",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2374,
+      "tonality_all": {
+        "revendicatif": 0.2374,
+        "indignation": 0.1575,
+        "inquiétude": 0.1567
+      }
+    },
+    {
+      "id": "55093",
+      "public": "citoyens",
+      "text_preview": "Revoir le modèle de financement qui ne peut tenir sur les seuls salariés et actifs.",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2512,
+      "tonality_all": {
+        "revendicatif": 0.2512,
+        "indignation": 0.208,
+        "inquiétude": 0.158
+      }
+    },
+    {
+      "id": "159573",
+      "public": "citoyens",
+      "text_preview": "Plus de prévention, plus vite une pathologie est détectée plus facilement elle est soignée",
+      "sentiment_top": "5 stars",
+      "tonality_top": "témoignage vécu",
+      "tonality_score": 0.1891,
+      "tonality_all": {
+        "témoignage vécu": 0.1891,
+        "constructif": 0.1715,
+        "revendicatif": 0.1589
+      }
+    },
+    {
+      "id": "1568699",
+      "public": "citoyens",
+      "text_preview": "Valoriser les métiers de santé",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2375,
+      "tonality_all": {
+        "revendicatif": 0.2375,
+        "témoignage vécu": 0.19,
+        "constructif": 0.1475
+      }
+    },
+    {
+      "id": "1109420",
+      "public": "citoyens",
+      "text_preview": "Rendre plus accessible les complémentaire santé sont devenus trop chères",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2338,
+      "tonality_all": {
+        "revendicatif": 0.2338,
+        "indignation": 0.2151,
+        "inquiétude": 0.1594
+      }
+    },
+    {
+      "id": "2823449",
+      "public": "citoyens",
+      "text_preview": "Protéger et garantir la santé de tous sans différences de revenus",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2303,
+      "tonality_all": {
+        "revendicatif": 0.2303,
+        "constructif": 0.158,
+        "témoignage vécu": 0.1387
+      }
+    },
+    {
+      "id": "1908119",
+      "public": "citoyens",
+      "text_preview": "Il faut pas la santé à deux vitesses en gros la santé pour les pauvres et la santé pour les riches",
+      "sentiment_top": "2 stars",
+      "tonality_top": "indignation",
+      "tonality_score": 0.1982,
+      "tonality_all": {
+        "indignation": 0.1982,
+        "inquiétude": 0.1849,
+        "revendicatif": 0.1784
+      }
+    },
+    {
+      "id": "97668",
+      "public": "citoyens",
+      "text_preview": "que notre modèle social perdure et s'améliore pour que demain chacun puisse se soigner sans renoncer",
+      "sentiment_top": "5 stars",
+      "tonality_top": "témoignage vécu",
+      "tonality_score": 0.3223,
+      "tonality_all": {
+        "témoignage vécu": 0.3223,
+        "revendicatif": 0.1856,
+        "constructif": 0.1384
+      }
+    },
+    {
+      "id": "425550",
+      "public": "citoyens",
+      "text_preview": "Je souhaite que l'on puisse garder ce système de santé, et que l'on règle les problèmes de déserts m",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2411,
+      "tonality_all": {
+        "revendicatif": 0.2411,
+        "constructif": 0.1552,
+        "inquiétude": 0.1344
+      }
+    },
+    {
+      "id": "1225001",
+      "public": "citoyens",
+      "text_preview": "Il faut 6 mois pour avoir un rdv chez mon médecin. Je vis dans un désert médical.",
+      "sentiment_top": "1 star",
+      "tonality_top": "témoignage vécu",
+      "tonality_score": 0.243,
+      "tonality_all": {
+        "témoignage vécu": 0.243,
+        "inquiétude": 0.2087,
+        "revendicatif": 0.1847
+      }
+    },
+    {
+      "id": "2078248",
+      "public": "citoyens",
+      "text_preview": "J'ai été particulièrement déçue et traumatisée par les urgences de l'hôpital public où des agents de",
+      "sentiment_top": "2 stars",
+      "tonality_top": "inquiétude",
+      "tonality_score": 0.3505,
+      "tonality_all": {
+        "inquiétude": 0.3505,
+        "indignation": 0.3492,
+        "revendicatif": 0.1085
+      }
+    },
+    {
+      "id": "1716759",
+      "public": "citoyens",
+      "text_preview": "Je pense qu'il est vraiment temps de remettre du sens dans chacun des actes, de s'appuyer sur des va",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2632,
+      "tonality_all": {
+        "revendicatif": 0.2632,
+        "témoignage vécu": 0.1762,
+        "constructif": 0.1615
+      }
+    },
+    {
+      "id": "1650499",
+      "public": "citoyens",
+      "text_preview": "Embaucher urgemment des médecins étrangers compétents (et les payer correctement !), en attendant d'",
+      "sentiment_top": "1 star",
+      "tonality_top": "indignation",
+      "tonality_score": 0.3712,
+      "tonality_all": {
+        "indignation": 0.3712,
+        "inquiétude": 0.2775,
+        "revendicatif": 0.1673
+      }
+    },
+    {
+      "id": "872157",
+      "public": "citoyens",
+      "text_preview": "Simplifier l'accès aux études de santé pour diminuer le recours aux soignants étrangers, obliger les",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2322,
+      "tonality_all": {
+        "revendicatif": 0.2322,
+        "inquiétude": 0.1655,
+        "indignation": 0.1469
+      }
+    },
+    {
+      "id": "1899679",
+      "public": "citoyens",
+      "text_preview": "Augmentation du nombre de médecins avec création d'université sur tout le territoire afin de former ",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2384,
+      "tonality_all": {
+        "revendicatif": 0.2384,
+        "constructif": 0.1517,
+        "témoignage vécu": 0.135
+      }
+    },
+    {
+      "id": "1899643",
+      "public": "citoyens",
+      "text_preview": "Toute personne, quelle que soit sa situation financière, doit pouvoir bénéficier d'un bon niveau de ",
+      "sentiment_top": "4 stars",
+      "tonality_top": "satisfaction",
+      "tonality_score": 0.1801,
+      "tonality_all": {
+        "satisfaction": 0.1801,
+        "revendicatif": 0.1799,
+        "témoignage vécu": 0.166
+      }
+    },
+    {
+      "id": "988632",
+      "public": "citoyens",
+      "text_preview": "On donne des milliards d'entreprises pour des allégements de charges, alors que cet argent pourrait ",
+      "sentiment_top": "1 star",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2958,
+      "tonality_all": {
+        "revendicatif": 0.2958,
+        "indignation": 0.2499,
+        "inquiétude": 0.2019
+      }
+    },
+    {
+      "id": "2416876",
+      "public": "citoyens",
+      "text_preview": "J'aimerais que les Français prennent conscience qu'ils ont un système de protection sociale unique a",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2646,
+      "tonality_all": {
+        "revendicatif": 0.2646,
+        "inquiétude": 0.1471,
+        "témoignage vécu": 0.1321
+      }
+    },
+    {
+      "id": "215969",
+      "public": "citoyens",
+      "text_preview": "Je n'ai plus de médecin et je ne peux donc pas avoir de suivi par un médecin référent ce qui m'oblig",
+      "sentiment_top": "3 stars",
+      "tonality_top": "inquiétude",
+      "tonality_score": 0.2657,
+      "tonality_all": {
+        "inquiétude": 0.2657,
+        "indignation": 0.2032,
+        "revendicatif": 0.1612
+      }
+    },
+    {
+      "id": "2382055",
+      "public": "citoyens",
+      "text_preview": "En Provence Alpes Côte d'Azur, certains rendez-vous de neurologues sont déjà pris jusqu'à avril 2027",
+      "sentiment_top": "4 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.2116,
+      "tonality_all": {
+        "revendicatif": 0.2116,
+        "inquiétude": 0.1881,
+        "témoignage vécu": 0.1678
+      }
+    },
+    {
+      "id": "1398738",
+      "public": "citoyens",
+      "text_preview": "Ne distribuer que les médicaments nécessaires (par unité) cela éviterait le gaspillage.",
+      "sentiment_top": "4 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.1968,
+      "tonality_all": {
+        "revendicatif": 0.1968,
+        "indignation": 0.1794,
+        "inquiétude": 0.1479
+      }
+    },
+    {
+      "id": "590399",
+      "public": "citoyens",
+      "text_preview": "Mieux rembourser les médecines alternatives et complémentaires.",
+      "sentiment_top": "5 stars",
+      "tonality_top": "constructif",
+      "tonality_score": 0.1955,
+      "tonality_all": {
+        "constructif": 0.1955,
+        "revendicatif": 0.1762,
+        "satisfaction": 0.1393
+      }
+    },
+    {
+      "id": "1596186",
+      "public": "citoyens",
+      "text_preview": "Qu'on arrive à trouver l'équilibre dans notre système de santé, permettant une santé accessible mais",
+      "sentiment_top": "5 stars",
+      "tonality_top": "revendicatif",
+      "tonality_score": 0.184,
+      "tonality_all": {
+        "revendicatif": 0.184,
+        "constructif": 0.1666,
+        "inquiétude": 0.1439
+      }
+    },
+    {
+      "id": "983206",
+      "public": "citoyens",
+      "text_preview": "un système sur lequel on puisse compter à l'avenir, il y en a assez de se poser la question est-ce q",
+      "sentiment_top": "2 stars",
+      "tonality_top": "inquiétude",
+      "tonality_score": 0.3128,
+      "tonality_all": {
+        "inquiétude": 0.3128,
+        "indignation": 0.2213,
+        "revendicatif": 0.2126
+      }
+    }
+  ]
+}

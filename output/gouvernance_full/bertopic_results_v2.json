@@ -1,0 +1,704 @@
+{
+  "n_topics": 29,
+  "n_verbatims": 30000,
+  "n_outliers": 11084,
+  "coverage_pct": 63.1,
+  "topics": [
+    {
+      "id": 0,
+      "count": 6618,
+      "pct": 22.1,
+      "keywords": [
+        "santé",
+        "système santé",
+        "soins",
+        "système",
+        "médicaux",
+        "médecins",
+        "accès",
+        "accès soins",
+        "patients",
+        "soignants"
+      ],
+      "examples": [
+        "Ne pas détruire notre système de santé",
+        "Etre plus vigilant sur les arrêts maladie.",
+        "Moins d'administratif et plus d'actifs sur le terrain. Réorganiser le système en profondeur en faisant participer tous les concernés mais surtout sans l'industrie pharma",
+        "légiférer pour limiter le plus possible le recours à la médecine mercantile",
+        "Avoir accès à des médecins, et spécialistes"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 1325,
+      "pct": 4.4,
+      "keywords": [
+        "sociale",
+        "sécurité sociale",
+        "sécurité",
+        "protection sociale",
+        "protection",
+        "sociales",
+        "retraite",
+        "mutuelles",
+        "âgées",
+        "personnes âgées"
+      ],
+      "examples": [
+        "ouvrir une réflexion stratégique sur l’avenir de la protection sociale, afin de permettre à ses différentes branches d’adapter leurs outils, leurs prestations et leurs modes d’intervention pour anticiper et répondre efficacement aux impacts sanitaires, sociaux, économiques et territoriaux du changement climatique.",
+        "retraité",
+        "Arrêter de faire profiter le reste du monde de notre protection sociale car on nous rembourse de moins en moins alors qu'on cotise chaques mois",
+        "Inclure les remboursements liés aux mutuelles au sein de la sécurité sociale",
+        "Maintenir les personnes âgées a domicile avec PDS formés"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 1168,
+      "pct": 3.9,
+      "keywords": [
+        "français",
+        "france",
+        "pays",
+        "système",
+        "soigner",
+        "soins",
+        "personnes",
+        "système santé",
+        "santé",
+        "arrêter"
+      ],
+      "examples": [
+        "Qu'on préserve la qualité de la médecine française",
+        "Supprimer l'AME et privilégiés les soins aux français",
+        "Acces aux soins que pour les francais comme c’est fait dans d’autres pays (plus de protectionisme)",
+        "L’impression que le public est toujours priorisé au libéral",
+        "tout est\" dû\" dans le système de soin français"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 941,
+      "pct": 3.1,
+      "keywords": [
+        "médicaments",
+        "gaspillage",
+        "prix",
+        "prescriptions",
+        "éviter",
+        "traitements",
+        "donner",
+        "nombre",
+        "profits",
+        "traitement"
+      ],
+      "examples": [
+        "Sortir la santé des logiques marchandes du privé (favoriser la recherche publique, supprimer les brevets sur les médicaments...)",
+        "Prix élevés sur les médicaments innovants pour une période limitée, plus ou moins longue suivant les coûts de recherche et/ou l'efficacité.",
+        "REMBOURSEMENT DES MEDICAMENTS  A REVOIR",
+        "Ne plus enrichir bigpharma et mieux rémunérer les professionnels de la santé.",
+        "Interdire Enfin la main-mise de l'industrie pharmaceutique sur notre pauvre système de fausse santé chimique occidentale."
+      ]
+    },
+    {
+      "id": 4,
+      "count": 864,
+      "pct": 2.9,
+      "keywords": [
+        "environnement",
+        "alimentation",
+        "nature",
+        "vie",
+        "alimentaire",
+        "impact",
+        "santé",
+        "qualité",
+        "compte",
+        "prendre"
+      ],
+      "examples": [
+        "Limiter la pollution , ne pas avoir de discrimination dans les lieux de santé",
+        "aller vers une approche de santé plus globale : liens santé-environnement",
+        "Passer enfin à la transition écologique...",
+        "respect de l'environnement naturel",
+        "faire de la prévention au niveau alimentaire, le cerveau principale étant notre estomac , beaucoup de maladies pourraient peu etre prévisible?"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 789,
+      "pct": 2.6,
+      "keywords": [
+        "administratives",
+        "politiques",
+        "administrative",
+        "administratif",
+        "privé",
+        "politique",
+        "public",
+        "citoyens",
+        "gouvernement",
+        "service"
+      ],
+      "examples": [
+        "Reduire la bureaucratie",
+        "La volonté politique d'abord, exprimée par des citoyen(ne)s éclairé(e)s conscients des moyens nécessaires",
+        "Limiter la bureaucratie",
+        "Faire de la marche à pieds une grande cause nationale !",
+        "Les députés doivent défendre leurs mandat tous les ans devant leur électeurs"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 763,
+      "pct": 2.5,
+      "keywords": [
+        "solidarité",
+        "système",
+        "chacun",
+        "solidaire",
+        "actuel",
+        "humain",
+        "conserver",
+        "systeme",
+        "garder",
+        "monde"
+      ],
+      "examples": [
+        "Que ce système perdure et soit mieux géré comme une mutuelle qui de doit pas avoir de déficite et de profits. Ne plus laisser les politiques gerer ce système car ils ponctionnent dedans pour pleins d'autres choses.",
+        "Conserver la solidarité",
+        "Prendre soin tous les uns des autres",
+        "La solidarité",
+        "Que chacun participe plus"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 756,
+      "pct": 2.5,
+      "keywords": [
+        "taxer",
+        "financement",
+        "budget",
+        "riches",
+        "dépenses",
+        "cotisations",
+        "mutuelles",
+        "revenus",
+        "payer",
+        "remboursements"
+      ],
+      "examples": [
+        "Supprimer ou réduire  drastiquement le financement  des",
+        "Baisse des paniers moyens et des remboursements mutuelles",
+        "Des tarifs sans dépassements",
+        "la recherche de moyens supplémentaires de financement",
+        "Remboursement"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 691,
+      "pct": 2.3,
+      "keywords": [
+        "travail",
+        "professionnels",
+        "personnel",
+        "manque",
+        "arrêts",
+        "profession",
+        "reconnaissance",
+        "professionnel",
+        "conditions",
+        "travailler"
+      ],
+      "examples": [
+        "Le manque de personnel",
+        "glissements de tâches",
+        "professionnaliser le personnel des Ehpad et mieux les rétribuer",
+        "trouver des professionnels disponible",
+        "Ne rien décider sans les professionnels de terrain"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 690,
+      "pct": 2.3,
+      "keywords": [
+        "éducation",
+        "enfants",
+        "jeunes",
+        "générations",
+        "école",
+        "dès",
+        "prévention",
+        "parents",
+        "futures",
+        "santé"
+      ],
+      "examples": [
+        "Les encourager à faire le stage à la campagne, bonus pour leurs dossiers scolaires.",
+        "Faire peut être un retour \"en arrière\" en promouvant un habitat transgenerationnel familial en aidant les enfants à accueillir leur parents chez eux",
+        "Que la jeune génération retrouve l’engouement pour le soin",
+        "Développer la confiance en soi et le respect mutuel dès le plus jeune âge (avant 8 ans).",
+        "apprendre aux enfants à se divertir et à s'aérer au lieu de s'abrutir devant les écrans."
+      ]
+    },
+    {
+      "id": 10,
+      "count": 625,
+      "pct": 2.1,
+      "keywords": [
+        "lutter",
+        "abus",
+        "lutte",
+        "carte",
+        "chasse",
+        "contrôles",
+        "contrôle",
+        "sanctionner",
+        "contrôler",
+        "professionnels"
+      ],
+      "examples": [
+        "En tout premier lieu la lutte contre les “fraudes” les abus de remboursements sur pathologies “légères”",
+        "Pénaliser très fortement les fraudeurs de toutes sortes.",
+        "Lutter contre la fraude aux prestations (patients) car nous en avons la possibilité",
+        "Suppression de la fraude et des gens qui profitent du système",
+        "Stopper la fraude et les fausses cartes vitales"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 611,
+      "pct": 2.0,
+      "keywords": [
+        "mentale",
+        "domicile",
+        "personnes",
+        "santé",
+        "prise",
+        "charge",
+        "prise charge",
+        "aide",
+        "physique",
+        "situation"
+      ],
+      "examples": [
+        "Passer plus de temps dans la nature: synonyme de santé mentale par l'apprentissage et l'émerveillement que cela permet",
+        "Que la santé Physique et Mentale sois mieux écouter et pris en compte",
+        "La prise en charge médicale / le logement des personnes / la reconnaissance des troubles de la santé mentale",
+        "Soigner les pauvres pour ne plus les laisser dans la rue: santé physique mentale et dignité sociale",
+        "Faciliter le maintien à domicile des personnes en perte d'autonomie."
+      ]
+    },
+    {
+      "id": 12,
+      "count": 486,
+      "pct": 1.6,
+      "keywords": [
+        "contrôles",
+        "voir",
+        "contrôle",
+        "sécu",
+        "arrêter",
+        "charge",
+        "meilleur",
+        "mieux",
+        "cmu",
+        "stop"
+      ],
+      "examples": [
+        "avec l'IA un premier tri peut être fait !",
+        "Gérer correctement",
+        "Fermer la SS",
+        "Cotisez!",
+        "entraide"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 425,
+      "pct": 1.4,
+      "keywords": [
+        "prévention",
+        "développer prévention",
+        "développer",
+        "information",
+        "renforcer",
+        "campagnes",
+        "investir",
+        "améliorer",
+        "accent",
+        "davantage"
+      ],
+      "examples": [
+        "Mettre l'accent sur la prévention et responsabiliser les individus qui attendent tout du service public.",
+        "Oui, faire de la prévention me semble le plus important.",
+        "Améliorer la prévention être plus incitatif",
+        "La prévention systématique",
+        "De  la prévention dans tous les domaines"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 291,
+      "pct": 1.0,
+      "keywords": [
+        "physique",
+        "activité",
+        "activités",
+        "école",
+        "alimentation",
+        "inciter",
+        "exercice",
+        "pratique",
+        "physiques",
+        "prévention"
+      ],
+      "examples": [
+        "Exercice physique quotidien.",
+        "Plus de sport à l'école",
+        "Prendre en compte les bienfaits, gratuits pour la caisse de sécurité sociale, de l'activité physique et sportive.",
+        "Proposer plus de sport, dans tous les milieux, toutes catégories, tous âges",
+        "Apprendre ce qu'est la santé et comment la conserver (sport, alimentation, lien social........) à l'école"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 281,
+      "pct": 0.9,
+      "keywords": [
+        "manque",
+        "moyens",
+        "rémunération",
+        "salaire",
+        "faible",
+        "bas",
+        "reconnaissance",
+        "salaires",
+        "mauvaise",
+        "absence"
+      ],
+      "examples": [
+        "Le manque de moyens",
+        "manque de moyens",
+        "Mauvaise rémunération et mauvaise reconnaissance",
+        "manque de structures de soin",
+        "rémunération insuffisante pour les généraliste"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 280,
+      "pct": 0.9,
+      "keywords": [
+        "abus",
+        "contrôler",
+        "contrôles",
+        "contrôle",
+        "sanctionner",
+        "limiter",
+        "patients",
+        "comportements",
+        "lutter",
+        "professionnels"
+      ],
+      "examples": [
+        "Limiter les abus des patients",
+        "Une justice intraitable avec les abus",
+        "Faire plus de contrôle combien de gens abusent du système de santé nous sommes dans une urgence et il faut absolument vérifier dossier par dossier et remettre au travail, tous ces feignants qui abusent du système de santé",
+        "violence, sous effectif, manque de psychiaytre",
+        "patients difficiles parfois violents"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 231,
+      "pct": 0.8,
+      "keywords": [
+        "spécialistes",
+        "soins",
+        "dermato",
+        "rembourser",
+        "médecins",
+        "exemple",
+        "mieux rembourser",
+        "charge",
+        "mieux",
+        "prix"
+      ],
+      "examples": [
+        "Augmenter le temps de travail des médecins libéraux et dentistes (en général)",
+        "Contraindre les dermatologues à ne pas faire que se l'esthétique",
+        "les soins dentaires sont tres chers (protheses) et tres mal remboursés",
+        "Développer la visio conférence en 1ère intention avec des médecins spécialistes (dermatologues par exemple), en envisageant le présentiel si besoin en 2ème intention =&gt; réduction des temps de prise en charge.",
+        "augmenter le nombre de médecins généralistes, spécialistes, dentistes..."
+      ]
+    },
+    {
+      "id": 18,
+      "count": 206,
+      "pct": 0.7,
+      "keywords": [
+        "attente",
+        "temps",
+        "délais",
+        "manque",
+        "rendez",
+        "rdv",
+        "longs",
+        "prise",
+        "long",
+        "administrative"
+      ],
+      "examples": [
+        "Liste d'attente",
+        "Le temps",
+        "Manque de temps",
+        "liste d'attente surchargée",
+        "Manque de temps"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 196,
+      "pct": 0.7,
+      "keywords": [
+        "honoraires",
+        "dépassements",
+        "dépassements honoraires",
+        "limiter",
+        "interdire",
+        "interdiction",
+        "spécialistes",
+        "supprimer",
+        "médecins",
+        "suppression"
+      ],
+      "examples": [
+        "Trouver le moyen d'arrêter les dépassements d'honoraires de + en + courants et .. faramineux",
+        "limiter les dépassements d'honoraires des professionnels de santé en contractualisant des accords de bon usage des sons avec l'assurance maladie",
+        "Rendre les dépassements d'honoraires pour toutes les interventions illégaux",
+        "Mieux rémunérer les soignants de telle façon qu'ils n'aient pas à recourir aux dépassements d'honoraires",
+        "Revoir complète le système des honoraire medicaux"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 115,
+      "pct": 0.4,
+      "keywords": [
+        "interdire",
+        "utilisation",
+        "environnement",
+        "interdiction",
+        "respecter",
+        "nature",
+        "usage",
+        "arrêter",
+        "conséquences",
+        "traiter"
+      ],
+      "examples": [
+        "Arrêter les pesticides",
+        "diminuer pollution/perturbateurs endocriniens",
+        "Que les pouvoirs publics agissent enfin pour arrêter d'empoisonner leurs populations (pesticides,...)",
+        "Faire payer la dépollution  aux pollueurs. Restreindre l'utilisation des pesticides.  Limiter l'utilisation des smartphones, surtout avant 20 ans.  Lutter contre la fraude des professionnels, surtout dans les centres de santé privés.",
+        "Lutter contre les perturbateurs endocriniens"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 91,
+      "pct": 0.3,
+      "keywords": [
+        "recherche",
+        "chercheurs",
+        "investir",
+        "développer",
+        "favoriser",
+        "progrès",
+        "moyens",
+        "financer",
+        "publique",
+        "études"
+      ],
+      "examples": [
+        "Mais une recherche de la qualite et de la science",
+        "augmenter les moyens pour la recherche",
+        "Plus de recherches et de prises en charge",
+        "Qu'il y est davantage de moyens donnés à la recherche",
+        "reconnaître et promouvoir la notion et même le statut d'expert du vécu au sein d'un approche scientifique"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 84,
+      "pct": 0.3,
+      "keywords": [
+        "enfants",
+        "obligations",
+        "maladies",
+        "obligation",
+        "efficace",
+        "covid",
+        "gens",
+        "genre",
+        "obligatoires",
+        "laisser"
+      ],
+      "examples": [
+        "cesser de tuer les gens avec les faux vaccins",
+        "Ouvrir les soins à d'autres professions (vaccins aux IDE, IPA,...)",
+        "mieux empecher la desinformation médicale (vaccins, etc)",
+        "L obligation vaccinale deguisé en utilisant des menaces et contraintes, peur des gens",
+        "Conditionner les aides sociales au respect des lois sanitaires (vaccination, suivis thérapeutiques etc.."
+      ]
+    },
+    {
+      "id": 23,
+      "count": 77,
+      "pct": 0.3,
+      "keywords": [
+        "cancer",
+        "maladies",
+        "recherche",
+        "trouver",
+        "tôt",
+        "jeunes",
+        "soigner",
+        "accepter",
+        "espoir",
+        "maladie"
+      ],
+      "examples": [
+        "Aider la recherche afin d'éradiquer le cancer sous toutes ses formes",
+        "Fond d'état pour les maladies comme le cancer (ex : cancer du poumon sauf pour les fumeurs) ou autres maladies rares",
+        "Que la recherche avance et qu on puisse soigner le cancer, l asthme, la maladie de Charcot.... Et tant d autres",
+        "L'urgence pour moi c'est vraiment d'offrir de meilleures conditions de vie (moins de pollution tous azimuts), on n'a jamais vu autant de cas de cancers, TND ... Une épidémie cachée par les lobbys... C'est affolant",
+        "plus d’argent pour la recherche le cancer"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 74,
+      "pct": 0.2,
+      "keywords": [
+        "consultations",
+        "consultation",
+        "examens",
+        "délais",
+        "prix",
+        "complémentaires",
+        "obtenir",
+        "multiples",
+        "réaliser",
+        "rdv"
+      ],
+      "examples": [
+        "PS : certains items n'avait pas autre , alors cela limite et oriente la consultation",
+        "Évitons les consultations inutiles et les ordonnances pour rien.",
+        "Sensibiliser les gens pour limiter la sur-consultation, si besoin augmenter le reste à charge sur certains actes",
+        "Au profit de consultations d'expertise.",
+        "Diminuer les délais entre les consultations des différents protagonistes quand un bilan initial est correctement effectué"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 61,
+      "pct": 0.2,
+      "keywords": [
+        "confort",
+        "cures",
+        "rembourser",
+        "médicaments",
+        "soins",
+        "remboursement",
+        "réduire",
+        "remboursements",
+        "dépenses",
+        "limiter"
+      ],
+      "examples": [
+        "Bloquer cert1ins remboursement de confort ( lunettes ) à une fois tt les 5ans, abus",
+        "Développer le thermalisme",
+        "Cesser de rembourser les médicaments \"de confort\"",
+        "Etablir un forfait annuel à ne pas dépasser pour les soins de confort",
+        "Que les dépenses de \"confort\" ne soient plus remboursées : cures, ostéopathes..."
+      ]
+    },
+    {
+      "id": 26,
+      "count": 60,
+      "pct": 0.2,
+      "keywords": [
+        "acteurs",
+        "organismes",
+        "manque",
+        "différents",
+        "travailler",
+        "améliorer",
+        "lien",
+        "difficultés",
+        "travaillent",
+        "mêmes"
+      ],
+      "examples": [
+        "coopération",
+        "partenariat de plus en plus défaillant",
+        "Améliorer la cooperation",
+        "Doublons , organismes qui travaillent sur les mêmes sujets",
+        "Manque de cohésion"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 59,
+      "pct": 0.2,
+      "keywords": [
+        "écoute",
+        "écouter",
+        "lieux",
+        "communication",
+        "terrain",
+        "temps",
+        "sens",
+        "lien",
+        "corps",
+        "créer"
+      ],
+      "examples": [
+        "l'écoute",
+        "Des lieux de rencontres conviviaux et sécurisés pour éviter l'isolement",
+        "Trop facile de ne pas écouter les personnes qui sont la vache à lait du système .....",
+        "Être à l'écoute de son corps",
+        "L'absence d'écoute en vers les problèmes remontés"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 58,
+      "pct": 0.2,
+      "keywords": [
+        "vie",
+        "fin",
+        "droit",
+        "loi",
+        "personnes",
+        "enfin",
+        "ehpad",
+        "aide",
+        "part",
+        "simplement"
+      ],
+      "examples": [
+        "Donner les moyens pour que les personnes malades, dépendantes puissent vivre dignement jusqu'à leur fin de vie",
+        "Mourir dignement",
+        "Finalisons la loi sur la fin de vie de toute urgence.",
+        "Une meilleure santé  pour  tous et l’aide à mourir dans la dignité .",
+        "ce n'est pas très optimiste, mais j'aimerais vraiment que l'assistance à mourir soit légalisée pour les personnes en grande souffrance ou dépendantes : bref toutes celles qui n'ont plus grand chose à attendre de la vie que souffrance et ennui ..."
+      ]
+    }
+  ]
+}

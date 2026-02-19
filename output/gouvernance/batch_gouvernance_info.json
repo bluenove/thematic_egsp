@@ -1,0 +1,18 @@
+{
+  "batch_ids": [
+    {
+      "batch_id": "msgbatch_01Sp8TupjrTXWAyvH5qD1QYf",
+      "n_requests": 100000,
+      "index": 0
+    },
+    {
+      "batch_id": "msgbatch_01BoHjfXmxx45y1XScd8aQVT",
+      "n_requests": 33642,
+      "index": 1
+    }
+  ],
+  "n_total": 133642,
+  "theme": "gouvernance",
+  "model": "claude-haiku-4-5-20251001",
+  "submitted_at": "2026-02-15T21:24:12.168854"
+}

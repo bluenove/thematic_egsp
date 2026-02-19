@@ -1,0 +1,21 @@
+{
+  "theme_key": "1_prevention",
+  "theme_name": "Prévention",
+  "all_context_ids": [393, 394, 396, 437, 439],
+  "all_analysis_ids": [373, 374, 417, 437],
+  "citoyens_context_ids": [393, 394, 396],
+  "pros_context_ids": [437, 439],
+  "total_verbatims": 147392,
+  "groups": [],
+  "verbatims_sample": {
+    "citoyens": [],
+    "professionnels": []
+  },
+  "questions": [
+    {"context_ids": [393], "public": "citoyens", "label": "Habitudes pour protéger sa santé"},
+    {"context_ids": [394], "public": "citoyens", "label": "Santé mentale"},
+    {"context_ids": [396], "public": "citoyens", "label": "Vos idées"},
+    {"context_ids": [437], "public": "professionnels", "label": "Actions prévention"},
+    {"context_ids": [439], "public": "professionnels", "label": "Vos idées"}
+  ]
+}

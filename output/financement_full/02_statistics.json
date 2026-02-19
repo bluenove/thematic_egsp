@@ -1,0 +1,212 @@
+{
+  "tfidf": {
+    "n_features": 500,
+    "top_terms": [
+      {
+        "term": "santé",
+        "score": 7139.8
+      },
+      {
+        "term": "soins",
+        "score": 3962.95
+      },
+      {
+        "term": "système",
+        "score": 3932.26
+      },
+      {
+        "term": "manque",
+        "score": 3343.59
+      },
+      {
+        "term": "médecins",
+        "score": 3211.56
+      },
+      {
+        "term": "médecin",
+        "score": 3016.89
+      },
+      {
+        "term": "trouver",
+        "score": 2759.49
+      },
+      {
+        "term": "prévention",
+        "score": 2601.62
+      },
+      {
+        "term": "charge",
+        "score": 2579.28
+      },
+      {
+        "term": "patients",
+        "score": 2367.61
+      },
+      {
+        "term": "prise",
+        "score": 2357.81
+      },
+      {
+        "term": "moins",
+        "score": 2336.56
+      },
+      {
+        "term": "professionnels",
+        "score": 2238.03
+      },
+      {
+        "term": "sociale",
+        "score": 2145.24
+      },
+      {
+        "term": "non",
+        "score": 2103.12
+      },
+      {
+        "term": "urgences",
+        "score": 2095.88
+      },
+      {
+        "term": "accès",
+        "score": 2086.31
+      },
+      {
+        "term": "rdv",
+        "score": 1950.72
+      },
+      {
+        "term": "système santé",
+        "score": 1868.52
+      },
+      {
+        "term": "mieux",
+        "score": 1803.62
+      },
+      {
+        "term": "travail",
+        "score": 1794.14
+      },
+      {
+        "term": "personnes",
+        "score": 1704.03
+      },
+      {
+        "term": "rendez",
+        "score": 1678.19
+      },
+      {
+        "term": "hôpital",
+        "score": 1672.05
+      },
+      {
+        "term": "prise charge",
+        "score": 1669.86
+      },
+      {
+        "term": "spécialistes",
+        "score": 1578.24
+      },
+      {
+        "term": "temps",
+        "score": 1502.32
+      },
+      {
+        "term": "médicaments",
+        "score": 1496.21
+      },
+      {
+        "term": "sécurité",
+        "score": 1478.37
+      },
+      {
+        "term": "soignants",
+        "score": 1469.63
+      },
+      {
+        "term": "soit",
+        "score": 1465.1
+      },
+      {
+        "term": "moyens",
+        "score": 1463.39
+      },
+      {
+        "term": "prendre",
+        "score": 1457.78
+      },
+      {
+        "term": "arrêter",
+        "score": 1451.38
+      },
+      {
+        "term": "dermatologue",
+        "score": 1427.09
+      },
+      {
+        "term": "médecine",
+        "score": 1402.2
+      },
+      {
+        "term": "spécialiste",
+        "score": 1394.96
+      },
+      {
+        "term": "sécurité sociale",
+        "score": 1378.21
+      },
+      {
+        "term": "dentiste",
+        "score": 1328.2
+      },
+      {
+        "term": "vie",
+        "score": 1293.66
+      },
+      {
+        "term": "traitant",
+        "score": 1239.59
+      },
+      {
+        "term": "soin",
+        "score": 1216.29
+      },
+      {
+        "term": "contre",
+        "score": 1216.28
+      },
+      {
+        "term": "professionnels santé",
+        "score": 1214.61
+      },
+      {
+        "term": "personnel",
+        "score": 1181.2
+      },
+      {
+        "term": "supprimer",
+        "score": 1178.27
+      },
+      {
+        "term": "monde",
+        "score": 1158.94
+      },
+      {
+        "term": "généraliste",
+        "score": 1139.26
+      },
+      {
+        "term": "attente",
+        "score": 1138.79
+      },
+      {
+        "term": "augmenter",
+        "score": 1125.47
+      }
+    ]
+  },
+  "volume": {
+    "total": 173143,
+    "citoyens": 131074,
+    "professionnels": 42069
+  }
+}

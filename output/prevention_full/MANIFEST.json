@@ -1,0 +1,14 @@
+{
+  "pipeline_version": "1.0.0",
+  "theme_key": "1_prevention",
+  "theme_name": "Prévention",
+  "generated_at": "2026-02-12T00:14:05.685921",
+  "steps_completed": [
+    "statistics",
+    "verbatim_selection"
+  ],
+  "artefacts": [
+    "02_statistics.json",
+    "05_verbatim_selection.json"
+  ]
+}

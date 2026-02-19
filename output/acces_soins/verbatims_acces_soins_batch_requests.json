@@ -1,0 +1,72 @@
+[
+  {
+    "custom_id": "v_41991_361",
+    "params": {
+      "model": "claude-haiku-4-5-20251001",
+      "max_tokens": 100,
+      "system": "Tu es un classificateur de tonalité pour des contributions citoyennes issues d'une consultation publique sur la santé et la protection sociale en France.\n\nPour chaque verbatim, tu dois identifier la tonalité dominante parmi ces 8 catégories :\n- revendicatif : exprime une demande, une revendication, un \"il faut\"\n- constructif : propose une solution, une amélioration concrète\n- pragmatique : analyse factuelle, raisonnement coût/bénéfice\n- témoignage vécu : partage d'expérience personnelle\n- inquiétude : exprime une crainte, une peur pour l'avenir\n- satisfaction : exprime un contentement, une reconnaissance\n- indignation : exprime une colère, un sentiment d'injustice\n- factuel : constat neutre, description sans émotion\n\nRéponds UNIQUEMENT avec un objet JSON contenant :\n- \"tonalite\": la tonalité dominante (un seul mot parmi les 8)\n- \"score\": ta confiance de 0.0 à 1.0\n- \"secondaire\": la 2e tonalité la plus probable\n\nExemple de réponse :\n{\"tonalite\": \"revendicatif\", \"score\": 0.85, \"secondaire\": \"indignation\"}",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Verbatim : \"dépistages organisés cancer du sein et colorectal\""
+        }
+      ]
+    }
+  },
+  {
+    "custom_id": "v_41992_361",
+    "params": {
+      "model": "claude-haiku-4-5-20251001",
+      "max_tokens": 100,
+      "system": "Tu es un classificateur de tonalité pour des contributions citoyennes issues d'une consultation publique sur la santé et la protection sociale en France.\n\nPour chaque verbatim, tu dois identifier la tonalité dominante parmi ces 8 catégories :\n- revendicatif : exprime une demande, une revendication, un \"il faut\"\n- constructif : propose une solution, une amélioration concrète\n- pragmatique : analyse factuelle, raisonnement coût/bénéfice\n- témoignage vécu : partage d'expérience personnelle\n- inquiétude : exprime une crainte, une peur pour l'avenir\n- satisfaction : exprime un contentement, une reconnaissance\n- indignation : exprime une colère, un sentiment d'injustice\n- factuel : constat neutre, description sans émotion\n\nRéponds UNIQUEMENT avec un objet JSON contenant :\n- \"tonalite\": la tonalité dominante (un seul mot parmi les 8)\n- \"score\": ta confiance de 0.0 à 1.0\n- \"secondaire\": la 2e tonalité la plus probable\n\nExemple de réponse :\n{\"tonalite\": \"revendicatif\", \"score\": 0.85, \"secondaire\": \"indignation\"}",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Verbatim : \"médecin généraliste\""
+        }
+      ]
+    }
+  },
+  {
+    "custom_id": "v_41993_361",
+    "params": {
+      "model": "claude-haiku-4-5-20251001",
+      "max_tokens": 100,
+      "system": "Tu es un classificateur de tonalité pour des contributions citoyennes issues d'une consultation publique sur la santé et la protection sociale en France.\n\nPour chaque verbatim, tu dois identifier la tonalité dominante parmi ces 8 catégories :\n- revendicatif : exprime une demande, une revendication, un \"il faut\"\n- constructif : propose une solution, une amélioration concrète\n- pragmatique : analyse factuelle, raisonnement coût/bénéfice\n- témoignage vécu : partage d'expérience personnelle\n- inquiétude : exprime une crainte, une peur pour l'avenir\n- satisfaction : exprime un contentement, une reconnaissance\n- indignation : exprime une colère, un sentiment d'injustice\n- factuel : constat neutre, description sans émotion\n\nRéponds UNIQUEMENT avec un objet JSON contenant :\n- \"tonalite\": la tonalité dominante (un seul mot parmi les 8)\n- \"score\": ta confiance de 0.0 à 1.0\n- \"secondaire\": la 2e tonalité la plus probable\n\nExemple de réponse :\n{\"tonalite\": \"revendicatif\", \"score\": 0.85, \"secondaire\": \"indignation\"}",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Verbatim : \"Lors d’une intervention chirurgicale\""
+        }
+      ]
+    }
+  },
+  {
+    "custom_id": "v_41994_361",
+    "params": {
+      "model": "claude-haiku-4-5-20251001",
+      "max_tokens": 100,
+      "system": "Tu es un classificateur de tonalité pour des contributions citoyennes issues d'une consultation publique sur la santé et la protection sociale en France.\n\nPour chaque verbatim, tu dois identifier la tonalité dominante parmi ces 8 catégories :\n- revendicatif : exprime une demande, une revendication, un \"il faut\"\n- constructif : propose une solution, une amélioration concrète\n- pragmatique : analyse factuelle, raisonnement coût/bénéfice\n- témoignage vécu : partage d'expérience personnelle\n- inquiétude : exprime une crainte, une peur pour l'avenir\n- satisfaction : exprime un contentement, une reconnaissance\n- indignation : exprime une colère, un sentiment d'injustice\n- factuel : constat neutre, description sans émotion\n\nRéponds UNIQUEMENT avec un objet JSON contenant :\n- \"tonalite\": la tonalité dominante (un seul mot parmi les 8)\n- \"score\": ta confiance de 0.0 à 1.0\n- \"secondaire\": la 2e tonalité la plus probable\n\nExemple de réponse :\n{\"tonalite\": \"revendicatif\", \"score\": 0.85, \"secondaire\": \"indignation\"}",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Verbatim : \"A la faculté\""
+        }
+      ]
+    }
+  },
+  {
+    "custom_id": "v_41995_361",
+    "params": {
+      "model": "claude-haiku-4-5-20251001",
+      "max_tokens": 100,
+      "system": "Tu es un classificateur de tonalité pour des contributions citoyennes issues d'une consultation publique sur la santé et la protection sociale en France.\n\nPour chaque verbatim, tu dois identifier la tonalité dominante parmi ces 8 catégories :\n- revendicatif : exprime une demande, une revendication, un \"il faut\"\n- constructif : propose une solution, une amélioration concrète\n- pragmatique : analyse factuelle, raisonnement coût/bénéfice\n- témoignage vécu : partage d'expérience personnelle\n- inquiétude : exprime une crainte, une peur pour l'avenir\n- satisfaction : exprime un contentement, une reconnaissance\n- indignation : exprime une colère, un sentiment d'injustice\n- factuel : constat neutre, description sans émotion\n\nRéponds UNIQUEMENT avec un objet JSON contenant :\n- \"tonalite\": la tonalité dominante (un seul mot parmi les 8)\n- \"score\": ta confiance de 0.0 à 1.0\n- \"secondaire\": la 2e tonalité la plus probable\n\nExemple de réponse :\n{\"tonalite\": \"revendicatif\", \"score\": 0.85, \"secondaire\": \"indignation\"}",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Verbatim : \"Hôpital\""
+        }
+      ]
+    }
+  }
+]

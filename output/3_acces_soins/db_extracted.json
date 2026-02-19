@@ -1,0 +1,570 @@
+{
+  "keywords": [
+    {
+      "keyword": "prendre",
+      "cnt": "115"
+    },
+    {
+      "keyword": "soin",
+      "cnt": "107"
+    },
+    {
+      "keyword": "santé",
+      "cnt": "103"
+    },
+    {
+      "keyword": "soins",
+      "cnt": "98"
+    },
+    {
+      "keyword": "prise",
+      "cnt": "92"
+    },
+    {
+      "keyword": "charge",
+      "cnt": "90"
+    },
+    {
+      "keyword": "pris",
+      "cnt": "88"
+    },
+    {
+      "keyword": "professionnels",
+      "cnt": "81"
+    },
+    {
+      "keyword": "bien",
+      "cnt": "80"
+    },
+    {
+      "keyword": "système",
+      "cnt": "80"
+    },
+    {
+      "keyword": "prise en charge",
+      "cnt": "79"
+    },
+    {
+      "keyword": "médecin",
+      "cnt": "78"
+    },
+    {
+      "keyword": "faire",
+      "cnt": "75"
+    },
+    {
+      "keyword": "état",
+      "cnt": "75"
+    },
+    {
+      "keyword": "personnes",
+      "cnt": "74"
+    },
+    {
+      "keyword": "médical",
+      "cnt": "74"
+    },
+    {
+      "keyword": "faut",
+      "cnt": "74"
+    },
+    {
+      "keyword": "professionnel",
+      "cnt": "73"
+    },
+    {
+      "keyword": "prises",
+      "cnt": "73"
+    },
+    {
+      "keyword": "soigner",
+      "cnt": "72"
+    }
+  ],
+  "verbatims_citoyens": [
+    {
+      "id": "142995",
+      "value_text": "trouver un médecin spécialiste et aux urgences hospitalières",
+      "context_id": "362"
+    },
+    {
+      "id": "1512810",
+      "value_text": "il est difficile de trouver des rendez vous pour certains spécialistes (rhumato / dermato / neuropédiatre, ... ) qui ne prennent parfois pas de nouveaux patients",
+      "context_id": "362"
+    },
+    {
+      "id": "1422343",
+      "value_text": "Longue attente et prise en charge très médiocre aux urgences de Saint-Nazaire.",
+      "context_id": "362"
+    },
+    {
+      "id": "532073",
+      "value_text": "6h d'attente aux urgences",
+      "context_id": "362"
+    },
+    {
+      "id": "1081428",
+      "value_text": "au Brésil où j'ai habité, que ce soit chez le médecin généraliste ou chez le gynécologue, les professionnels de santé sont à l'écoute, chaleureux, humains, bienveillants et ont du temps",
+      "context_id": "361"
+    },
+    {
+      "id": "520423",
+      "value_text": "avoir de meilleurs remboursements de la sécu sans passer par une mutuelle",
+      "context_id": "396"
+    },
+    {
+      "id": "723176",
+      "value_text": "Consacrer des moyens importants à nos systèmes de santé plutôt qu'augmenter nos budgets militaires.",
+      "context_id": "396"
+    },
+    {
+      "id": "55093",
+      "value_text": "Revoir le modèle de financement qui ne peut tenir sur les seuls salariés et actifs.",
+      "context_id": "396"
+    },
+    {
+      "id": "159573",
+      "value_text": "Plus de prévention, plus vite une pathologie est détectée plus facilement elle est soignée",
+      "context_id": "396"
+    },
+    {
+      "id": "1568699",
+      "value_text": "Valoriser les métiers de santé",
+      "context_id": "396"
+    },
+    {
+      "id": "1109420",
+      "value_text": "Rendre plus accessible les complémentaire santé sont devenus trop chères",
+      "context_id": "396"
+    },
+    {
+      "id": "2823449",
+      "value_text": "Protéger et garantir la santé de tous sans différences de revenus",
+      "context_id": "397"
+    },
+    {
+      "id": "1908119",
+      "value_text": "Il faut pas la santé à deux vitesses en gros la santé pour les pauvres et la santé pour les riches",
+      "context_id": "397"
+    },
+    {
+      "id": "97668",
+      "value_text": "que notre modèle social perdure et s'améliore pour que demain chacun puisse se soigner sans renoncer à des soins pour des questions d'argent.",
+      "context_id": "397"
+    },
+    {
+      "id": "425550",
+      "value_text": "Je souhaite que l'on puisse garder ce système de santé, et que l'on règle les problèmes de déserts médicaux",
+      "context_id": "397"
+    },
+    {
+      "id": "1225001",
+      "value_text": "Il faut 6 mois pour avoir un rdv chez mon médecin. Je vis dans un désert médical.",
+      "context_id": "362"
+    },
+    {
+      "id": "2078248",
+      "value_text": "J'ai été particulièrement déçue et traumatisée par les urgences de l'hôpital public où des agents de sécurité sont obligés de gérer la sécurité et où ma mère est restée pendant des heures sur des brancards dans des couloirs sans être prise en charge.",
+      "context_id": "362"
+    },
+    {
+      "id": "1716759",
+      "value_text": "Je pense qu'il est vraiment temps de remettre du sens dans chacun des actes, de s'appuyer sur des valeurs comme la bienveillance et la conscience professionnelle et de remettre l'humain au centre.",
+      "context_id": "396"
+    },
+    {
+      "id": "1650499",
+      "value_text": "Embaucher urgemment des médecins étrangers compétents (et les payer correctement !), en attendant d'avoir de nouveau des médecins locaux !!!",
+      "context_id": "396"
+    },
+    {
+      "id": "872157",
+      "value_text": "Simplifier l'accès aux études de santé pour diminuer le recours aux soignants étrangers, obliger les jeunes diplômés à s'installer dans les déserts médicaux.",
+      "context_id": "396"
+    },
+    {
+      "id": "1899679",
+      "value_text": "Augmentation du nombre de médecins avec création d'université sur tout le territoire afin de former des médecins partout.",
+      "context_id": "396"
+    },
+    {
+      "id": "1899643",
+      "value_text": "Toute personne, quelle que soit sa situation financière, doit pouvoir bénéficier d'un bon niveau de qualité de soins.",
+      "context_id": "397"
+    },
+    {
+      "id": "988632",
+      "value_text": "On donne des milliards d'entreprises pour des allégements de charges, alors que cet argent pourrait servir à notre système de santé.",
+      "context_id": "396"
+    },
+    {
+      "id": "2416876",
+      "value_text": "J'aimerais que les Français prennent conscience qu'ils ont un système de protection sociale unique au monde.",
+      "context_id": "397"
+    },
+    {
+      "id": "215969",
+      "value_text": "Je n'ai plus de médecin et je ne peux donc pas avoir de suivi par un médecin référent ce qui m'oblige à utiliser les services mis en place par la commune.",
+      "context_id": "362"
+    },
+    {
+      "id": "2382055",
+      "value_text": "En Provence Alpes Côte d'Azur, certains rendez-vous de neurologues sont déjà pris jusqu'à avril 2027.",
+      "context_id": "362"
+    },
+    {
+      "id": "1398738",
+      "value_text": "Ne distribuer que les médicaments nécessaires (par unité) cela éviterait le gaspillage.",
+      "context_id": "396"
+    },
+    {
+      "id": "590399",
+      "value_text": "Mieux rembourser les médecines alternatives et complémentaires.",
+      "context_id": "396"
+    },
+    {
+      "id": "1596186",
+      "value_text": "Qu'on arrive à trouver l'équilibre dans notre système de santé, permettant une santé accessible mais pas aux dépens des soignants",
+      "context_id": "397"
+    },
+    {
+      "id": "983206",
+      "value_text": "un système sur lequel on puisse compter à l'avenir, il y en a assez de se poser la question est-ce que cela sera encore pris en charge.",
+      "context_id": "397"
+    }
+  ],
+  "verbatims_pros": [
+    {
+      "id": "2864236",
+      "value_text": "Prendre en compte la souffrance psychique en donnant un accès à des soins de qualité, pluridisciplinaires accessibles aux petits revenus",
+      "context_id": "439"
+    },
+    {
+      "id": "2864367",
+      "value_text": "Lever les barrières entre les acteurs sociaux et favoriser la coordination",
+      "context_id": "439"
+    },
+    {
+      "id": "51257",
+      "value_text": "écouter les acteurs du soin notamment médecin plutôt que les mutuelles aux velléités politiques pécuniaires",
+      "context_id": "439"
+    },
+    {
+      "id": "1608865",
+      "value_text": "Adapter la formation des professionnels de santé pour que le système produise les professionnels dont le pays a besoin",
+      "context_id": "439"
+    },
+    {
+      "id": "949393",
+      "value_text": "éviter le gâchis financier, diminution du nombre de personnels administratifs dans les hôpitaux, les ARS, CPTS",
+      "context_id": "439"
+    },
+    {
+      "id": "926458",
+      "value_text": "Remettre l'humain au coeur du système",
+      "context_id": "439"
+    },
+    {
+      "id": "328958",
+      "value_text": "UNE VRAIE et bien plus haute augmentation des salaires des acteurs de soins aides-soignants, infirmiers et médecins.",
+      "context_id": "439"
+    },
+    {
+      "id": "293133",
+      "value_text": "Le système de santé français est l'une des meilleures choses qui a été créée ! Malheureusement, celui-ci se dégrade de par les décisions politiques.",
+      "context_id": "439"
+    },
+    {
+      "id": "1316199",
+      "value_text": "Redonnons du sens et de l'humain, moins de bureaucratie, éloignons nous des statistiques insensées.",
+      "context_id": "439"
+    },
+    {
+      "id": "615216",
+      "value_text": "Lutter contre la mal bouffe, la sédentarité, l'addiction aux écrans. Être infirmière aujourd'hui c'est l'horreur, travailler en EHPAD 13h de suite seule pour 100 résidents.",
+      "context_id": "440"
+    },
+    {
+      "id": "1571079",
+      "value_text": "Agir au plus vite sur la désertification médicale en encourageant l'installation sur les communes rurales.",
+      "context_id": "439"
+    },
+    {
+      "id": "2493156",
+      "value_text": "Limiter les dépassements d'honoraires qui sont un frein à l'accès aux soins pour les personnes à faible revenu",
+      "context_id": "439"
+    },
+    {
+      "id": "133740",
+      "value_text": "Des aides devraient être réservées aux personnes qui en ont réellement besoin, et les arrêts maladie aux personnes réellement malades.",
+      "context_id": "439"
+    },
+    {
+      "id": "1766124",
+      "value_text": "prendre conscience que la santé est un bien commun",
+      "context_id": "439"
+    },
+    {
+      "id": "1850282",
+      "value_text": "Privilégier l'accès aux soins plutôt que le rendement économique",
+      "context_id": "439"
+    },
+    {
+      "id": "567392",
+      "value_text": "Une vraie réforme des professions médicales et paramédicales",
+      "context_id": "440"
+    },
+    {
+      "id": "2709173",
+      "value_text": "Un système de santé avec plus de moyens et réellement accessible à tous et toutes",
+      "context_id": "440"
+    },
+    {
+      "id": "2039846",
+      "value_text": "l'égalité face à l'accès aux soins",
+      "context_id": "440"
+    },
+    {
+      "id": "1997918",
+      "value_text": "Améliorer l'organisation de la médecine de ville pour un meilleur accès à la population tout en préservant les exigences des professionnels.",
+      "context_id": "440"
+    },
+    {
+      "id": "970137",
+      "value_text": "Mieux considérer et payer le personnel médical et paramédical aiderait peut-être à faire venir des gens dans ces professions.",
+      "context_id": "439"
+    },
+    {
+      "id": "786122",
+      "value_text": "Faciliter l'installation des médecins (aides à l'installation, exercice de groupe en pluri-disciplinarité, maisons médicales).",
+      "context_id": "439"
+    },
+    {
+      "id": "1959278",
+      "value_text": "Les complémentaires santé sont intégrées à la CPAM, on arrête le système privé des complémentaires santé.",
+      "context_id": "439"
+    },
+    {
+      "id": "2864143",
+      "value_text": "coercition à l'installation, gardes partagées cliniques et hôpitaux, décloisonnement, IA pour le suivi bio avec alertes.",
+      "context_id": "439"
+    },
+    {
+      "id": "1875719",
+      "value_text": "se donner les moyens de conserver le meilleur système de santé au monde avec une réelle volonté politique",
+      "context_id": "439"
+    },
+    {
+      "id": "2746577",
+      "value_text": "Redonner l'envie de soigner, d'accompagner, de soutenir le patient dans de bonnes conditions.",
+      "context_id": "439"
+    },
+    {
+      "id": "1608828",
+      "value_text": "Cesser de prendre les professionnels pour des voleurs alors qu'ils font tourner la machine.",
+      "context_id": "439"
+    },
+    {
+      "id": "2493150",
+      "value_text": "valoriser les métiers de la santé, augmenter les salaires, former plus de professionnels",
+      "context_id": "439"
+    },
+    {
+      "id": "1627523",
+      "value_text": "Le système de santé pensé en 45 a des possibilités d'évolutions mais c'est le monde dans lequel il est déployé qui DOIT évoluer.",
+      "context_id": "439"
+    },
+    {
+      "id": "2412574",
+      "value_text": "écouter les pros de santé : ils ont les solutions",
+      "context_id": "439"
+    },
+    {
+      "id": "1810549",
+      "value_text": "Favoriser le secrétariat et assistante médicale pour dégager du temps administratif et de soin.",
+      "context_id": "439"
+    }
+  ],
+  "cross_segment": [
+    {
+      "segment": "citoyens",
+      "groupe": "Par mon médecin traitant / généraliste",
+      "group_id": "448",
+      "cnt": "4112"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Pour trouver un spécialiste",
+      "group_id": "559",
+      "cnt": "3381"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "À l'hôpital public",
+      "group_id": "446",
+      "cnt": "2623"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Lors d'une hospitalisation ou une intervention chirurgicale",
+      "group_id": "522",
+      "cnt": "2274"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Les délais d'attente pour prendre un rendez-vous",
+      "group_id": "657",
+      "cnt": "2062"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Pour trouver un médecin généraliste",
+      "group_id": "555",
+      "cnt": "1941"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Préserver notre système de protection sociale",
+      "group_id": "1015",
+      "cnt": "1646"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Pour trouver un médecin traitant",
+      "group_id": "556",
+      "cnt": "1607"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Pour une maladie grave, chronique",
+      "group_id": "523",
+      "cnt": "1574"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Mieux contrôler les fraudes",
+      "group_id": "684",
+      "cnt": "1551"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Faciliter et améliorer l'accès aux soins pour tous",
+      "group_id": "1021",
+      "cnt": "1035"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Augmenter les effectifs et la formation des professionnels de santé",
+      "group_id": "724",
+      "cnt": "1021"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Développer la prévention",
+      "group_id": "703",
+      "cnt": "915"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Le coût des soins (non-remboursement, dépassements d'honoraires)",
+      "group_id": "551",
+      "cnt": "857"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Responsabiliser les citoyens et professionnels",
+      "group_id": "1046",
+      "cnt": "832"
+    },
+    {
+      "segment": "citoyens",
+      "groupe": "Contraindre l'installation des professionnels de santé",
+      "group_id": "865",
+      "cnt": "828"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Faciliter et améliorer l'accès aux soins pour tous",
+      "group_id": "1021",
+      "cnt": "302"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Renforcer le financement et les actions de prévention",
+      "group_id": "1007",
+      "cnt": "277"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Renforcer la reconnaissance des professionnels de santé",
+      "group_id": "1431",
+      "cnt": "274"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Préserver notre système de protection sociale",
+      "group_id": "1015",
+      "cnt": "247"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Développer la prévention",
+      "group_id": "703",
+      "cnt": "244"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Simplifier les démarches administratives",
+      "group_id": "691",
+      "cnt": "158"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Mieux contrôler les fraudes",
+      "group_id": "684",
+      "cnt": "144"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Augmenter les effectifs et la formation",
+      "group_id": "724",
+      "cnt": "146"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Responsabiliser les patients et les professionnels",
+      "group_id": "1092",
+      "cnt": "144"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Mieux rémunérer les professionnels",
+      "group_id": "759",
+      "cnt": "121"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Contraindre l'installation des professionnels de santé",
+      "group_id": "865",
+      "cnt": "74"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Responsabiliser les citoyens et professionnels",
+      "group_id": "1046",
+      "cnt": "135"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Le coût des soins",
+      "group_id": "551",
+      "cnt": "0"
+    },
+    {
+      "segment": "professionnels",
+      "groupe": "Aller vers le 100% Sécu",
+      "group_id": "708",
+      "cnt": "80"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "totals": {
+    "citoyens": 26399,
+    "professionnels": 5271
+  },
+  "divergences": [
+    {
+      "theme": "Développer la prévention",
+      "citoyens_count": 2284,
+      "citoyens_pct": 8.7,
+      "pros_count": 757,
+      "pros_pct": 14.4,
+      "diff": -5.7
+    },
+    {
+      "theme": "Mieux contrôler les fraudes",
+      "citoyens_count": 2422,
+      "citoyens_pct": 9.2,
+      "pros_count": 273,
+      "pros_pct": 5.2,
+      "diff": 4.0
+    },
+    {
+      "theme": "Supprimer l'AME",
+      "citoyens_count": 895,
+      "citoyens_pct": 3.4,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 3.4
+    }
+  ],
+  "convergences": [
+    {
+      "theme": "Aller vers le 100% Sécu",
+      "citoyens_count": 673,
+      "citoyens_pct": 2.5,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 2.5
+    },
+    {
+      "theme": "Mieux maîtriser les dépenses de santé",
+      "citoyens_count": 626,
+      "citoyens_pct": 2.4,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 2.4
+    },
+    {
+      "theme": "Contraindre l'installation des professionnels de santé",
+      "citoyens_count": 1208,
+      "citoyens_pct": 4.6,
+      "pros_count": 149,
+      "pros_pct": 2.8,
+      "diff": 1.7
+    },
+    {
+      "theme": "Investir dans la recherche publique",
+      "citoyens_count": 458,
+      "citoyens_pct": 1.7,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 1.7
+    },
+    {
+      "theme": "Supprimer le tiers-payant, la CMU",
+      "citoyens_count": 442,
+      "citoyens_pct": 1.7,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 1.7
+    },
+    {
+      "theme": "Lutter contre les pesticides et la pollution",
+      "citoyens_count": 424,
+      "citoyens_pct": 1.6,
+      "pros_count": 0,
+      "pros_pct": 0.0,
+      "diff": 1.6
+    },
+    {
+      "theme": "Augmenter les effectifs et la formation",
+      "citoyens_count": 1023,
+      "citoyens_pct": 3.9,
+      "pros_count": 146,
+      "pros_pct": 2.8,
+      "diff": 1.1
+    },
+    {
+      "theme": "Supprimer les dépassements d'honoraires",
+      "citoyens_count": 871,
+      "citoyens_pct": 3.3,
+      "pros_count": 134,
+      "pros_pct": 2.5,
+      "diff": 0.8
+    },
+    {
+      "theme": "Simplifier les démarches administratives",
+      "citoyens_count": 596,
+      "citoyens_pct": 2.3,
+      "pros_count": 159,
+      "pros_pct": 3.0,
+      "diff": -0.8
+    },
+    {
+      "theme": "Délivrer des médicaments à l'unité",
+      "citoyens_count": 937,
+      "citoyens_pct": 3.5,
+      "pros_count": 156,
+      "pros_pct": 3.0,
+      "diff": 0.6
+    },
+    {
+      "theme": "Responsabiliser les citoyens et professionnels",
+      "citoyens_count": 1129,
+      "citoyens_pct": 4.3,
+      "pros_count": 246,
+      "pros_pct": 4.7,
+      "diff": -0.4
+    },
+    {
+      "theme": "Renforcer l'accès aux soins pour tous",
+      "citoyens_count": 908,
+      "citoyens_pct": 3.4,
+      "pros_count": 205,
+      "pros_pct": 3.9,
+      "diff": -0.4
+    },
+    {
+      "theme": "Désengorger les urgences",
+      "citoyens_count": 568,
+      "citoyens_pct": 2.2,
+      "pros_count": 96,
+      "pros_pct": 1.8,
+      "diff": 0.3
+    },
+    {
+      "theme": "Renouer avec les valeurs fondatrices",
+      "citoyens_count": 494,
+      "citoyens_pct": 1.9,
+      "pros_count": 85,
+      "pros_pct": 1.6,
+      "diff": 0.3
+    },
+    {
+      "theme": "Renforcer les contrôles des arrêts maladie",
+      "citoyens_count": 637,
+      "citoyens_pct": 2.4,
+      "pros_count": 131,
+      "pros_pct": 2.5,
+      "diff": -0.1
+    }
+  ]
+}

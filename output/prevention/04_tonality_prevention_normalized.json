@@ -1,0 +1,226 @@
+{
+  "n_analyzed": 147343,
+  "n_valid": 147343,
+  "n_errors": 0,
+  "model": "claude-haiku-4-5-20251001",
+  "method": "claude_batch_api",
+  "normalized": true,
+  "tonality": {
+    "distribution": {
+      "factuel": 27601,
+      "constructif": 36010,
+      "inquiétude": 826,
+      "revendicatif": 73180,
+      "indignation": 5421,
+      "satisfaction": 1075,
+      "témoignage vécu": 667,
+      "pragmatique": 2563
+    },
+    "percentages": {
+      "revendicatif": 49.7,
+      "constructif": 24.4,
+      "factuel": 18.7,
+      "indignation": 3.7,
+      "pragmatique": 1.7,
+      "satisfaction": 0.7,
+      "inquiétude": 0.6,
+      "témoignage vécu": 0.5
+    },
+    "dominant": "revendicatif",
+    "by_public": {
+      "citoyens": {
+        "n": 125016,
+        "distribution": {
+          "factuel": 22432,
+          "constructif": 28560,
+          "inquiétude": 780,
+          "revendicatif": 64694,
+          "indignation": 4797,
+          "satisfaction": 983,
+          "témoignage vécu": 602,
+          "pragmatique": 2168
+        },
+        "percentages": {
+          "revendicatif": 51.7,
+          "constructif": 22.8,
+          "factuel": 17.9,
+          "indignation": 3.8,
+          "pragmatique": 1.7,
+          "satisfaction": 0.8,
+          "inquiétude": 0.6,
+          "témoignage vécu": 0.5
+        }
+      },
+      "professionnels": {
+        "n": 22327,
+        "distribution": {
+          "constructif": 7450,
+          "revendicatif": 8486,
+          "factuel": 5169,
+          "indignation": 624,
+          "pragmatique": 395,
+          "satisfaction": 92,
+          "témoignage vécu": 65,
+          "inquiétude": 46
+        },
+        "percentages": {
+          "revendicatif": 38.0,
+          "constructif": 33.4,
+          "factuel": 23.2,
+          "indignation": 2.8,
+          "pragmatique": 1.8,
+          "satisfaction": 0.4,
+          "témoignage vécu": 0.3,
+          "inquiétude": 0.2
+        }
+      }
+    },
+    "by_context": {
+      "393": {
+        "name": "Habitudes santé",
+        "public": "citoyens",
+        "n": 33314,
+        "distribution": {
+          "factuel": 14582,
+          "constructif": 6324,
+          "inquiétude": 217,
+          "revendicatif": 9830,
+          "indignation": 783,
+          "satisfaction": 604,
+          "témoignage vécu": 428,
+          "pragmatique": 546
+        },
+        "percentages": {
+          "factuel": 43.8,
+          "revendicatif": 29.5,
+          "constructif": 19.0,
+          "indignation": 2.4,
+          "satisfaction": 1.8,
+          "pragmatique": 1.6,
+          "témoignage vécu": 1.3,
+          "inquiétude": 0.7
+        }
+      },
+      "394": {
+        "name": "Santé mentale",
+        "public": "citoyens",
+        "n": 44168,
+        "distribution": {
+          "revendicatif": 24427,
+          "constructif": 11380,
+          "factuel": 5874,
+          "pragmatique": 354,
+          "indignation": 1409,
+          "inquiétude": 383,
+          "satisfaction": 220,
+          "témoignage vécu": 121
+        },
+        "percentages": {
+          "revendicatif": 55.3,
+          "constructif": 25.8,
+          "factuel": 13.3,
+          "indignation": 3.2,
+          "inquiétude": 0.9,
+          "pragmatique": 0.8,
+          "satisfaction": 0.5,
+          "témoignage vécu": 0.3
+        }
+      },
+      "396": {
+        "name": "Vos idées (citoyens)",
+        "public": "citoyens",
+        "n": 47534,
+        "distribution": {
+          "indignation": 2605,
+          "revendicatif": 30437,
+          "constructif": 10856,
+          "factuel": 1976,
+          "pragmatique": 1268,
+          "inquiétude": 180,
+          "satisfaction": 159,
+          "témoignage vécu": 53
+        },
+        "percentages": {
+          "revendicatif": 64.0,
+          "constructif": 22.8,
+          "indignation": 5.5,
+          "factuel": 4.2,
+          "pragmatique": 2.7,
+          "inquiétude": 0.4,
+          "satisfaction": 0.3,
+          "témoignage vécu": 0.1
+        }
+      },
+      "437": {
+        "name": "Actions prévention",
+        "public": "professionnels",
+        "n": 11034,
+        "distribution": {
+          "constructif": 4191,
+          "revendicatif": 1812,
+          "factuel": 4653,
+          "indignation": 110,
+          "pragmatique": 128,
+          "satisfaction": 65,
+          "témoignage vécu": 61,
+          "inquiétude": 14
+        },
+        "percentages": {
+          "factuel": 42.2,
+          "constructif": 38.0,
+          "revendicatif": 16.4,
+          "pragmatique": 1.2,
+          "indignation": 1.0,
+          "satisfaction": 0.6,
+          "témoignage vécu": 0.6,
+          "inquiétude": 0.1
+        }
+      },
+      "439": {
+        "name": "Vos idées (pros)",
+        "public": "professionnels",
+        "n": 11293,
+        "distribution": {
+          "constructif": 3259,
+          "revendicatif": 6674,
+          "indignation": 514,
+          "pragmatique": 267,
+          "factuel": 516,
+          "satisfaction": 27,
+          "inquiétude": 32,
+          "témoignage vécu": 4
+        },
+        "percentages": {
+          "revendicatif": 59.1,
+          "constructif": 28.9,
+          "factuel": 4.6,
+          "indignation": 4.6,
+          "pragmatique": 2.4,
+          "inquiétude": 0.3,
+          "satisfaction": 0.2,
+          "témoignage vécu": 0.0
+        }
+      }
+    },
+    "avg_confidence": {
+      "revendicatif": 0.839,
+      "constructif": 0.793,
+      "pragmatique": 0.763,
+      "témoignage vécu": 0.775,
+      "inquiétude": 0.759,
+      "satisfaction": 0.766,
+      "indignation": 0.804,
+      "factuel": 0.608
+    },
+    "secondary_distribution": {
+      "constructif": 43.8,
+      "revendicatif": 24.7,
+      "indignation": 12.8,
+      "pragmatique": 10.5,
+      "inquiétude": 3.9,
+      "factuel": 2.3,
+      "satisfaction": 1.1,
+      "témoignage vécu": 0.9
+    }
+  }
+}

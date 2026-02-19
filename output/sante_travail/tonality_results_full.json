@@ -1,0 +1,97 @@
+{
+  "total_parsed": 116023,
+  "total_errors": 504,
+  "global_distribution": {
+    "factuel": 37447,
+    "constructif": 23505,
+    "inquiétude": 1073,
+    "revendicatif": 40964,
+    "indignation": 9540,
+    "satisfaction": 1011,
+    "témoignage vécu": 1066,
+    "pragmatique": 1412,
+    "interrogation": 3,
+    "teemoignage_vecu": 1,
+    "diagnostic": 1
+  },
+  "by_context": {
+    "393": {
+      "factuel": 15142,
+      "constructif": 6732,
+      "inquiétude": 227,
+      "revendicatif": 10260,
+      "indignation": 803,
+      "satisfaction": 627,
+      "témoignage vécu": 451,
+      "pragmatique": 560,
+      "interrogation": 2,
+      "teemoignage_vecu": 1,
+      "diagnostic": 0
+    },
+    "394": {
+      "revendicatif": 25881,
+      "constructif": 12135,
+      "factuel": 6198,
+      "pragmatique": 375,
+      "indignation": 1455,
+      "témoignage vécu": 125,
+      "inquiétude": 403,
+      "satisfaction": 228,
+      "diagnostic": 1,
+      "interrogation": 1,
+      "teemoignage_vecu": 0
+    },
+    "404": {
+      "revendicatif": 2926,
+      "factuel": 11222,
+      "indignation": 7153,
+      "pragmatique": 350,
+      "témoignage vécu": 428,
+      "inquiétude": 432,
+      "constructif": 223,
+      "satisfaction": 80,
+      "interrogation": 0,
+      "teemoignage_vecu": 0,
+      "diagnostic": 0
+    },
+    "437": {
+      "constructif": 4415,
+      "revendicatif": 1897,
+      "indignation": 129,
+      "factuel": 4885,
+      "pragmatique": 127,
+      "satisfaction": 76,
+      "inquiétude": 11,
+      "témoignage vécu": 62,
+      "interrogation": 0,
+      "teemoignage_vecu": 0,
+      "diagnostic": 0
+    }
+  },
+  "citoyens_distribution": {
+    "factuel": 21340,
+    "constructif": 18867,
+    "inquiétude": 630,
+    "revendicatif": 36141,
+    "indignation": 2258,
+    "satisfaction": 855,
+    "témoignage vécu": 576,
+    "pragmatique": 935,
+    "interrogation": 3,
+    "teemoignage_vecu": 1,
+    "diagnostic": 1
+  },
+  "pros_distribution": {
+    "revendicatif": 4823,
+    "factuel": 16107,
+    "indignation": 7282,
+    "pragmatique": 477,
+    "témoignage vécu": 490,
+    "inquiétude": 443,
+    "constructif": 4638,
+    "satisfaction": 156,
+    "interrogation": 0,
+    "teemoignage_vecu": 0,
+    "diagnostic": 0
+  }
+}

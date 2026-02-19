@@ -1,0 +1,156 @@
+{
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "params": {
+    "n_select": 10,
+    "n_candidates": 0.1,
+    "mmr_lambda": 0.6,
+    "min_length": 50,
+    "max_length": 500
+  },
+  "selected_verbatims": {
+    "citoyens": [
+      {
+        "id": "907961",
+        "value_text": "mettre en place des moyens adaptés ( meilleure formation des soignants , augmenter les effectifs dédiés et plus de moyens financiers et logistiques  ).  Se préoccuper de la santé mentale des jeunes",
+        "context_id": "394",
+        "similarity_to_centroid": 0.8807,
+        "length": 197
+      },
+      {
+        "id": "790963",
+        "value_text": "Établir unreceuil des bonnes pratiques pour la sante",
+        "context_id": "393",
+        "similarity_to_centroid": 0.7725,
+        "length": 52
+      },
+      {
+        "id": "1435499",
+        "value_text": "prise en charge psychologique plutôt que médicamenteuse",
+        "context_id": "394",
+        "similarity_to_centroid": 0.8237,
+        "length": 55
+      },
+      {
+        "id": "912371",
+        "value_text": "Faire de la prévention et des séances chez le psy prises en charge",
+        "context_id": "394",
+        "similarity_to_centroid": 0.7893,
+        "length": 66
+      },
+      {
+        "id": "2245227",
+        "value_text": "accompagner les personnes plutôt que de les stresser au quotidien",
+        "context_id": "394",
+        "similarity_to_centroid": 0.784,
+        "length": 65
+      },
+      {
+        "id": "1962385",
+        "value_text": "Sensibiliser la société (examen médical, conférence,....°",
+        "context_id": "394",
+        "similarity_to_centroid": 0.7833,
+        "length": 57
+      },
+      {
+        "id": "1831973",
+        "value_text": "en prendre conscience et donner les moyens de prévenir en amont",
+        "context_id": "394",
+        "similarity_to_centroid": 0.8165,
+        "length": 63
+      },
+      {
+        "id": "2948908",
+        "value_text": "Rendre plus accessibles les soins (consultation chez psychologue par exemple)",
+        "context_id": "394",
+        "similarity_to_centroid": 0.8102,
+        "length": 77
+      },
+      {
+        "id": "2445328",
+        "value_text": "des conseils de la part des médecins pour aller mieux comme du sport, alimentation",
+        "context_id": "393",
+        "similarity_to_centroid": 0.7999,
+        "length": 82
+      },
+      {
+        "id": "47194",
+        "value_text": "Sensibilisation percutante dans le milieu professionnel au moins une fois par an sur un sujet commun : pollution, usages du téléphone/des écrans, sommeil etc &gt; se rendre compte rapidement des comportements délétères pour notre santé et y remédier ou à minima réduire les réduire",
+        "context_id": "393",
+        "similarity_to_centroid": 0.7646,
+        "length": 281
+      }
+    ],
+    "professionnels": [
+      {
+        "id": "1987640",
+        "value_text": "Manque de disponibilité pour répondre aux besoins des personnes soignées. (Liée à l’inadéquation des effectifs soignants/ médicaux par rapport à l’activité nécessaire pour soigner qualitativement l’ensemble des patients)",
+        "context_id": "404",
+        "similarity_to_centroid": 0.8864,
+        "length": 220
+      },
+      {
+        "id": "2587528",
+        "value_text": "la prise en charge et le suivi médico psychologique",
+        "context_id": "404",
+        "similarity_to_centroid": 0.768,
+        "length": 51
+      },
+      {
+        "id": "385653",
+        "value_text": "Lourdeurs administratives et médicales (traçabilité !, qui annihile le bon sens!)",
+        "context_id": "404",
+        "similarity_to_centroid": 0.7846,
+        "length": 81
+      },
+      {
+        "id": "111752",
+        "value_text": "Cloisonnement des différent métiers du soins sans coordination",
+        "context_id": "404",
+        "similarity_to_centroid": 0.7998,
+        "length": 62
+      },
+      {
+        "id": "1668051",
+        "value_text": "des actions préventives auprès des espaces de santé",
+        "context_id": "437",
+        "similarity_to_centroid": 0.8291,
+        "length": 51
+      },
+      {
+        "id": "2360013",
+        "value_text": "un accès aux soins sélectif, un numerus closus pour les études, un épuisement professionnel",
+        "context_id": "404",
+        "similarity_to_centroid": 0.8401,
+        "length": 91
+      },
+      {
+        "id": "2393971",
+        "value_text": "Baisse des moyens humains pour assurer l'accompagnement",
+        "context_id": "404",
+        "similarity_to_centroid": 0.7776,
+        "length": 55
+      },
+      {
+        "id": "101005",
+        "value_text": "Lourdeur administrative qui impacte négativement le temps disponible auprès des patients",
+        "context_id": "404",
+        "similarity_to_centroid": 0.7868,
+        "length": 88
+      },
+      {
+        "id": "1877503",
+        "value_text": "Manque de praticien, de proximité et de reconnaissance",
+        "context_id": "404",
+        "similarity_to_centroid": 0.7934,
+        "length": 54
+      },
+      {
+        "id": "459362",
+        "value_text": "toujours plus de soins faits pour moins de rémunération et de reconnaissance",
+        "context_id": "404",
+        "similarity_to_centroid": 0.8297,
+        "length": 76
+      }
+    ]
+  }
+}

@@ -1,0 +1,1554 @@
+{
+  "strategy": "two_stage_topic0_subdivision",
+  "original_topic0_size": 13694,
+  "n_subtopics": 91,
+  "subtopics": [
+    {
+      "id": "0.0",
+      "count": 854,
+      "percent": 6.2,
+      "keywords": [
+        "médicaments",
+        "pharmaceutiques",
+        "laboratoires",
+        "gaspillage",
+        "unité",
+        "pharmaceutique",
+        "pharmacie",
+        "pharmaciens",
+        "prix",
+        "médicaments unité"
+      ]
+    },
+    {
+      "id": "0.1",
+      "count": 589,
+      "percent": 4.3,
+      "keywords": [
+        "accès soins",
+        "accès",
+        "soins",
+        "soins accès",
+        "soins qualité",
+        "qualité",
+        "égalité",
+        "accès soins qualité",
+        "territoire",
+        "soin"
+      ]
+    },
+    {
+      "id": "0.2",
+      "count": 331,
+      "percent": 2.4,
+      "keywords": [
+        "médecines",
+        "médecine",
+        "douces",
+        "alternatives",
+        "médecines douces",
+        "homéopathie",
+        "ostéopathie",
+        "médecines alternatives",
+        "naturelles",
+        "acupuncture"
+      ]
+    },
+    {
+      "id": "0.3",
+      "count": 291,
+      "percent": 2.1,
+      "keywords": [
+        "mentale",
+        "santé mentale",
+        "psychiatrie",
+        "psychologues",
+        "charge",
+        "prise",
+        "prise charge",
+        "psychologique",
+        "psychologue",
+        "charge santé mentale"
+      ]
+    },
+    {
+      "id": "0.4",
+      "count": 198,
+      "percent": 1.4,
+      "keywords": [
+        "attente",
+        "mois",
+        "temps",
+        "rdv",
+        "délais",
+        "rendez",
+        "spécialiste",
+        "manque temps",
+        "attendre",
+        "temps attente"
+      ]
+    },
+    {
+      "id": "0.5",
+      "count": 191,
+      "percent": 1.4,
+      "keywords": [
+        "administratif",
+        "administratifs",
+        "personnel",
+        "hôpitaux",
+        "diminuer",
+        "administration",
+        "soignants",
+        "réduire",
+        "administrative",
+        "administratives"
+      ]
+    },
+    {
+      "id": "0.6",
+      "count": 188,
+      "percent": 1.4,
+      "keywords": [
+        "personnes",
+        "sociale",
+        "prévention",
+        "france",
+        "système",
+        "fraudes",
+        "charge",
+        "pays",
+        "sécurité",
+        "prise"
+      ]
+    },
+    {
+      "id": "0.7",
+      "count": 186,
+      "percent": 1.4,
+      "keywords": [
+        "maladies",
+        "maladie",
+        "arrêts",
+        "arrêts maladie",
+        "pathologies",
+        "arrêts maladies",
+        "prévention",
+        "rares",
+        "recherche",
+        "contrôles"
+      ]
+    },
+    {
+      "id": "0.8",
+      "count": 185,
+      "percent": 1.4,
+      "keywords": [
+        "professionnels santé",
+        "professionnels",
+        "santé",
+        "médico",
+        "professionnel",
+        "acteurs santé",
+        "acteurs",
+        "personnels santé",
+        "social",
+        "médicales"
+      ]
+    },
+    {
+      "id": "0.9",
+      "count": 158,
+      "percent": 1.2,
+      "keywords": [
+        "soignants",
+        "soignant",
+        "salaires",
+        "personnel soignant",
+        "travail",
+        "personnel",
+        "travail soignants",
+        "formation",
+        "personnels soignants",
+        "salaire"
+      ]
+    },
+    {
+      "id": "0.10",
+      "count": 151,
+      "percent": 1.1,
+      "keywords": [
+        "santé",
+        "profits",
+        "profit",
+        "business",
+        "marchandise",
+        "source",
+        "santé santé",
+        "santé source",
+        "produit",
+        "rentable"
+      ]
+    },
+    {
+      "id": "0.11",
+      "count": 138,
+      "percent": 1.0,
+      "keywords": [
+        "médecin",
+        "médecin traitant",
+        "traitant",
+        "famille",
+        "facilement",
+        "trouver",
+        "médecin famille",
+        "trouver médecin",
+        "accès médecin",
+        "monde"
+      ]
+    },
+    {
+      "id": "0.12",
+      "count": 128,
+      "percent": 0.9,
+      "keywords": [
+        "patient",
+        "patients",
+        "responsabiliser",
+        "responsabiliser patients",
+        "acteur",
+        "charge",
+        "acteur santé",
+        "prise charge",
+        "prise",
+        "charge patient"
+      ]
+    },
+    {
+      "id": "0.13",
+      "count": 123,
+      "percent": 0.9,
+      "keywords": [
+        "médecins",
+        "généralistes",
+        "médecins généralistes",
+        "médecins spécialistes",
+        "spécialistes",
+        "médecins médecins",
+        "médecin",
+        "généraliste",
+        "nombreux",
+        "médecin généraliste"
+      ]
+    },
+    {
+      "id": "0.14",
+      "count": 122,
+      "percent": 0.9,
+      "keywords": [
+        "étudiants",
+        "jeunes",
+        "étudiants médecine",
+        "ans",
+        "études",
+        "médecine",
+        "jeunes médecins",
+        "année",
+        "années",
+        "obliger"
+      ]
+    },
+    {
+      "id": "0.15",
+      "count": 120,
+      "percent": 0.9,
+      "keywords": [
+        "attente",
+        "liste attente",
+        "liste",
+        "délais",
+        "rendez",
+        "délai",
+        "délais attente",
+        "carence",
+        "attente longue",
+        "temps"
+      ]
+    },
+    {
+      "id": "0.16",
+      "count": 117,
+      "percent": 0.9,
+      "keywords": [
+        "libéraux",
+        "libérale",
+        "libéral",
+        "médecins libéraux",
+        "libérales",
+        "médecine",
+        "exercice",
+        "médecins",
+        "infirmier",
+        "rémunération"
+      ]
+    },
+    {
+      "id": "0.17",
+      "count": 116,
+      "percent": 0.8,
+      "keywords": [
+        "déserts médicaux",
+        "déserts",
+        "médicaux",
+        "installation",
+        "désert",
+        "installer déserts",
+        "installer déserts médicaux",
+        "installer",
+        "médecins",
+        "obliger"
+      ]
+    },
+    {
+      "id": "0.18",
+      "count": 115,
+      "percent": 0.8,
+      "keywords": [
+        "soignants",
+        "former soignants",
+        "soignants valoriser",
+        "aidants",
+        "soignants soignants",
+        "rémunérer soignants",
+        "aides",
+        "rémunérer",
+        "suffisamment soignants",
+        "aide"
+      ]
+    },
+    {
+      "id": "0.19",
+      "count": 111,
+      "percent": 0.8,
+      "keywords": [
+        "priorité",
+        "politique",
+        "santé priorité",
+        "politiques",
+        "démocratie",
+        "publique",
+        "santé publique",
+        "santé",
+        "public santé",
+        "politique santé"
+      ]
+    },
+    {
+      "id": "0.20",
+      "count": 111,
+      "percent": 0.8,
+      "keywords": [
+        "coût",
+        "coûts",
+        "coût soins",
+        "coût réel",
+        "réel",
+        "informer",
+        "patient",
+        "sensibiliser",
+        "patients",
+        "frais"
+      ]
+    },
+    {
+      "id": "0.21",
+      "count": 106,
+      "percent": 0.8,
+      "keywords": [
+        "territoire",
+        "répartition",
+        "meilleure répartition",
+        "villes",
+        "installation",
+        "territoire médecins",
+        "médecins",
+        "médecins territoire",
+        "répartis",
+        "géographique"
+      ]
+    },
+    {
+      "id": "0.22",
+      "count": 105,
+      "percent": 0.8,
+      "keywords": [
+        "honoraires",
+        "médecins",
+        "dépassements honoraires",
+        "dépassements",
+        "limiter",
+        "tarifs",
+        "argent",
+        "métier",
+        "payés",
+        "travail"
+      ]
+    },
+    {
+      "id": "0.23",
+      "count": 98,
+      "percent": 0.7,
+      "keywords": [
+        "handicap",
+        "situation handicap",
+        "personnes",
+        "personnes situation",
+        "situation",
+        "handicapées",
+        "handicapés",
+        "personnes handicapées",
+        "accompagnement",
+        "autonomie"
+      ]
+    },
+    {
+      "id": "0.24",
+      "count": 97,
+      "percent": 0.7,
+      "keywords": [
+        "assurance",
+        "assurances",
+        "assurance maladie",
+        "assurés",
+        "maladie",
+        "mutuelles",
+        "complémentaires",
+        "privées",
+        "supprimer",
+        "sécu"
+      ]
+    },
+    {
+      "id": "0.25",
+      "count": 91,
+      "percent": 0.7,
+      "keywords": [
+        "système santé",
+        "système",
+        "garder",
+        "conserver système",
+        "conserver",
+        "préserver système santé",
+        "garder système santé",
+        "protéger",
+        "préserver système",
+        "préserver"
+      ]
+    },
+    {
+      "id": "0.26",
+      "count": 89,
+      "percent": 0.6,
+      "keywords": [
+        "écoute",
+        "écouter",
+        "écoute patients",
+        "parole",
+        "patients",
+        "patient",
+        "temps écouter",
+        "médecins écoute",
+        "mieux écouter",
+        "médecins"
+      ]
+    },
+    {
+      "id": "0.27",
+      "count": 89,
+      "percent": 0.6,
+      "keywords": [
+        "maisons",
+        "maisons santé",
+        "maisons médicales",
+        "centres",
+        "créer",
+        "centres santé",
+        "médicales",
+        "maison",
+        "regroupant",
+        "développer maisons"
+      ]
+    },
+    {
+      "id": "0.28",
+      "count": 88,
+      "percent": 0.6,
+      "keywords": [
+        "chacun",
+        "propre",
+        "propre santé",
+        "acteur",
+        "acteur santé",
+        "responsabiliser chacun",
+        "responsable santé",
+        "conscience",
+        "santé chacun",
+        "vis"
+      ]
+    },
+    {
+      "id": "0.29",
+      "count": 84,
+      "percent": 0.6,
+      "keywords": [
+        "urgences",
+        "urgence",
+        "désengorger",
+        "urgences hôpitaux",
+        "désengorger urgences",
+        "services urgence",
+        "tri",
+        "services",
+        "accès urgences",
+        "hospitalières"
+      ]
+    },
+    {
+      "id": "0.30",
+      "count": 83,
+      "percent": 0.6,
+      "keywords": [
+        "manque médecins",
+        "manque",
+        "pénurie",
+        "manque médecin",
+        "pénurie médecins",
+        "médecins",
+        "médecin",
+        "médecins manque",
+        "manque praticiens",
+        "absence"
+      ]
+    },
+    {
+      "id": "0.31",
+      "count": 80,
+      "percent": 0.6,
+      "keywords": [
+        "augmenter nombre",
+        "nombre médecins",
+        "augmenter nombre médecins",
+        "augmenter",
+        "nombre",
+        "clausus",
+        "numerus",
+        "médecins augmenter",
+        "numerus clausus",
+        "nombre médecins spécialistes"
+      ]
+    },
+    {
+      "id": "0.32",
+      "count": 78,
+      "percent": 0.6,
+      "keywords": [
+        "prévention",
+        "promotion",
+        "prévention promotion santé",
+        "prévention promotion",
+        "promotion santé",
+        "santé prévention",
+        "prévention santé",
+        "actions",
+        "investir",
+        "renforcer prévention"
+      ]
+    },
+    {
+      "id": "0.33",
+      "count": 76,
+      "percent": 0.6,
+      "keywords": [
+        "taxer",
+        "financer",
+        "santé taxer",
+        "taxe",
+        "riches",
+        "système santé",
+        "taxation",
+        "fortunes",
+        "système",
+        "financement"
+      ]
+    },
+    {
+      "id": "0.34",
+      "count": 74,
+      "percent": 0.5,
+      "keywords": [
+        "manque",
+        "manque professionnels",
+        "santé manque",
+        "professionnels",
+        "manque personnel",
+        "manque professionnels santé",
+        "social",
+        "professionnels santé",
+        "manque communication",
+        "professionnels santé manque"
+      ]
+    },
+    {
+      "id": "0.35",
+      "count": 73,
+      "percent": 0.5,
+      "keywords": [
+        "alcool",
+        "tabac",
+        "tabac alcool",
+        "drogues",
+        "drogue",
+        "alcool tabac",
+        "consommation",
+        "taxer",
+        "prévention",
+        "comportements"
+      ]
+    },
+    {
+      "id": "0.36",
+      "count": 73,
+      "percent": 0.5,
+      "keywords": [
+        "urgences",
+        "urgence",
+        "services urgence",
+        "services",
+        "services urgences",
+        "accueil",
+        "pompiers",
+        "accueil urgences",
+        "charge urgences",
+        "prise charge urgences"
+      ]
+    },
+    {
+      "id": "0.37",
+      "count": 72,
+      "percent": 0.5,
+      "keywords": [
+        "formation",
+        "formation médecins",
+        "meilleure formation",
+        "revoir",
+        "formation continue",
+        "formation professionnels",
+        "formations",
+        "continue",
+        "professionnels santé",
+        "médecins"
+      ]
+    },
+    {
+      "id": "0.38",
+      "count": 72,
+      "percent": 0.5,
+      "keywords": [
+        "métiers santé",
+        "métiers",
+        "attractivité",
+        "travail",
+        "conditions",
+        "conditions travail",
+        "attractif",
+        "attractivité métiers",
+        "rendre",
+        "rendre attractif"
+      ]
+    },
+    {
+      "id": "0.39",
+      "count": 71,
+      "percent": 0.5,
+      "keywords": [
+        "déterminants santé",
+        "déterminants",
+        "santé",
+        "charge santé",
+        "précarité",
+        "santé améliorer",
+        "promotion santé",
+        "problèmes santé",
+        "prise charge santé",
+        "maintien"
+      ]
+    },
+    {
+      "id": "0.40",
+      "count": 68,
+      "percent": 0.5,
+      "keywords": [
+        "dépenses santé",
+        "dépenses",
+        "budget",
+        "budget santé",
+        "dépense",
+        "santé",
+        "gestion dépenses",
+        "santé laisser",
+        "état",
+        "etat"
+      ]
+    },
+    {
+      "id": "0.41",
+      "count": 65,
+      "percent": 0.5,
+      "keywords": [
+        "consultations",
+        "consultation",
+        "remboursées",
+        "délai",
+        "délais consultation",
+        "délais obtenir",
+        "délais",
+        "nombre consultations",
+        "temps consultation",
+        "examens"
+      ]
+    },
+    {
+      "id": "0.42",
+      "count": 65,
+      "percent": 0.5,
+      "keywords": [
+        "recherche",
+        "recherche médicale",
+        "études",
+        "accès études",
+        "médicale",
+        "études médecine",
+        "science",
+        "médecine",
+        "développer recherche",
+        "études médicales"
+      ]
+    },
+    {
+      "id": "0.43",
+      "count": 65,
+      "percent": 0.5,
+      "keywords": [
+        "financiarisation",
+        "financiarisation santé",
+        "arrêter",
+        "santé arrêter",
+        "cesser",
+        "santé",
+        "rentable",
+        "interdire",
+        "arrêter considérer",
+        "arrêtez"
+      ]
+    },
+    {
+      "id": "0.44",
+      "count": 63,
+      "percent": 0.5,
+      "keywords": [
+        "hôpitaux",
+        "hôpital",
+        "organisation hôpitaux",
+        "hospitalisations",
+        "hospitalière",
+        "hôpitaux services",
+        "meilleure",
+        "fonctionnement hôpitaux",
+        "services hospitaliers",
+        "hospitalisation"
+      ]
+    },
+    {
+      "id": "0.45",
+      "count": 63,
+      "percent": 0.5,
+      "keywords": [
+        "infirmiers",
+        "infirmières",
+        "infirmière",
+        "infirmier",
+        "reconnaissance",
+        "métier",
+        "compétences",
+        "mieux",
+        "rémunérer",
+        "actes"
+      ]
+    },
+    {
+      "id": "0.46",
+      "count": 62,
+      "percent": 0.5,
+      "keywords": [
+        "ville",
+        "médecine ville",
+        "ville hôpital",
+        "hôpital",
+        "médecine",
+        "coordination",
+        "ville hopital",
+        "lien ville",
+        "hopital",
+        "recours"
+      ]
+    },
+    {
+      "id": "0.47",
+      "count": 62,
+      "percent": 0.5,
+      "keywords": [
+        "tiers payant",
+        "tiers",
+        "payant",
+        "remboursement",
+        "limiter",
+        "soins",
+        "remboursements",
+        "tarifs",
+        "payer",
+        "patients"
+      ]
+    },
+    {
+      "id": "0.48",
+      "count": 61,
+      "percent": 0.4,
+      "keywords": [
+        "jeunes médecins",
+        "jeunes",
+        "déserts",
+        "déserts médicaux",
+        "ans",
+        "médicaux",
+        "désert",
+        "années",
+        "obligation",
+        "installer"
+      ]
+    },
+    {
+      "id": "0.49",
+      "count": 60,
+      "percent": 0.4,
+      "keywords": [
+        "hôpitaux",
+        "publics",
+        "hôpital public",
+        "hôpitaux publics",
+        "hôpital",
+        "public",
+        "moyens",
+        "investir",
+        "redonner moyens",
+        "financement"
+      ]
+    },
+    {
+      "id": "0.50",
+      "count": 59,
+      "percent": 0.4,
+      "keywords": [
+        "abus",
+        "sanctionner",
+        "patients",
+        "abus patients",
+        "abusent",
+        "lutter abus",
+        "abusifs",
+        "arrêts",
+        "contrôles",
+        "professionnels"
+      ]
+    },
+    {
+      "id": "0.51",
+      "count": 59,
+      "percent": 0.4,
+      "keywords": [
+        "rural",
+        "rurale",
+        "rurales",
+        "zones rurales",
+        "milieu rural",
+        "zone rurale",
+        "milieu",
+        "zones",
+        "zone",
+        "ruraux"
+      ]
+    },
+    {
+      "id": "0.52",
+      "count": 56,
+      "percent": 0.4,
+      "keywords": [
+        "jeunes",
+        "mentale",
+        "santé mentale",
+        "enfants",
+        "enfance",
+        "troubles",
+        "psychiatriques",
+        "troubles mentaux",
+        "adultes",
+        "charge"
+      ]
+    },
+    {
+      "id": "0.53",
+      "count": 55,
+      "percent": 0.4,
+      "keywords": [
+        "transports",
+        "transport",
+        "taxis",
+        "sanitaires",
+        "mobilité",
+        "taxi",
+        "conduire",
+        "ambulances",
+        "vacances",
+        "prennent"
+      ]
+    },
+    {
+      "id": "0.54",
+      "count": 55,
+      "percent": 0.4,
+      "keywords": [
+        "système santé",
+        "système",
+        "santé système",
+        "système santé système",
+        "santé système santé",
+        "certaines prestations",
+        "santé",
+        "prise charge certaines",
+        "charge certaines",
+        "usa"
+      ]
+    },
+    {
+      "id": "0.55",
+      "count": 51,
+      "percent": 0.4,
+      "keywords": [
+        "patients",
+        "exigences",
+        "certains patients",
+        "exigence",
+        "patient",
+        "certains",
+        "comportement",
+        "faux",
+        "réels",
+        "revendications"
+      ]
+    },
+    {
+      "id": "0.56",
+      "count": 49,
+      "percent": 0.4,
+      "keywords": [
+        "déserts",
+        "déserts médicaux",
+        "médicaux",
+        "lutter déserts",
+        "lutter déserts médicaux",
+        "lutter",
+        "désert",
+        "désertification",
+        "médicaux réduire",
+        "déserts médicaux réduire"
+      ]
+    },
+    {
+      "id": "0.57",
+      "count": 49,
+      "percent": 0.4,
+      "keywords": [
+        "interdire",
+        "liberté",
+        "installation",
+        "installation médecins",
+        "liberté installation",
+        "médecins",
+        "fin liberté",
+        "ordre médecins",
+        "liberté installation médecins",
+        "ordre"
+      ]
+    },
+    {
+      "id": "0.58",
+      "count": 49,
+      "percent": 0.4,
+      "keywords": [
+        "solidarité",
+        "solidaire",
+        "santé solidaire",
+        "système",
+        "système santé",
+        "basé",
+        "système solidaire",
+        "solidaire santé",
+        "garder",
+        "système soins"
+      ]
+    },
+    {
+      "id": "0.59",
+      "count": 48,
+      "percent": 0.4,
+      "keywords": [
+        "spécialistes",
+        "accès spécialistes",
+        "specialistes",
+        "spécialistes accès",
+        "accès certains spécialistes",
+        "accès certains",
+        "certains spécialistes",
+        "difficulté trouver",
+        "trouver",
+        "accès"
+      ]
+    },
+    {
+      "id": "0.60",
+      "count": 47,
+      "percent": 0.3,
+      "keywords": [
+        "médecin",
+        "médecins",
+        "aller",
+        "médecin traitant",
+        "traitant",
+        "médecins font",
+        "fois an",
+        "vont",
+        "retirer",
+        "abusives"
+      ]
+    },
+    {
+      "id": "0.61",
+      "count": 46,
+      "percent": 0.3,
+      "keywords": [
+        "paramédical",
+        "paramédicaux",
+        "paramédicales",
+        "médical paramédical",
+        "paramedicaux",
+        "professions paramédicales",
+        "professions",
+        "paramédicale",
+        "médicaux paramédicaux",
+        "métiers"
+      ]
+    },
+    {
+      "id": "0.62",
+      "count": 46,
+      "percent": 0.3,
+      "keywords": [
+        "améliore",
+        "système santé",
+        "système",
+        "améliorer système",
+        "santé système santé",
+        "améliorer système santé",
+        "perdure",
+        "changer",
+        "système santé système",
+        "santé système"
+      ]
+    },
+    {
+      "id": "0.63",
+      "count": 44,
+      "percent": 0.3,
+      "keywords": [
+        "déserts",
+        "déserts médicaux",
+        "médicaux",
+        "supprimer déserts médicaux",
+        "supprimer déserts",
+        "medicaux",
+        "désert",
+        "déserts medicaux",
+        "disparition",
+        "deserts"
+      ]
+    },
+    {
+      "id": "0.64",
+      "count": 43,
+      "percent": 0.3,
+      "keywords": [
+        "vitesses",
+        "médecine vitesses",
+        "médecine deux",
+        "deux vitesses",
+        "deux",
+        "médecine",
+        "médecine deux vitesses",
+        "vitesse",
+        "seule",
+        "santé seule"
+      ]
+    },
+    {
+      "id": "0.65",
+      "count": 43,
+      "percent": 0.3,
+      "keywords": [
+        "gratuits",
+        "soins gratuits",
+        "gratuit",
+        "soins",
+        "gratuite",
+        "pensent",
+        "arrêter croire",
+        "supprimer soins",
+        "supprimer",
+        "cotisent"
+      ]
+    },
+    {
+      "id": "0.66",
+      "count": 41,
+      "percent": 0.3,
+      "keywords": [
+        "salaires",
+        "revaloriser salaires",
+        "revaloriser",
+        "professionnels",
+        "professionnels santé",
+        "salaire",
+        "salaires professionnels santé",
+        "rémunérés",
+        "salarier",
+        "salaires professionnels"
+      ]
+    },
+    {
+      "id": "0.67",
+      "count": 41,
+      "percent": 0.3,
+      "keywords": [
+        "guérir",
+        "peur",
+        "soigner",
+        "malade",
+        "tomber",
+        "tomber malade",
+        "prévenir guérir",
+        "prévenir",
+        "dis",
+        "soigner qu"
+      ]
+    },
+    {
+      "id": "0.68",
+      "count": 40,
+      "percent": 0.3,
+      "keywords": [
+        "budget santé",
+        "budget",
+        "santé augmenter",
+        "augmenter",
+        "budgets",
+        "augmentation",
+        "publique",
+        "augmentation budget",
+        "gt",
+        "alloué"
+      ]
+    },
+    {
+      "id": "0.69",
+      "count": 39,
+      "percent": 0.3,
+      "keywords": [
+        "privatisation",
+        "privatiser",
+        "privatiser santé",
+        "services",
+        "lutter",
+        "finir",
+        "santé",
+        "services santé",
+        "inégalités",
+        "stopper"
+      ]
+    },
+    {
+      "id": "0.70",
+      "count": 38,
+      "percent": 0.3,
+      "keywords": [
+        "examens",
+        "inutiles",
+        "redondants",
+        "examens inutiles",
+        "examen",
+        "examens complémentaires",
+        "limiter",
+        "éviter",
+        "limitée",
+        "certains examens"
+      ]
+    },
+    {
+      "id": "0.71",
+      "count": 36,
+      "percent": 0.3,
+      "keywords": [
+        "lits",
+        "manque lits",
+        "nombre lits",
+        "lit",
+        "manque",
+        "hospitalisation",
+        "lits hôpitaux",
+        "hôpitaux",
+        "urgences",
+        "ouvrir"
+      ]
+    },
+    {
+      "id": "0.72",
+      "count": 36,
+      "percent": 0.3,
+      "keywords": [
+        "professionnels santé",
+        "professionnels",
+        "personnel santé",
+        "santé professionnels",
+        "santé former",
+        "former",
+        "professionnels santé professionnels",
+        "santé professionnels santé",
+        "professionnels santé formés",
+        "santé formés"
+      ]
+    },
+    {
+      "id": "0.73",
+      "count": 36,
+      "percent": 0.3,
+      "keywords": [
+        "puisse soigner",
+        "soigner",
+        "puisse",
+        "monde puisse soigner",
+        "soigner correctement",
+        "chacun puisse",
+        "chacun puisse soigner",
+        "monde puisse",
+        "puissent soigner",
+        "chacun"
+      ]
+    },
+    {
+      "id": "0.74",
+      "count": 35,
+      "percent": 0.3,
+      "keywords": [
+        "hôpital public",
+        "public",
+        "hôpital",
+        "hôpitaux publics",
+        "publics",
+        "excellence",
+        "hôpital publique",
+        "hôpitaux",
+        "renforcer",
+        "publique"
+      ]
+    },
+    {
+      "id": "0.75",
+      "count": 33,
+      "percent": 0.2,
+      "keywords": [
+        "accessible",
+        "système santé accessible",
+        "système santé",
+        "système",
+        "santé accessible",
+        "universel",
+        "unique",
+        "santé unique",
+        "bon système",
+        "redevienne"
+      ]
+    },
+    {
+      "id": "0.76",
+      "count": 32,
+      "percent": 0.2,
+      "keywords": [
+        "coordination",
+        "coordination professionnels",
+        "communication",
+        "social",
+        "médico",
+        "sanitaire",
+        "professionnels santé",
+        "professionnels",
+        "médico social",
+        "coordinations"
+      ]
+    },
+    {
+      "id": "0.77",
+      "count": 32,
+      "percent": 0.2,
+      "keywords": [
+        "confiance",
+        "respect",
+        "confiance professionnels santé",
+        "confiance professionnels",
+        "professionnels santé",
+        "envers",
+        "professionnels",
+        "patience",
+        "professionnels santé reconnaissance",
+        "différents professionnels santé"
+      ]
+    },
+    {
+      "id": "0.78",
+      "count": 31,
+      "percent": 0.2,
+      "keywords": [
+        "accessible",
+        "santé accessible",
+        "accès santé",
+        "reste accessible",
+        "revenus",
+        "santé reste",
+        "égale",
+        "égalité",
+        "vie",
+        "accès"
+      ]
+    },
+    {
+      "id": "0.79",
+      "count": 30,
+      "percent": 0.2,
+      "keywords": [
+        "inégalités",
+        "inégalité",
+        "réduire",
+        "inégalités sociales",
+        "inégalités accès",
+        "retraites",
+        "créent",
+        "sociales santé",
+        "santé niveaux",
+        "logements"
+      ]
+    },
+    {
+      "id": "0.80",
+      "count": 30,
+      "percent": 0.2,
+      "keywords": [
+        "nombre professionnels santé",
+        "nombre professionnels",
+        "augmenter nombre professionnels",
+        "augmenter nombre",
+        "augmenter",
+        "santé augmenter",
+        "nombre",
+        "professionnels santé augmenter",
+        "santé augmenter nombre",
+        "professionnels santé"
+      ]
+    },
+    {
+      "id": "0.81",
+      "count": 29,
+      "percent": 0.2,
+      "keywords": [
+        "dmp",
+        "logiciel",
+        "numériques",
+        "plateforme",
+        "numérique",
+        "outils",
+        "ligne",
+        "outils numériques",
+        "transmission",
+        "unique"
+      ]
+    },
+    {
+      "id": "0.82",
+      "count": 28,
+      "percent": 0.2,
+      "keywords": [
+        "cliniques",
+        "privées",
+        "cliniques privées",
+        "privés",
+        "privé",
+        "prestations",
+        "hopitaux",
+        "soins apportés",
+        "apportés",
+        "public"
+      ]
+    },
+    {
+      "id": "0.83",
+      "count": 28,
+      "percent": 0.2,
+      "keywords": [
+        "administratives",
+        "administrative",
+        "alléger",
+        "administratives professionnels",
+        "administratives professionnels santé",
+        "professionnels santé",
+        "administratif",
+        "procédures administratives",
+        "professionnels",
+        "réduire administratif"
+      ]
+    },
+    {
+      "id": "0.84",
+      "count": 26,
+      "percent": 0.2,
+      "keywords": [
+        "rentable",
+        "entreprise",
+        "hôpital",
+        "considérer",
+        "rentabilité",
+        "hopital",
+        "hôpital entreprise",
+        "hôpitaux",
+        "centaines",
+        "trou"
+      ]
+    },
+    {
+      "id": "0.85",
+      "count": 26,
+      "percent": 0.2,
+      "keywords": [
+        "addictions",
+        "dépendance",
+        "addictologie",
+        "lutter",
+        "addiction",
+        "drogues",
+        "alcool",
+        "garder",
+        "addictives",
+        "sportive"
+      ]
+    },
+    {
+      "id": "0.86",
+      "count": 25,
+      "percent": 0.2,
+      "keywords": [
+        "patients",
+        "certains patients",
+        "manque considération",
+        "absentéisme",
+        "cout soins",
+        "implication",
+        "patients manque",
+        "considération",
+        "parcours",
+        "reconnaissance"
+      ]
+    },
+    {
+      "id": "0.87",
+      "count": 25,
+      "percent": 0.2,
+      "keywords": [
+        "carte vitale",
+        "vitale",
+        "carte",
+        "patient",
+        "relations",
+        "dossiers",
+        "autour patient",
+        "information",
+        "patients professionnels",
+        "médical"
+      ]
+    },
+    {
+      "id": "0.88",
+      "count": 24,
+      "percent": 0.2,
+      "keywords": [
+        "check up",
+        "up",
+        "complet",
+        "check",
+        "bilan",
+        "annuel",
+        "obligatoire",
+        "ans",
+        "an",
+        "bilans santé"
+      ]
+    },
+    {
+      "id": "0.89",
+      "count": 22,
+      "percent": 0.2,
+      "keywords": [
+        "médecins former",
+        "médecins former médecins",
+        "former médecins",
+        "former",
+        "former davantage",
+        "davantage médecins",
+        "davantage",
+        "médecins",
+        "clausus former",
+        "former médecins spécialistes"
+      ]
+    },
+    {
+      "id": "0.90",
+      "count": 21,
+      "percent": 0.2,
+      "keywords": [
+        "responsabiliser patients",
+        "patients responsabiliser",
+        "patients responsabiliser patients",
+        "responsabiliser",
+        "patients",
+        "responsabilisation patients",
+        "responsabilisation",
+        "versus",
+        "patients reste",
+        "patients reste charge"
+      ]
+    }
+  ]
+}

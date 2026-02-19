@@ -1,0 +1,156 @@
+{
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "params": {
+    "mmr_lambda": 0.6,
+    "n_candidates": 0.1,
+    "n_select": 10,
+    "min_length": 50,
+    "max_length": 500
+  },
+  "selected_verbatims": {
+    "citoyens": [
+      {
+        "id": "2484403",
+        "value_text": "1/ Faire connaître prix réel  intervention / consultation médicales pour lutter contre l’idée de gratuité. 2/ Valoriser certains métiers comme podologue non considéré comme « médical » alors qu’ils peuvent être essentiels a la mobilité  notamment en avançant dans l’âge . 3/ systématiser 1 fois par an le suivi médical et suivi de la santé mentale des salariés du secteur public",
+        "context_id": "396",
+        "similarity_to_centroid": 0.9062,
+        "length": 378
+      },
+      {
+        "id": "1250952",
+        "value_text": "Inciter davantage à la prévention. Rôle du médecin traitant important",
+        "context_id": "393",
+        "similarity_to_centroid": 0.8265,
+        "length": 69
+      },
+      {
+        "id": "858659",
+        "value_text": "agir en amont avec l'aide des personnels de la santé",
+        "context_id": "396",
+        "similarity_to_centroid": 0.8305,
+        "length": 52
+      },
+      {
+        "id": "294871",
+        "value_text": "responsabiliser le malade. La santé ne doit pas être gratuite",
+        "context_id": "396",
+        "similarity_to_centroid": 0.8773,
+        "length": 61
+      },
+      {
+        "id": "1263600",
+        "value_text": "réunir la sécu et les mutuelles (aux frais de gestions plus importants que la sécu).  former plus de médecins pour améliorer la prévention. Regarder la gestions des cliniques et établissements privés. privées",
+        "context_id": "396",
+        "similarity_to_centroid": 0.8452,
+        "length": 208
+      },
+      {
+        "id": "2054892",
+        "value_text": "Faciliter l'accès aux soins et aux conseils. Améliorer la santé physique passe aussi par la santé mentale",
+        "context_id": "396",
+        "similarity_to_centroid": 0.879,
+        "length": 105
+      },
+      {
+        "id": "345147",
+        "value_text": "Remettre à plat le système de santé pour voir les inconvénients",
+        "context_id": "396",
+        "similarity_to_centroid": 0.8378,
+        "length": 63
+      },
+      {
+        "id": "252296",
+        "value_text": "financer davantage les médecines douces (ostéopathie par ex)",
+        "context_id": "396",
+        "similarity_to_centroid": 0.8292,
+        "length": 60
+      },
+      {
+        "id": "741379",
+        "value_text": "mieux rémunérer le personnel de soin trop corvéable à souhait",
+        "context_id": "396",
+        "similarity_to_centroid": 0.8144,
+        "length": 61
+      },
+      {
+        "id": "686702",
+        "value_text": "Simplifier la gestion des prises en charge. Responsabiliser les patients et les professionnels de santé. Arrêter ou simplifier drastiquement la gestion des risques qui n’a plus aucun sens lorsqu’on a 5000 procédures qualité dans un établissement de santé",
+        "context_id": "396",
+        "similarity_to_centroid": 0.8668,
+        "length": 254
+      }
+    ],
+    "professionnels": [
+      {
+        "id": "1668051",
+        "value_text": "des actions préventives auprès des espaces de santé",
+        "context_id": "437",
+        "similarity_to_centroid": 0.8909,
+        "length": 51
+      },
+      {
+        "id": "2493160",
+        "value_text": "Valoriser les compétences, vu le niveau d’études  et le concours en kinésithérapie, il est temps que ce métier évolue, les compétences, le statut doit évoluer pour faciliter l’accès aux soins. Prescriptions, accès direct, revalorisation, il faut que cela avance.",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8291,
+        "length": 262
+      },
+      {
+        "id": "1812587",
+        "value_text": "mieux rémunérer les professionnels de santé pour attirer",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8591,
+        "length": 56
+      },
+      {
+        "id": "1587264",
+        "value_text": "Apprendre à éviter les consultations inutiles ou abusives (la formation, l'information, le respect...). Responsabiliser les consommateurs du système de santé (hygiène, addictions, sédentarité, tabagisme, etc...)",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7862,
+        "length": 211
+      },
+      {
+        "id": "386022",
+        "value_text": "traquer les dépenses inutiles , favoriser les soignant plutot que les adminitratifs",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7944,
+        "length": 83
+      },
+      {
+        "id": "106802",
+        "value_text": "Les informer de la nécessité d une prise en charge  personnalisée pour diminuer les morbidites a t",
+        "context_id": "437",
+        "similarity_to_centroid": 0.8279,
+        "length": 98
+      },
+      {
+        "id": "375007",
+        "value_text": "Plus de reste à charge pour les patients pour les responsabiliser",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8475,
+        "length": 65
+      },
+      {
+        "id": "338931",
+        "value_text": "Lutter contre les abus de prescription d’examen. Éduquer les personnes sur la notion d’urgence médicale. Réévaluer la nécessité de reconnaissance maladies longues durées. Freiner l’accès au sein des personnes étrangères. Faire participer l’ensemble des personnes même celle non imposable afin d’éduquer sur le coût de la participation sociale.",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8553,
+        "length": 343
+      },
+      {
+        "id": "2307062",
+        "value_text": "Plus de considération pour le domaine du soin (médico-social) et plus de moyens (humains, financiers)",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7963,
+        "length": 101
+      },
+      {
+        "id": "1880995",
+        "value_text": "Réduire le mille feuilles administratif et les couts liés / redonner du sens aux prof médicales pour augmenter le nombre de praticiens / arrêter le soin comme objet de consommation / le patient n' pas le droit à tout et le tout gratuit",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8047,
+        "length": 235
+      }
+    ]
+  }
+}

@@ -1,0 +1,753 @@
+{
+  "tfidf_formulations": [
+    {
+      "term": "hôpital",
+      "score": 4133.1277
+    },
+    {
+      "term": "hopital",
+      "score": 3449.8565
+    },
+    {
+      "term": "urgences",
+      "score": 2669.326
+    },
+    {
+      "term": "médecin",
+      "score": 2578.9198
+    },
+    {
+      "term": "dentiste",
+      "score": 2315.6052
+    },
+    {
+      "term": "généraliste",
+      "score": 2103.5358
+    },
+    {
+      "term": "dermatologue",
+      "score": 1821.7469
+    },
+    {
+      "term": "jamais",
+      "score": 1759.8312
+    },
+    {
+      "term": "chez",
+      "score": 1676.4727
+    },
+    {
+      "term": "trouver",
+      "score": 1674.7039
+    },
+    {
+      "term": "clinique",
+      "score": 1660.0327
+    },
+    {
+      "term": "traitant",
+      "score": 1598.2586
+    },
+    {
+      "term": "hospitalisation",
+      "score": 1475.6545
+    },
+    {
+      "term": "médecin traitant",
+      "score": 1434.2234
+    },
+    {
+      "term": "cancer",
+      "score": 1407.1777
+    },
+    {
+      "term": "spécialiste",
+      "score": 1292.681
+    },
+    {
+      "term": "aucun",
+      "score": 1262.5097
+    },
+    {
+      "term": "medecin",
+      "score": 1231.6183
+    },
+    {
+      "term": "urgence",
+      "score": 1160.9946
+    },
+    {
+      "term": "dermatologie",
+      "score": 1086.9367
+    },
+    {
+      "term": "opération",
+      "score": 1056.7777
+    },
+    {
+      "term": "rdv",
+      "score": 1033.7052
+    },
+    {
+      "term": "lors",
+      "score": 1003.8745
+    },
+    {
+      "term": "médecin généraliste",
+      "score": 977.933
+    },
+    {
+      "term": "spécialistes",
+      "score": 960.139
+    },
+    {
+      "term": "rendez",
+      "score": 941.3334
+    },
+    {
+      "term": "generaliste",
+      "score": 891.5465
+    },
+    {
+      "term": "prise",
+      "score": 841.2402
+    },
+    {
+      "term": "partout",
+      "score": 840.7766
+    },
+    {
+      "term": "accouchement",
+      "score": 776.5105
+    },
+    {
+      "term": "grossesse",
+      "score": 729.0577
+    },
+    {
+      "term": "dentaire",
+      "score": 719.4112
+    },
+    {
+      "term": "public",
+      "score": 713.9307
+    },
+    {
+      "term": "part",
+      "score": 713.4556
+    },
+    {
+      "term": "maternité",
+      "score": 693.5169
+    },
+    {
+      "term": "charge",
+      "score": 686.2692
+    },
+    {
+      "term": "soins",
+      "score": 684.4508
+    },
+    {
+      "term": "suivi",
+      "score": 669.1828
+    },
+    {
+      "term": "chez médecin",
+      "score": 660.095
+    },
+    {
+      "term": "prise charge",
+      "score": 613.622
+    },
+    {
+      "term": "chu",
+      "score": 606.1454
+    },
+    {
+      "term": "pharmacie",
+      "score": 580.7601
+    },
+    {
+      "term": "dermato",
+      "score": 577.7423
+    },
+    {
+      "term": "ophtalmo",
+      "score": 574.8841
+    },
+    {
+      "term": "ophtalmologue",
+      "score": 568.0043
+    },
+    {
+      "term": "difficulté",
+      "score": 563.2241
+    },
+    {
+      "term": "gynécologue",
+      "score": 555.1697
+    },
+    {
+      "term": "cardiologue",
+      "score": 542.6501
+    },
+    {
+      "term": "hôpital public",
+      "score": 527.5675
+    },
+    {
+      "term": "nulle part",
+      "score": 519.7892
+    }
+  ],
+  "enjeux_scored": [
+    {
+      "group_id": 1550,
+      "titre": "Dans l'accès aux soins et à de l'accompagnement",
+      "volume": 16478,
+      "analysis_id": 342,
+      "score_composite": 0.74,
+      "detail": {
+        "volume_norm": 1.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.5,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 1650,
+      "titre": "Je me suis senti soutenu par les professionnels de santé",
+      "volume": 6657,
+      "analysis_id": 341,
+      "score_composite": 0.432,
+      "detail": {
+        "volume_norm": 0.404,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.7,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1651,
+      "titre": "Dans des moments-clé et pathologies",
+      "volume": 5982,
+      "analysis_id": 341,
+      "score_composite": 0.4315,
+      "detail": {
+        "volume_norm": 0.363,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1083,
+      "titre": "Un accès aux soins pour tous, sur l'ensemble du territoire",
+      "volume": 6657,
+      "analysis_id": 439,
+      "score_composite": 0.422,
+      "detail": {
+        "volume_norm": 0.404,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 914,
+      "titre": "Maîtriser les dépenses et lutter contre le gaspillage",
+      "volume": 4726,
+      "analysis_id": 437,
+      "score_composite": 0.3934,
+      "detail": {
+        "volume_norm": 0.2868,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1632,
+      "titre": "La préservation du modèle de protection sociale et des valeurs qu'elle transpose",
+      "volume": 6143,
+      "analysis_id": 439,
+      "score_composite": 0.3864,
+      "detail": {
+        "volume_norm": 0.3728,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 1635,
+      "titre": "Une vision systémique de la santé",
+      "volume": 5967,
+      "analysis_id": 439,
+      "score_composite": 0.3811,
+      "detail": {
+        "volume_norm": 0.3621,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 716,
+      "titre": "Renforcer la prévention",
+      "volume": 2329,
+      "analysis_id": 437,
+      "score_composite": 0.3607,
+      "detail": {
+        "volume_norm": 0.1413,
+        "transversalite": 0.2,
+        "richesse_semantique": 1.0,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1639,
+      "titre": "Le financement de la protection sociale et du système de santé et d'accompagnement",
+      "volume": 4044,
+      "analysis_id": 439,
+      "score_composite": 0.3427,
+      "detail": {
+        "volume_norm": 0.2454,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 550,
+      "titre": "Dans la qualité de la prise en charge",
+      "volume": 1711,
+      "analysis_id": 342,
+      "score_composite": 0.3219,
+      "detail": {
+        "volume_norm": 0.1038,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.9,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 915,
+      "titre": "Garantir l'accès aux soins pour toutes et tous",
+      "volume": 2201,
+      "analysis_id": 437,
+      "score_composite": 0.3168,
+      "detail": {
+        "volume_norm": 0.1336,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 563,
+      "titre": "Je me suis senti soutenu dans des structures et lieux de soins",
+      "volume": 4612,
+      "analysis_id": 341,
+      "score_composite": 0.3099,
+      "detail": {
+        "volume_norm": 0.2799,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 909,
+      "titre": "Réajuster le financement",
+      "volume": 1864,
+      "analysis_id": 437,
+      "score_composite": 0.3066,
+      "detail": {
+        "volume_norm": 0.1131,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1452,
+      "titre": "Pour être soigné dans certains endroits",
+      "volume": 3051,
+      "analysis_id": 342,
+      "score_composite": 0.3026,
+      "detail": {
+        "volume_norm": 0.1852,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.6,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1341,
+      "titre": "Revoir le périmètre de la protection sociale",
+      "volume": 1441,
+      "analysis_id": 437,
+      "score_composite": 0.2937,
+      "detail": {
+        "volume_norm": 0.0874,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 917,
+      "titre": "Réorganiser le système de santé",
+      "volume": 1790,
+      "analysis_id": 437,
+      "score_composite": 0.2843,
+      "detail": {
+        "volume_norm": 0.1086,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.7,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 916,
+      "titre": "Revaloriser les métiers de la santé, du social et du médico-social",
+      "volume": 2090,
+      "analysis_id": 437,
+      "score_composite": 0.2734,
+      "detail": {
+        "volume_norm": 0.1268,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.6,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1842,
+      "titre": "Préserver le caractère public et non lucratif du système",
+      "volume": 946,
+      "analysis_id": 437,
+      "score_composite": 0.2587,
+      "detail": {
+        "volume_norm": 0.0574,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.7,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1644,
+      "titre": "L'organisation et la gestion des professionnels de santé",
+      "volume": 1038,
+      "analysis_id": 439,
+      "score_composite": 0.2115,
+      "detail": {
+        "volume_norm": 0.063,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.2,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 518,
+      "titre": "Je me suis senti soutenu dans la qualité du suivi et de la prise en charge",
+      "volume": 1965,
+      "analysis_id": 341,
+      "score_composite": 0.2096,
+      "detail": {
+        "volume_norm": 0.1192,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1643,
+      "titre": "La refonte du système de protection sociale et de ses principes",
+      "volume": 361,
+      "analysis_id": 439,
+      "score_composite": 0.191,
+      "detail": {
+        "volume_norm": 0.0219,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.2,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 694,
+      "titre": "Adapter la prise en charge",
+      "volume": 432,
+      "analysis_id": 437,
+      "score_composite": 0.1831,
+      "detail": {
+        "volume_norm": 0.0262,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 561,
+      "titre": "Je me suis senti soutenu par l'organisation du système de protection sociale",
+      "volume": 1080,
+      "analysis_id": 341,
+      "score_composite": 0.1828,
+      "detail": {
+        "volume_norm": 0.0655,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1338,
+      "titre": "Développer le numérique et la recherche",
+      "volume": 345,
+      "analysis_id": 437,
+      "score_composite": 0.1805,
+      "detail": {
+        "volume_norm": 0.0209,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 913,
+      "titre": "Améliorer la gouvernance",
+      "volume": 311,
+      "analysis_id": 437,
+      "score_composite": 0.1794,
+      "detail": {
+        "volume_norm": 0.0189,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1339,
+      "titre": "Adapter le système au vieillissement",
+      "volume": 243,
+      "analysis_id": 437,
+      "score_composite": 0.1774,
+      "detail": {
+        "volume_norm": 0.0147,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 1648,
+      "titre": "Je ne sais pas, je n'ai plus d'espoir",
+      "volume": 279,
+      "analysis_id": 439,
+      "score_composite": 0.1585,
+      "detail": {
+        "volume_norm": 0.0169,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 978,
+      "titre": "Acces aux soins facilités",
+      "volume": 0,
+      "analysis_id": 420,
+      "score_composite": 0.15,
+      "detail": {
+        "volume_norm": 0.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 975,
+      "titre": "QUE PERDURE NOTRE SYSTEME DE SANTE",
+      "volume": 0,
+      "analysis_id": 420,
+      "score_composite": 0.13,
+      "detail": {
+        "volume_norm": 0.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.2,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 982,
+      "titre": "santé mentale",
+      "volume": 0,
+      "analysis_id": 420,
+      "score_composite": 0.13,
+      "detail": {
+        "volume_norm": 0.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.2,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 985,
+      "titre": "prévention, sensibilisation",
+      "volume": 0,
+      "analysis_id": 420,
+      "score_composite": 0.13,
+      "detail": {
+        "volume_norm": 0.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.2,
+        "profondeur": 0.5
+      }
+    },
+    {
+      "group_id": 570,
+      "titre": "Je n'ai pas rencontré de difficultés",
+      "volume": 1069,
+      "analysis_id": 342,
+      "score_composite": 0.0724,
+      "detail": {
+        "volume_norm": 0.0649,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 568,
+      "titre": "Je ne me suis pas senti.e soutenu pour me faire soigner ou être accompagné",
+      "volume": 1019,
+      "analysis_id": 341,
+      "score_composite": 0.0709,
+      "detail": {
+        "volume_norm": 0.0618,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 341,
+      "titre": "Autre",
+      "volume": 258,
+      "analysis_id": 341,
+      "score_composite": 0.0478,
+      "detail": {
+        "volume_norm": 0.0157,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 1290,
+      "titre": "Oui",
+      "volume": 158,
+      "analysis_id": 342,
+      "score_composite": 0.0448,
+      "detail": {
+        "volume_norm": 0.0096,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 683,
+      "titre": "Autre",
+      "volume": 153,
+      "analysis_id": 437,
+      "score_composite": 0.0446,
+      "detail": {
+        "volume_norm": 0.0093,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 342,
+      "titre": "Autre",
+      "volume": 123,
+      "analysis_id": 342,
+      "score_composite": 0.0437,
+      "detail": {
+        "volume_norm": 0.0075,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 1050,
+      "titre": "Aucune idée",
+      "volume": 45,
+      "analysis_id": 437,
+      "score_composite": 0.0414,
+      "detail": {
+        "volume_norm": 0.0027,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 1520,
+      "titre": "Je me suis senti soutenu par mon entourage",
+      "volume": 23,
+      "analysis_id": 341,
+      "score_composite": 0.0407,
+      "detail": {
+        "volume_norm": 0.0014,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 827,
+      "titre": "Autre",
+      "volume": 20,
+      "analysis_id": 439,
+      "score_composite": 0.0406,
+      "detail": {
+        "volume_norm": 0.0012,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 974,
+      "titre": "Créer un compte épargne santé",
+      "volume": 0,
+      "analysis_id": 420,
+      "score_composite": 0.04,
+      "detail": {
+        "volume_norm": 0.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 420,
+      "titre": "Autre",
+      "volume": 0,
+      "analysis_id": 420,
+      "score_composite": 0.04,
+      "detail": {
+        "volume_norm": 0.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    }
+  ],
+  "n_verbatims_analyzed": 64254
+}

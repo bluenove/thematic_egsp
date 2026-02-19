@@ -1,0 +1,866 @@
+{
+  "theme": "risques_prevoyance",
+  "strategy": "aggressive_hdbscan",
+  "parameters": {
+    "min_cluster_size": 20,
+    "min_samples": 5,
+    "cluster_selection_method": "eom"
+  },
+  "n_topics": 134,
+  "n_outliers": 2570,
+  "outlier_percent": 24.6,
+  "total_verbatims": 10429,
+  "sample_size": 10429,
+  "topics": [
+    {
+      "id": 0,
+      "count": 426,
+      "percent": 4.08,
+      "keywords": [
+        "protection sociale",
+        "sociale",
+        "sécurité sociale",
+        "protection",
+        "sécurité",
+        "modèle protection",
+        "système protection",
+        "sociale permet",
+        "social",
+        "modèle"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 258,
+      "percent": 2.47,
+      "keywords": [
+        "protection",
+        "vulnérables",
+        "protège",
+        "protéger",
+        "protecteur",
+        "risques",
+        "protection universelle",
+        "sécurité",
+        "personnes vulnérables",
+        "universelle"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 244,
+      "percent": 2.34,
+      "keywords": [
+        "bonne prise",
+        "prise charge",
+        "prise",
+        "charge",
+        "bonne",
+        "bout",
+        "efficace",
+        "souffle",
+        "bout souffle",
+        "prises charge"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 228,
+      "percent": 2.19,
+      "keywords": [
+        "médecins",
+        "médecin",
+        "manque",
+        "professionnels santé",
+        "patients",
+        "professionnels",
+        "spécialistes",
+        "médecin traitant",
+        "traitant",
+        "médical"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 191,
+      "percent": 1.83,
+      "keywords": [
+        "soigner",
+        "monde soigner",
+        "permet soigner",
+        "soigner monde",
+        "chacun soigner",
+        "monde",
+        "soigner correctement",
+        "possibilité soigner",
+        "permet monde",
+        "permet"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 179,
+      "percent": 1.72,
+      "keywords": [
+        "solidarité solidarité",
+        "solidarité",
+        "basé solidarité",
+        "basé",
+        "solidaire",
+        "solidarité modèle",
+        "valeurs solidarité",
+        "modèle solidarité",
+        "valeurs",
+        "solidarite"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 171,
+      "percent": 1.64,
+      "keywords": [
+        "égalitaire",
+        "équitable",
+        "répartition",
+        "égalité",
+        "chances",
+        "égalité chances",
+        "système égalitaire",
+        "juste",
+        "système répartition",
+        "egalitaire"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 149,
+      "percent": 1.43,
+      "keywords": [
+        "solidarité",
+        "solidarité permet",
+        "basé solidarité",
+        "solidaire",
+        "basé",
+        "solidarité nationale",
+        "principe solidarité",
+        "nationale",
+        "accès soins",
+        "solidarité égalité"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 139,
+      "percent": 1.33,
+      "keywords": [
+        "inégalités",
+        "redistribution",
+        "inégalités sociales",
+        "réduire",
+        "sociales",
+        "réduit",
+        "réduction",
+        "inégalité",
+        "économiques",
+        "disparités"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 134,
+      "percent": 1.28,
+      "keywords": [
+        "remboursement",
+        "remboursements",
+        "frais",
+        "charge financière",
+        "tiers payant",
+        "avance frais",
+        "tiers",
+        "cotisations",
+        "payant",
+        "avance"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 110,
+      "percent": 1.05,
+      "keywords": [
+        "charge soins",
+        "financière",
+        "assurance",
+        "revenus",
+        "assurance maladie",
+        "charge financière",
+        "financement",
+        "soins prise",
+        "soins",
+        "prise"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 109,
+      "percent": 1.05,
+      "keywords": [
+        "français",
+        "france",
+        "française",
+        "système santé",
+        "territoire",
+        "soigner",
+        "santé",
+        "dépenses santé",
+        "système",
+        "difficile"
+      ]
+    },
+    {
+      "id": 12,
+      "count": 106,
+      "percent": 1.02,
+      "keywords": [
+        "accessible",
+        "accès soin",
+        "nombre",
+        "grand nombre",
+        "permet accès",
+        "soins accessibles",
+        "accessible permet",
+        "grand",
+        "soin",
+        "accessibles"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 97,
+      "percent": 0.93,
+      "keywords": [
+        "maladie",
+        "maladies",
+        "face maladie",
+        "pathologies",
+        "graves",
+        "face",
+        "devant",
+        "maladies graves",
+        "chances",
+        "égalité chances"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 96,
+      "percent": 0.92,
+      "keywords": [
+        "âgées",
+        "personnes âgées",
+        "personnes",
+        "âge",
+        "lieux",
+        "perte autonomie",
+        "place",
+        "perte",
+        "autonomie",
+        "vie"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 96,
+      "percent": 0.92,
+      "keywords": [
+        "gratuité",
+        "gratuité soins",
+        "gratuitement",
+        "gratuite",
+        "gratuit",
+        "gratuits",
+        "quasi",
+        "soins gratuits",
+        "presque",
+        "plupart"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 95,
+      "percent": 0.91,
+      "keywords": [
+        "égalité soins",
+        "soins égalité",
+        "egalité",
+        "égalité",
+        "devant soins",
+        "face soins",
+        "traitement",
+        "égalité traitement",
+        "égalité devant",
+        "devant"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 86,
+      "percent": 0.82,
+      "keywords": [
+        "soins permet",
+        "permet accès",
+        "soins parce",
+        "accès soins",
+        "permet",
+        "accéder",
+        "accès",
+        "accéder soins",
+        "soins",
+        "permet accéder"
+      ]
+    },
+    {
+      "id": 18,
+      "count": 86,
+      "percent": 0.82,
+      "keywords": [
+        "cher",
+        "dépenses",
+        "coûteux",
+        "coûte",
+        "dépense",
+        "coûte cher",
+        "gaspillage",
+        "inutiles",
+        "rapport",
+        "service rendu"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 85,
+      "percent": 0.82,
+      "keywords": [
+        "pays",
+        "rapport pays",
+        "rapport",
+        "comparaison pays",
+        "comparaison",
+        "charge globale",
+        "meilleur",
+        "contrairement",
+        "globale",
+        "mieux"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 85,
+      "percent": 0.82,
+      "keywords": [
+        "france",
+        "français",
+        "française",
+        "valeurs",
+        "devise",
+        "fraternité",
+        "richesse",
+        "rend compte",
+        "république",
+        "droits"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 85,
+      "percent": 0.82,
+      "keywords": [
+        "soigné",
+        "monde soigné",
+        "permet soigné",
+        "chacun soigné",
+        "chacun",
+        "monde",
+        "chacun selon",
+        "bénéficie",
+        "distinction",
+        "parce qu"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 83,
+      "percent": 0.8,
+      "keywords": [
+        "soins accès",
+        "accès soins",
+        "accès",
+        "garantir accès",
+        "soins",
+        "garantir",
+        "soins base",
+        "soins monde",
+        "soins accessibles",
+        "garantit accès"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 81,
+      "percent": 0.78,
+      "keywords": [
+        "démunis",
+        "pauvres",
+        "riches",
+        "riche",
+        "aide",
+        "pauvreté",
+        "pauvre",
+        "riche pauvre",
+        "faibles",
+        "soutien"
+      ]
+    },
+    {
+      "id": 23,
+      "count": 81,
+      "percent": 0.78,
+      "keywords": [
+        "long terme",
+        "fonctionne",
+        "viable",
+        "terme",
+        "reste charge",
+        "long",
+        "reste",
+        "reconnaissance",
+        "adapté",
+        "me"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 80,
+      "percent": 0.77,
+      "keywords": [
+        "fraternité",
+        "égalité fraternité",
+        "fraternité solidarité",
+        "liberté égalité",
+        "liberté",
+        "solidarité égalité",
+        "égalité",
+        "solidarité équité",
+        "solidarité",
+        "justice"
+      ]
+    },
+    {
+      "id": 26,
+      "count": 79,
+      "percent": 0.76,
+      "keywords": [
+        "charge",
+        "participation",
+        "prise charge",
+        "prise",
+        "collective",
+        "pris charge",
+        "pris",
+        "responsabilité",
+        "monde égalité",
+        "prendre charge"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 78,
+      "percent": 0.75,
+      "keywords": [
+        "soins équité",
+        "accès soins",
+        "équité accès",
+        "égalité accès",
+        "accès",
+        "soins égalité",
+        "facilité",
+        "soins",
+        "soins permet",
+        "facilité accès"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 78,
+      "percent": 0.75,
+      "keywords": [
+        "droit",
+        "santé",
+        "santé santé",
+        "universel",
+        "humain",
+        "droits",
+        "droit fondamental",
+        "fondamental",
+        "homme",
+        "parce santé"
+      ]
+    },
+    {
+      "id": 29,
+      "count": 77,
+      "percent": 0.74,
+      "keywords": [
+        "modèle",
+        "changer",
+        "bon",
+        "obsolète",
+        "modele",
+        "évolue",
+        "préventif",
+        "attachée",
+        "inégalitaire",
+        "adapter"
+      ]
+    },
+    {
+      "id": 31,
+      "count": 76,
+      "percent": 0.73,
+      "keywords": [
+        "dépendre",
+        "santé",
+        "parce santé",
+        "santé santé",
+        "physique",
+        "lié",
+        "financier",
+        "double",
+        "niveau revenu",
+        "moyens financiers"
+      ]
+    },
+    {
+      "id": 30,
+      "count": 76,
+      "percent": 0.73,
+      "keywords": [
+        "revenus",
+        "revenu",
+        "fonction revenus",
+        "financer",
+        "dépendance",
+        "selon revenus",
+        "risque",
+        "fonction",
+        "géré",
+        "soigné"
+      ]
+    },
+    {
+      "id": 32,
+      "count": 74,
+      "percent": 0.71,
+      "keywords": [
+        "domicile",
+        "maintien",
+        "aides",
+        "favoriser",
+        "augmenter",
+        "valoriser",
+        "développer",
+        "aide",
+        "ehpad",
+        "résidence"
+      ]
+    },
+    {
+      "id": 33,
+      "count": 73,
+      "percent": 0.7,
+      "keywords": [
+        "accès santé",
+        "accessible",
+        "santé santé",
+        "santé",
+        "santé accès",
+        "rester",
+        "santé accessible",
+        "accès",
+        "permettre accès",
+        "soutenir"
+      ]
+    },
+    {
+      "id": 34,
+      "count": 72,
+      "percent": 0.69,
+      "keywords": [
+        "actuel",
+        "adapté",
+        "système bon",
+        "système",
+        "actuelle",
+        "évolution",
+        "société",
+        "évoluer",
+        "bon",
+        "correspond"
+      ]
+    },
+    {
+      "id": 35,
+      "count": 70,
+      "percent": 0.67,
+      "keywords": [
+        "démunis",
+        "pauvres",
+        "défavorisées",
+        "faibles",
+        "classes",
+        "faibles revenus",
+        "personnes",
+        "permet",
+        "permet protéger",
+        "compris"
+      ]
+    },
+    {
+      "id": 36,
+      "count": 69,
+      "percent": 0.66,
+      "keywords": [
+        "soins grand",
+        "grand nombre",
+        "grand",
+        "nombre",
+        "permet accès",
+        "accès soins",
+        "permet",
+        "soins",
+        "accès",
+        "majorité"
+      ]
+    },
+    {
+      "id": 37,
+      "count": 67,
+      "percent": 0.64,
+      "keywords": [
+        "droits",
+        "droit",
+        "monde droit",
+        "accès droits",
+        "homme",
+        "droit soins",
+        "devoirs",
+        "soigné",
+        "fondamentaux",
+        "mêmes"
+      ]
+    },
+    {
+      "id": 38,
+      "count": 67,
+      "percent": 0.64,
+      "keywords": [
+        "professionnels",
+        "professionnel",
+        "professions",
+        "manque professionnels",
+        "formés",
+        "acteurs",
+        "manque",
+        "formation",
+        "certains",
+        "dommage"
+      ]
+    },
+    {
+      "id": 40,
+      "count": 63,
+      "percent": 0.6,
+      "keywords": [
+        "charge soins",
+        "soins bonne",
+        "facile",
+        "bonne prise",
+        "facilité",
+        "soins facilité",
+        "soins",
+        "bonne",
+        "remboursement soins",
+        "prise charge"
+      ]
+    },
+    {
+      "id": 39,
+      "count": 63,
+      "percent": 0.6,
+      "keywords": [
+        "système solidaire",
+        "solidaire",
+        "système basé",
+        "solidarité système",
+        "modèle solidaire",
+        "basé solidarité",
+        "basé",
+        "système",
+        "système solidarité",
+        "modèle solidarité"
+      ]
+    },
+    {
+      "id": 41,
+      "count": 62,
+      "percent": 0.59,
+      "keywords": [
+        "aider",
+        "aidants",
+        "aide",
+        "fragiles",
+        "personnes précaires",
+        "aidé",
+        "précaires",
+        "difficulté",
+        "accompagnement",
+        "personnes"
+      ]
+    },
+    {
+      "id": 42,
+      "count": 62,
+      "percent": 0.59,
+      "keywords": [
+        "travail",
+        "travailleurs",
+        "salariés",
+        "conditions",
+        "emploi",
+        "arrêt",
+        "salaires",
+        "accidents",
+        "congés",
+        "travaillent"
+      ]
+    },
+    {
+      "id": 43,
+      "count": 61,
+      "percent": 0.58,
+      "keywords": [
+        "accès santé",
+        "santé accès",
+        "santé santé",
+        "santé",
+        "face santé",
+        "état santé",
+        "portée",
+        "santé qualité",
+        "santé égalité",
+        "santé prise"
+      ]
+    },
+    {
+      "id": 44,
+      "count": 60,
+      "percent": 0.58,
+      "keywords": [
+        "prévention",
+        "manque prévention",
+        "prevention",
+        "actions prévention",
+        "curatif",
+        "actions",
+        "éviter",
+        "efficace",
+        "place",
+        "problèmes"
+      ]
+    },
+    {
+      "id": 45,
+      "count": 60,
+      "percent": 0.58,
+      "keywords": [
+        "aides",
+        "aides sociales",
+        "travaillent",
+        "sociales",
+        "sociaux",
+        "social",
+        "gens",
+        "cotisations sociales",
+        "importantes",
+        "aide"
+      ]
+    },
+    {
+      "id": 46,
+      "count": 59,
+      "percent": 0.57,
+      "keywords": [
+        "remboursement",
+        "remboursement soins",
+        "remboursement frais",
+        "remboursés",
+        "remboursements",
+        "frais santé",
+        "médicaux",
+        "soins soins",
+        "frais",
+        "mutuelle"
+      ]
+    },
+    {
+      "id": 47,
+      "count": 58,
+      "percent": 0.56,
+      "keywords": [
+        "sante",
+        "solidarite",
+        "acces",
+        "controle",
+        "etre",
+        "français",
+        "coute",
+        "egalitaire",
+        "tres",
+        "systeme"
+      ]
+    },
+    {
+      "id": 48,
+      "count": 57,
+      "percent": 0.55,
+      "keywords": [
+        "soins accès",
+        "accès soins",
+        "accès",
+        "soins",
+        "soins monde",
+        "monde accès",
+        "soins offre",
+        "soins garantie",
+        "apporter",
+        "permet soins"
+      ]
+    },
+    {
+      "id": 49,
+      "count": 51,
+      "percent": 0.49,
+      "keywords": [
+        "avons",
+        "système santé",
+        "santé monde",
+        "meilleur système",
+        "avons chance",
+        "chance",
+        "meilleur",
+        "sommes",
+        "système",
+        "pays"
+      ]
+    }
+  ]
+}

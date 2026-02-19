@@ -1,0 +1,44 @@
+{
+  "batch_id": "msgbatch_01CFBYBY6A3rXGf7How5qpAQ",
+  "total_parsed": 16396,
+  "total_errors": 131,
+  "by_tonality": {
+    "indignation": 1602,
+    "revendicatif": 2487,
+    "factuel": 7259,
+    "inquiétude": 105,
+    "pragmatique": 206,
+    "constat": 25,
+    "constructif": 4459,
+    "témoignage vécu": 163,
+    "satisfaction": 88,
+    "revendhcatif": 1,
+    "temoignage_vecu": 1
+  },
+  "by_context": {
+    "404": {
+      "indignation": 1473,
+      "revendicatif": 591,
+      "factuel": 2468,
+      "inquiétude": 94,
+      "pragmatique": 79,
+      "constat": 22,
+      "constructif": 48,
+      "témoignage vécu": 102,
+      "satisfaction": 12
+    },
+    "437": {
+      "constructif": 4411,
+      "revendicatif": 1896,
+      "indignation": 129,
+      "factuel": 4791,
+      "pragmatique": 127,
+      "satisfaction": 76,
+      "inquiétude": 11,
+      "témoignage vécu": 61,
+      "revendhcatif": 1,
+      "constat": 3,
+      "temoignage_vecu": 1
+    }
+  }
+}

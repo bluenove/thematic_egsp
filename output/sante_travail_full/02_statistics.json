@@ -1,0 +1,205 @@
+{
+  "tfidf_formulations": [
+    {
+      "term": "accompagnement",
+      "score": 10179.2341
+    },
+    {
+      "term": "conseil",
+      "score": 8559.4785
+    },
+    {
+      "term": "conseils",
+      "score": 5766.915
+    },
+    {
+      "term": "incitation",
+      "score": 4418.8773
+    },
+    {
+      "term": "sais",
+      "score": 3413.4113
+    },
+    {
+      "term": "prévention",
+      "score": 3043.7151
+    },
+    {
+      "term": "manque",
+      "score": 2924.2054
+    },
+    {
+      "term": "temps",
+      "score": 2429.6156
+    },
+    {
+      "term": "sport",
+      "score": 1928.5429
+    },
+    {
+      "term": "information",
+      "score": 1892.9478
+    },
+    {
+      "term": "santé",
+      "score": 1600.4352
+    },
+    {
+      "term": "professionnels",
+      "score": 1502.2761
+    },
+    {
+      "term": "informations",
+      "score": 1467.9218
+    },
+    {
+      "term": "travail",
+      "score": 1448.623
+    },
+    {
+      "term": "moyens",
+      "score": 1374.7255
+    },
+    {
+      "term": "moins",
+      "score": 1245.1498
+    },
+    {
+      "term": "écoute",
+      "score": 1191.3394
+    },
+    {
+      "term": "reconnaissance",
+      "score": 1135.794
+    },
+    {
+      "term": "charge",
+      "score": 1108.3104
+    },
+    {
+      "term": "alimentation",
+      "score": 1106.3185
+    },
+    {
+      "term": "stress",
+      "score": 1083.0697
+    },
+    {
+      "term": "personnel",
+      "score": 1071.665
+    },
+    {
+      "term": "accès",
+      "score": 1063.06
+    },
+    {
+      "term": "mieux",
+      "score": 1053.609
+    },
+    {
+      "term": "physique",
+      "score": 1041.8192
+    },
+    {
+      "term": "activité",
+      "score": 989.222
+    },
+    {
+      "term": "patients",
+      "score": 981.5655
+    },
+    {
+      "term": "éducation",
+      "score": 970.0317
+    },
+    {
+      "term": "prevention",
+      "score": 961.0397
+    },
+    {
+      "term": "médecins",
+      "score": 937.531
+    },
+    {
+      "term": "informer",
+      "score": 929.3622
+    },
+    {
+      "term": "parler",
+      "score": 923.2591
+    },
+    {
+      "term": "sensibilisation",
+      "score": 922.0958
+    },
+    {
+      "term": "trop",
+      "score": 916.9977
+    },
+    {
+      "term": "mentale",
+      "score": 909.7562
+    },
+    {
+      "term": "soins",
+      "score": 908.9441
+    },
+    {
+      "term": "former",
+      "score": 880.7501
+    },
+    {
+      "term": "formation",
+      "score": 859.9504
+    },
+    {
+      "term": "activité physique",
+      "score": 849.4633
+    },
+    {
+      "term": "motivation",
+      "score": 844.3694
+    },
+    {
+      "term": "volonté",
+      "score": 823.1711
+    },
+    {
+      "term": "prise",
+      "score": 808.2066
+    },
+    {
+      "term": "suivi",
+      "score": 796.4954
+    },
+    {
+      "term": "vie",
+      "score": 775.9986
+    },
+    {
+      "term": "santé mentale",
+      "score": 772.321
+    },
+    {
+      "term": "psychiatres",
+      "score": 753.7978
+    },
+    {
+      "term": "administratif",
+      "score": 741.1489
+    },
+    {
+      "term": "personnes",
+      "score": 735.554
+    },
+    {
+      "term": "dépistage",
+      "score": 733.8417
+    },
+    {
+      "term": "besoin",
+      "score": 731.5296
+    }
+  ],
+  "n_verbatims_analyzed": 116527
+}

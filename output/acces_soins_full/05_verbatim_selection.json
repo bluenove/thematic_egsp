@@ -1,0 +1,156 @@
+{
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "params": {
+    "mmr_lambda": 0.6,
+    "n_candidates": 0.1,
+    "n_select": 10,
+    "min_length": 50,
+    "max_length": 500
+  },
+  "selected_verbatims": {
+    "citoyens": [
+      {
+        "id": "2020170",
+        "value_text": "Accompagnement de mon médecin traitant malgré les difficultés pour avoir un rdv",
+        "context_id": "361",
+        "similarity_to_centroid": 0.8882,
+        "length": 79
+      },
+      {
+        "id": "1488739",
+        "value_text": "Services d’urgences médicales fermés. 8 à 10 mois pour avoir un rendez-vous avec spécialiste. Praticien ne prennent plus de nouveaux patients",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8332,
+        "length": 141
+      },
+      {
+        "id": "1121116",
+        "value_text": "Jamais, exemple quite à scanner du foie ,on me demande de consulter rapidement un gastro enterologue .J ai été obligé de faire 60 km et poser un congé pour consulter",
+        "context_id": "361",
+        "similarity_to_centroid": 0.7659,
+        "length": 165
+      },
+      {
+        "id": "431500",
+        "value_text": "La difficulté majeur est le manque de soignants : avoir un généraliste référant est une chance, pour obtenir un RDV avec un cardiologue j’ai dû m’y prendre 8 mois à l’avance en appelant à plusieurs reprises aux petits créneaux horaires proposés ! Et trouver un dermatologue est impossible….",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8368,
+        "length": 290
+      },
+      {
+        "id": "716984",
+        "value_text": "pas de médecin traitant disponible, rdv trop lointain",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8422,
+        "length": 53
+      },
+      {
+        "id": "739665",
+        "value_text": "Par mon médecin et le service des urgences et les spécialistes qui ont œuvré ensuite",
+        "context_id": "361",
+        "similarity_to_centroid": 0.8381,
+        "length": 84
+      },
+      {
+        "id": "1218828",
+        "value_text": "- Délai de prise de rendez-vous pour certains spécialistes",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8374,
+        "length": 58
+      },
+      {
+        "id": "2120745",
+        "value_text": "avoir un RDV médecin généraliste (tous les cabinets contactés ne prennent plus de patient",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8489,
+        "length": 89
+      },
+      {
+        "id": "2796713",
+        "value_text": "Difficile d’avoir un RDV ne urgence chez mon médecin traitant, souvent débordé par le nombre de patients reçus.  Autre difficulté : les délais d’accès à certaines spécialités médicales.",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8679,
+        "length": 185
+      },
+      {
+        "id": "2209280",
+        "value_text": "chez le médecin traitant, dans le milieu hospitalier",
+        "context_id": "361",
+        "similarity_to_centroid": 0.8511,
+        "length": 52
+      }
+    ],
+    "professionnels": [
+      {
+        "id": "315753",
+        "value_text": "Que le système de santé s’améliore pour une meilleure prise en charge des patients! Et de meilleures conditions de travail des soignants",
+        "context_id": "440",
+        "similarity_to_centroid": 0.8992,
+        "length": 136
+      },
+      {
+        "id": "1122895",
+        "value_text": "Revoir les actes techniques hyper rémunéré et lucratif qui font que certains spécialistes ne font plus que ces actes là et beaucoup moins de consultation car ces actes sont beaucoup plus rentables. Pour cela il faut aussi revaloriser la consultation de base",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7459,
+        "length": 257
+      },
+      {
+        "id": "386022",
+        "value_text": "traquer les dépenses inutiles , favoriser les soignant plutot que les adminitratifs",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8104,
+        "length": 83
+      },
+      {
+        "id": "402999",
+        "value_text": "Utiliser et rendre un dossier médical partagé obligatoire entre soignants, permettra de supprimer l’obligation du courrier du généraliste pour voir un spécialiste (Économie), suppression  des franchises donc moins de personnel administratif. Par contre Faire payer intégralement au patient un deuxième avis médical d’un médecin de spécialité identique sans demande médical ( serait visible grâce au dossier médical partagé obligatoire)",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8526,
+        "length": 435
+      },
+      {
+        "id": "2307062",
+        "value_text": "Plus de considération pour le domaine du soin (médico-social) et plus de moyens (humains, financiers)",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8135,
+        "length": 101
+      },
+      {
+        "id": "192188",
+        "value_text": "Fludifier les parcours de santé entre les différents acteurs et limiter la bureaucratie",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8397,
+        "length": 87
+      },
+      {
+        "id": "2567579",
+        "value_text": "Bcp de prevention , d education à la santé . Acces aux soins",
+        "context_id": "440",
+        "similarity_to_centroid": 0.834,
+        "length": 60
+      },
+      {
+        "id": "2709014",
+        "value_text": "Sortir de la rentabilité et revenir aux soins centrés sur l’humain",
+        "context_id": "439",
+        "similarity_to_centroid": 0.8416,
+        "length": 66
+      },
+      {
+        "id": "1557369",
+        "value_text": "Augmenter le numerus closus des  professionnels  de la Santé  pour ne pas sacrifier des générations  (le gérer pour que cela n arrive plus)",
+        "context_id": "440",
+        "similarity_to_centroid": 0.8356,
+        "length": 139
+      },
+      {
+        "id": "1463064",
+        "value_text": "Se servir des ressources médicales public et  privé sans les opposer",
+        "context_id": "439",
+        "similarity_to_centroid": 0.7868,
+        "length": 68
+      }
+    ]
+  }
+}

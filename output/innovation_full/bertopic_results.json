@@ -1,0 +1,866 @@
+{
+  "theme": "innovation",
+  "strategy": "aggressive_hdbscan",
+  "parameters": {
+    "min_cluster_size": 20,
+    "min_samples": 5,
+    "cluster_selection_method": "eom"
+  },
+  "n_topics": 296,
+  "n_outliers": 11154,
+  "outlier_percent": 37.2,
+  "total_verbatims": 60163,
+  "sample_size": 30000,
+  "topics": [
+    {
+      "id": 0,
+      "count": 927,
+      "percent": 3.09,
+      "keywords": [
+        "français",
+        "france",
+        "française",
+        "étrangers",
+        "viennent",
+        "pays",
+        "soigner",
+        "cotisé",
+        "étranger",
+        "nationalité"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 574,
+      "percent": 1.91,
+      "keywords": [
+        "sécurité sociale",
+        "sécurité",
+        "sociale",
+        "mutuelles",
+        "sociale sécurité",
+        "budget sécurité",
+        "sociale mutuelles",
+        "protection sociale",
+        "sociale universelle",
+        "universelle"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 513,
+      "percent": 1.71,
+      "keywords": [
+        "prévention",
+        "prévention prévention",
+        "prevention",
+        "développer prévention",
+        "prévention développer",
+        "accentuer",
+        "favoriser prévention",
+        "développer",
+        "augmenter prévention",
+        "améliorer prévention"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 272,
+      "percent": 0.91,
+      "keywords": [
+        "médecines",
+        "douces",
+        "médecines douces",
+        "alternatives",
+        "ostéopathie",
+        "homéopathie",
+        "médecines alternatives",
+        "médecine",
+        "médecine préventive",
+        "préventive"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 271,
+      "percent": 0.9,
+      "keywords": [
+        "riches",
+        "taxer",
+        "taxes",
+        "impôts",
+        "taxe",
+        "taxer riches",
+        "fortunes",
+        "taxation",
+        "ultra riches",
+        "richesses"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 252,
+      "percent": 0.84,
+      "keywords": [
+        "âgées",
+        "personnes âgées",
+        "vieillissement",
+        "âge",
+        "population",
+        "personnes",
+        "grand âge",
+        "vieux",
+        "âgés",
+        "grand"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 225,
+      "percent": 0.75,
+      "keywords": [
+        "pharmaceutiques",
+        "laboratoires",
+        "laboratoires pharmaceutiques",
+        "pharmaceutique",
+        "industrie pharmaceutique",
+        "industrie",
+        "médicaments",
+        "production médicaments",
+        "prix",
+        "production"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 222,
+      "percent": 0.74,
+      "keywords": [
+        "patient",
+        "patients",
+        "responsabiliser patients",
+        "malades",
+        "patient centre",
+        "responsabiliser",
+        "écoute",
+        "vérifier",
+        "dossier",
+        "patients responsabiliser"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 220,
+      "percent": 0.73,
+      "keywords": [
+        "mentale",
+        "santé mentale",
+        "psychologues",
+        "psychiatrie",
+        "psychologue",
+        "psychologique",
+        "psychologie",
+        "soins santé",
+        "charge santé",
+        "mental"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 215,
+      "percent": 0.72,
+      "keywords": [
+        "soignants",
+        "soignant",
+        "soignants mieux",
+        "personnels soignants",
+        "personnel soignant",
+        "soignants améliorer",
+        "rémunérer soignants",
+        "conditions travail",
+        "soignants former",
+        "former soignants"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 204,
+      "percent": 0.68,
+      "keywords": [
+        "chasse",
+        "préventif",
+        "essentiel",
+        "superflu",
+        "concentrer essentiel",
+        "depenses",
+        "recentrer",
+        "génériques",
+        "prévoyance",
+        "regarder"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 187,
+      "percent": 0.62,
+      "keywords": [
+        "éducation santé",
+        "éducation",
+        "école",
+        "jeune âge",
+        "santé école",
+        "jeune",
+        "éduquer",
+        "âge",
+        "eduquer",
+        "prévention éducation"
+      ]
+    },
+    {
+      "id": 12,
+      "count": 183,
+      "percent": 0.61,
+      "keywords": [
+        "financement",
+        "financière",
+        "financements",
+        "financiers",
+        "financier",
+        "équilibre financier",
+        "financières",
+        "financiarisation",
+        "trouver",
+        "moyens financiers"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 173,
+      "percent": 0.58,
+      "keywords": [
+        "libéraux",
+        "libérale",
+        "libéral",
+        "libérales",
+        "médecine",
+        "salariat",
+        "professions",
+        "cabinets",
+        "ville",
+        "exercice"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 158,
+      "percent": 0.53,
+      "keywords": [
+        "métiers",
+        "métiers soin",
+        "professionnels",
+        "formation",
+        "compétences",
+        "former professionnels",
+        "formation professionnels",
+        "attractivité métiers",
+        "professionnels territoire",
+        "professionnelle"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 144,
+      "percent": 0.48,
+      "keywords": [
+        "sport",
+        "sportives",
+        "sportive",
+        "activités",
+        "sport santé",
+        "pratique",
+        "séances",
+        "salle",
+        "salles",
+        "aide financière"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 144,
+      "percent": 0.48,
+      "keywords": [
+        "retraite",
+        "retraités",
+        "retraites",
+        "capitalisation",
+        "pension",
+        "départ",
+        "âge",
+        "fonds",
+        "actifs",
+        "fonds pension"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 138,
+      "percent": 0.46,
+      "keywords": [
+        "tabac",
+        "alcool",
+        "addictions",
+        "drogue",
+        "drogues",
+        "tabac alcool",
+        "alcool tabac",
+        "tabagisme",
+        "consommation",
+        "dépendance"
+      ]
+    },
+    {
+      "id": 18,
+      "count": 137,
+      "percent": 0.46,
+      "keywords": [
+        "système santé",
+        "système",
+        "promotion santé",
+        "espace santé",
+        "garder",
+        "promotion",
+        "santé",
+        "espace",
+        "santé système",
+        "garder système"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 134,
+      "percent": 0.45,
+      "keywords": [
+        "budget",
+        "budget santé",
+        "financiarisation",
+        "financiarisation santé",
+        "budgets",
+        "moyens financiers",
+        "investir",
+        "système santé",
+        "santé",
+        "financier"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 132,
+      "percent": 0.44,
+      "keywords": [
+        "dépenses",
+        "dépenses inutiles",
+        "inutiles",
+        "réduire dépenses",
+        "contrôler dépenses",
+        "gérer dépenses",
+        "dépenser",
+        "limiter dépenses",
+        "certaines dépenses",
+        "maitriser"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 132,
+      "percent": 0.44,
+      "keywords": [
+        "fraude",
+        "fraudes",
+        "lutter",
+        "lutter fraude",
+        "santé lutter",
+        "patients professionnels",
+        "fraudes professionnels",
+        "traquer",
+        "éviter fraudes",
+        "lutte"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 132,
+      "percent": 0.44,
+      "keywords": [
+        "responsable",
+        "chacun",
+        "santé santé",
+        "charge santé",
+        "santé responsabiliser",
+        "propre",
+        "bonne santé",
+        "affaire",
+        "responsabiliser",
+        "responsabiliser gens"
+      ]
+    },
+    {
+      "id": 23,
+      "count": 122,
+      "percent": 0.41,
+      "keywords": [
+        "déserts",
+        "déserts médicaux",
+        "médicaux",
+        "réduire déserts",
+        "médicaux lutter",
+        "lutter déserts",
+        "désert",
+        "désert médicaux",
+        "lutter",
+        "médicaux éviter"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 119,
+      "percent": 0.4,
+      "keywords": [
+        "santé taxer",
+        "financer système",
+        "taxer",
+        "financer",
+        "taxes",
+        "riches",
+        "fortunes",
+        "impôts",
+        "taxation",
+        "système santé"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 117,
+      "percent": 0.39,
+      "keywords": [
+        "consultations",
+        "délais",
+        "consultation",
+        "téléconsultation",
+        "réduire délais",
+        "rendez",
+        "délai",
+        "attente",
+        "délais attente",
+        "rdv"
+      ]
+    },
+    {
+      "id": 26,
+      "count": 116,
+      "percent": 0.39,
+      "keywords": [
+        "marchandise",
+        "santé marchandise",
+        "marché",
+        "profit",
+        "gratuit",
+        "gratuite",
+        "santé coût",
+        "prix santé",
+        "prendre conscience",
+        "santé"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 115,
+      "percent": 0.38,
+      "keywords": [
+        "sante",
+        "etre",
+        "professionnels sante",
+        "arreter",
+        "developper",
+        "selon",
+        "gerer",
+        "rembourse",
+        "meme",
+        "acces"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 114,
+      "percent": 0.38,
+      "keywords": [
+        "activité physique",
+        "physique",
+        "activité",
+        "physiques",
+        "exercice physique",
+        "exercice",
+        "activités physiques",
+        "activités",
+        "inciter",
+        "exercices"
+      ]
+    },
+    {
+      "id": 29,
+      "count": 114,
+      "percent": 0.38,
+      "keywords": [
+        "école",
+        "éducation",
+        "prévention éducation",
+        "scolaires",
+        "education",
+        "écoles",
+        "primaire",
+        "prévention école",
+        "enseignement",
+        "lycée"
+      ]
+    },
+    {
+      "id": 32,
+      "count": 113,
+      "percent": 0.38,
+      "keywords": [
+        "fraudes",
+        "contrôles",
+        "fraude",
+        "éviter fraudes",
+        "contrôle",
+        "contrôle fraude",
+        "contrôle fraudes",
+        "contrôler fraudes",
+        "mieux contrôler",
+        "fraudeurs"
+      ]
+    },
+    {
+      "id": 31,
+      "count": 113,
+      "percent": 0.38,
+      "keywords": [
+        "déserts",
+        "déserts médicaux",
+        "médicaux",
+        "installer déserts",
+        "médecins installer",
+        "désert",
+        "installer",
+        "installation",
+        "désert médical",
+        "installation médecins"
+      ]
+    },
+    {
+      "id": 30,
+      "count": 113,
+      "percent": 0.38,
+      "keywords": [
+        "donner moyens",
+        "moyens hôpitaux",
+        "hôpitaux",
+        "hôpital",
+        "moyens",
+        "hôpital public",
+        "hôpitaux publics",
+        "donner",
+        "hopitaux",
+        "publics"
+      ]
+    },
+    {
+      "id": 34,
+      "count": 109,
+      "percent": 0.36,
+      "keywords": [
+        "arrêts travail",
+        "arrêts",
+        "travail",
+        "arrêt travail",
+        "arrêt",
+        "arrets",
+        "arrets travail",
+        "complaisance",
+        "abusifs",
+        "accidents"
+      ]
+    },
+    {
+      "id": 33,
+      "count": 109,
+      "percent": 0.36,
+      "keywords": [
+        "solidarité",
+        "solidaire",
+        "collectif",
+        "maintenir",
+        "générations",
+        "garder système",
+        "garder",
+        "solidarité nationale",
+        "conserver",
+        "majeur"
+      ]
+    },
+    {
+      "id": 35,
+      "count": 106,
+      "percent": 0.35,
+      "keywords": [
+        "coût réel",
+        "coût",
+        "réel",
+        "coûts",
+        "informer",
+        "coût soins",
+        "coûts réels",
+        "réels",
+        "conscience",
+        "systématiquement"
+      ]
+    },
+    {
+      "id": 36,
+      "count": 105,
+      "percent": 0.35,
+      "keywords": [
+        "sécurité sociale",
+        "sécurité",
+        "sociale",
+        "complémentaires santé",
+        "complémentaires",
+        "mutuelles",
+        "assurances",
+        "santé sécurité",
+        "sociale santé",
+        "prestations sociales"
+      ]
+    },
+    {
+      "id": 38,
+      "count": 103,
+      "percent": 0.34,
+      "keywords": [
+        "former médecins",
+        "médecins former",
+        "former",
+        "médecins médecins",
+        "davantage médecins",
+        "former davantage",
+        "médecins spécialistes",
+        "médecins",
+        "spécialistes",
+        "davantage"
+      ]
+    },
+    {
+      "id": 37,
+      "count": 103,
+      "percent": 0.34,
+      "keywords": [
+        "aide médicale",
+        "gratuits",
+        "aide",
+        "soins gratuits",
+        "soigner gratuitement",
+        "gratuit",
+        "gratuitement",
+        "gratuite",
+        "médicale",
+        "arrêter soigner"
+      ]
+    },
+    {
+      "id": 39,
+      "count": 102,
+      "percent": 0.34,
+      "keywords": [
+        "fraudes abus",
+        "abus",
+        "fraude abus",
+        "fraudes",
+        "abus fraudes",
+        "sanctions",
+        "sévèrement",
+        "sanctionner",
+        "fraude",
+        "fraudeurs"
+      ]
+    },
+    {
+      "id": 40,
+      "count": 101,
+      "percent": 0.34,
+      "keywords": [
+        "prévention promotion",
+        "promotion santé",
+        "promotion",
+        "prévention",
+        "santé prévention",
+        "prévention santé",
+        "santé développer",
+        "développer prévention",
+        "renforcer prévention",
+        "domaines santé"
+      ]
+    },
+    {
+      "id": 42,
+      "count": 100,
+      "percent": 0.33,
+      "keywords": [
+        "démocratie",
+        "santé priorité",
+        "priorité nationale",
+        "politique",
+        "priorité",
+        "politique santé",
+        "nationale",
+        "sanitaire",
+        "politiques",
+        "volonté"
+      ]
+    },
+    {
+      "id": 41,
+      "count": 100,
+      "percent": 0.33,
+      "keywords": [
+        "environnement",
+        "environnementale",
+        "environnementaux",
+        "eau",
+        "environnement santé",
+        "air",
+        "polluants",
+        "impact",
+        "pollution",
+        "véritable politique"
+      ]
+    },
+    {
+      "id": 44,
+      "count": 98,
+      "percent": 0.33,
+      "keywords": [
+        "métiers santé",
+        "métiers",
+        "valoriser métiers",
+        "santé valoriser",
+        "valoriser",
+        "rendre attractif",
+        "attractif",
+        "attractif métiers",
+        "attractifs",
+        "santé rendre"
+      ]
+    },
+    {
+      "id": 43,
+      "count": 98,
+      "percent": 0.33,
+      "keywords": [
+        "arrêts maladie",
+        "arrêts",
+        "maladie",
+        "arrêts maladies",
+        "maladie complaisance",
+        "complaisance",
+        "arrêt maladie",
+        "contrôles",
+        "contrôler arrêts",
+        "maladies"
+      ]
+    },
+    {
+      "id": 45,
+      "count": 97,
+      "percent": 0.32,
+      "keywords": [
+        "transports",
+        "transport",
+        "taxi",
+        "vsl",
+        "ambulance",
+        "conduire",
+        "déplacements",
+        "sanitaires",
+        "ambulanciers",
+        "vélo"
+      ]
+    },
+    {
+      "id": 46,
+      "count": 96,
+      "percent": 0.32,
+      "keywords": [
+        "salarier",
+        "médecins",
+        "honoraires",
+        "métier",
+        "tarifs",
+        "certains médecins",
+        "dépassements honoraires",
+        "payés",
+        "dépassements",
+        "gavent"
+      ]
+    },
+    {
+      "id": 47,
+      "count": 96,
+      "percent": 0.32,
+      "keywords": [
+        "prix médicaments",
+        "prix",
+        "médicaments",
+        "pharmacie",
+        "médicament",
+        "coût",
+        "certains médicaments",
+        "chers",
+        "baisser prix",
+        "grandement"
+      ]
+    },
+    {
+      "id": 48,
+      "count": 95,
+      "percent": 0.32,
+      "keywords": [
+        "attente",
+        "délais",
+        "mois",
+        "temps attente",
+        "rdv",
+        "délai",
+        "temps",
+        "consultations",
+        "ans",
+        "délais attente"
+      ]
+    },
+    {
+      "id": 49,
+      "count": 93,
+      "percent": 0.31,
+      "keywords": [
+        "gaspillage",
+        "gaspillage médicaments",
+        "éviter gaspillage",
+        "lutter gaspillage",
+        "médicaments",
+        "unité",
+        "boîtes",
+        "médicaments unité",
+        "eviter gaspillage",
+        "boites"
+      ]
+    }
+  ]
+}

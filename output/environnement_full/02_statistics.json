@@ -1,0 +1,212 @@
+{
+  "tfidf": {
+    "n_features": 500,
+    "top_terms": [
+      {
+        "term": "accompagnement",
+        "score": 4649.29
+      },
+      {
+        "term": "santé",
+        "score": 3706.16
+      },
+      {
+        "term": "conseil",
+        "score": 2984.29
+      },
+      {
+        "term": "conseils",
+        "score": 2683.33
+      },
+      {
+        "term": "prévention",
+        "score": 1899.79
+      },
+      {
+        "term": "système",
+        "score": 1884.65
+      },
+      {
+        "term": "incitation",
+        "score": 1525.52
+      },
+      {
+        "term": "soins",
+        "score": 1464.24
+      },
+      {
+        "term": "qu",
+        "score": 1417.84
+      },
+      {
+        "term": "temps",
+        "score": 1233.55
+      },
+      {
+        "term": "accès",
+        "score": 1169.48
+      },
+      {
+        "term": "sport",
+        "score": 1148.26
+      },
+      {
+        "term": "vie",
+        "score": 1052.38
+      },
+      {
+        "term": "alimentation",
+        "score": 1033.04
+      },
+      {
+        "term": "système santé",
+        "score": 975.81
+      },
+      {
+        "term": "physique",
+        "score": 975.1
+      },
+      {
+        "term": "mieux",
+        "score": 972.58
+      },
+      {
+        "term": "sociale",
+        "score": 951.08
+      },
+      {
+        "term": "information",
+        "score": 939.56
+      },
+      {
+        "term": "travail",
+        "score": 923.73
+      },
+      {
+        "term": "activité",
+        "score": 889.95
+      },
+      {
+        "term": "médecins",
+        "score": 877.41
+      },
+      {
+        "term": "charge",
+        "score": 863.05
+      },
+      {
+        "term": "prise",
+        "score": 854.49
+      },
+      {
+        "term": "professionnels",
+        "score": 776.9
+      },
+      {
+        "term": "qualité",
+        "score": 771.45
+      },
+      {
+        "term": "activité physique",
+        "score": 743.22
+      },
+      {
+        "term": "produits",
+        "score": 712.85
+      },
+      {
+        "term": "informations",
+        "score": 708.99
+      },
+      {
+        "term": "besoin",
+        "score": 684.81
+      },
+      {
+        "term": "personnes",
+        "score": 683.1
+      },
+      {
+        "term": "environnement",
+        "score": 678.92
+      },
+      {
+        "term": "monde",
+        "score": 669.04
+      },
+      {
+        "term": "éducation",
+        "score": 667.81
+      },
+      {
+        "term": "patients",
+        "score": 666.9
+      },
+      {
+        "term": "solidarité",
+        "score": 656.4
+      },
+      {
+        "term": "meilleure",
+        "score": 647.1
+      },
+      {
+        "term": "soient",
+        "score": 629.17
+      },
+      {
+        "term": "prendre",
+        "score": 608.71
+      },
+      {
+        "term": "sécurité",
+        "score": 603.01
+      },
+      {
+        "term": "prise charge",
+        "score": 595.19
+      },
+      {
+        "term": "chacun",
+        "score": 593.96
+      },
+      {
+        "term": "stress",
+        "score": 555.02
+      },
+      {
+        "term": "soin",
+        "score": 552.66
+      },
+      {
+        "term": "médecin",
+        "score": 551.91
+      },
+      {
+        "term": "arrêter",
+        "score": 551.39
+      },
+      {
+        "term": "enfants",
+        "score": 540.85
+      },
+      {
+        "term": "médecine",
+        "score": 532.01
+      },
+      {
+        "term": "sécurité sociale",
+        "score": 530.29
+      },
+      {
+        "term": "contre",
+        "score": 529.86
+      }
+    ]
+  },
+  "volume": {
+    "total": 88917,
+    "citoyens": 69958,
+    "professionnels": 18959
+  }
+}

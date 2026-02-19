@@ -1,0 +1,18 @@
+{
+  "batch_ids": [
+    {
+      "batch_id": "msgbatch_014wEKZp9aiq2XCWeXnUEMFC",
+      "n_requests": 100000,
+      "index": 0
+    },
+    {
+      "batch_id": "msgbatch_01Xw96REWNBwCbWzAnLRixN7",
+      "n_requests": 73143,
+      "index": 1
+    }
+  ],
+  "n_total": 173143,
+  "theme": "financement",
+  "model": "claude-haiku-4-5-20251001",
+  "submitted_at": "2026-02-15T20:38:53.524203"
+}

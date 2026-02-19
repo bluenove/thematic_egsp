@@ -1,0 +1,18 @@
+{
+  "batch_ids": [
+    {
+      "batch_id": "msgbatch_0155hg3aMwrH6uLnYrZj7Xco",
+      "n_requests": 100000,
+      "index": 0
+    },
+    {
+      "batch_id": "msgbatch_01Fw8TNq9bZgDpAibMcK6wWf",
+      "n_requests": 35132,
+      "index": 1
+    }
+  ],
+  "n_total": 135132,
+  "theme": "efficience",
+  "model": "claude-haiku-4-5-20251001",
+  "submitted_at": "2026-02-15T20:50:28.366875"
+}

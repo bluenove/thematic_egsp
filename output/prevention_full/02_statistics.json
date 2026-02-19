@@ -1,0 +1,623 @@
+{
+  "tfidf_formulations": [
+    {
+      "term": "accompagnement",
+      "score": 10492.7084
+    },
+    {
+      "term": "conseil",
+      "score": 8753.0127
+    },
+    {
+      "term": "conseils",
+      "score": 5894.3391
+    },
+    {
+      "term": "incitation",
+      "score": 4443.7666
+    },
+    {
+      "term": "prévention",
+      "score": 4083.6284
+    },
+    {
+      "term": "sais",
+      "score": 3454.7267
+    },
+    {
+      "term": "santé",
+      "score": 2420.6148
+    },
+    {
+      "term": "temps",
+      "score": 2042.002
+    },
+    {
+      "term": "sport",
+      "score": 2025.3592
+    },
+    {
+      "term": "information",
+      "score": 1927.4063
+    },
+    {
+      "term": "professionnels",
+      "score": 1618.7689
+    },
+    {
+      "term": "médecins",
+      "score": 1591.4459
+    },
+    {
+      "term": "moins",
+      "score": 1515.6394
+    },
+    {
+      "term": "informations",
+      "score": 1481.1646
+    },
+    {
+      "term": "mieux",
+      "score": 1450.9171
+    },
+    {
+      "term": "travail",
+      "score": 1260.4393
+    },
+    {
+      "term": "former",
+      "score": 1239.6496
+    },
+    {
+      "term": "écoute",
+      "score": 1201.2247
+    },
+    {
+      "term": "alimentation",
+      "score": 1175.9012
+    },
+    {
+      "term": "soins",
+      "score": 1174.7908
+    },
+    {
+      "term": "prevention",
+      "score": 1131.897
+    },
+    {
+      "term": "éducation",
+      "score": 1117.1741
+    },
+    {
+      "term": "physique",
+      "score": 1082.4636
+    },
+    {
+      "term": "augmenter",
+      "score": 1068.9458
+    },
+    {
+      "term": "accès",
+      "score": 1062.8094
+    },
+    {
+      "term": "charge",
+      "score": 1061.8637
+    },
+    {
+      "term": "stress",
+      "score": 1045.4734
+    },
+    {
+      "term": "activité",
+      "score": 1035.8175
+    },
+    {
+      "term": "soignants",
+      "score": 1006.9965
+    },
+    {
+      "term": "informer",
+      "score": 1005.4568
+    },
+    {
+      "term": "contre",
+      "score": 959.7232
+    },
+    {
+      "term": "développer",
+      "score": 956.5245
+    },
+    {
+      "term": "arrêter",
+      "score": 954.6541
+    },
+    {
+      "term": "sensibilisation",
+      "score": 953.4442
+    },
+    {
+      "term": "supprimer",
+      "score": 946.5934
+    },
+    {
+      "term": "moyens",
+      "score": 943.7859
+    },
+    {
+      "term": "mentale",
+      "score": 918.7623
+    },
+    {
+      "term": "parler",
+      "score": 907.8823
+    },
+    {
+      "term": "activité physique",
+      "score": 890.6573
+    },
+    {
+      "term": "formation",
+      "score": 874.7344
+    },
+    {
+      "term": "personnes",
+      "score": 867.3549
+    },
+    {
+      "term": "vie",
+      "score": 867.3192
+    },
+    {
+      "term": "système",
+      "score": 866.948
+    },
+    {
+      "term": "prise",
+      "score": 857.7734
+    },
+    {
+      "term": "suivi",
+      "score": 820.5008
+    },
+    {
+      "term": "réduire",
+      "score": 817.7868
+    },
+    {
+      "term": "volonté",
+      "score": 816.4151
+    },
+    {
+      "term": "santé mentale",
+      "score": 811.2072
+    },
+    {
+      "term": "patients",
+      "score": 808.4556
+    },
+    {
+      "term": "motivation",
+      "score": 807.6935
+    }
+  ],
+  "enjeux_scored": [
+    {
+      "group_id": 744,
+      "titre": "L'accès au soin et qualité de la prise en charge",
+      "volume": 10623,
+      "analysis_id": 374,
+      "score_composite": 0.7272,
+      "detail": {
+        "volume_norm": 0.8877,
+        "transversalite": 0.2,
+        "richesse_semantique": 1.0,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 794,
+      "titre": "Les besoins exprimés en termes de modalités",
+      "volume": 11967,
+      "analysis_id": 373,
+      "score_composite": 0.6767,
+      "detail": {
+        "volume_norm": 1.0,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.7
+      }
+    },
+    {
+      "group_id": 1400,
+      "titre": "Les besoins exprimés en termes de champs de prévention",
+      "volume": 6925,
+      "analysis_id": 373,
+      "score_composite": 0.5393,
+      "detail": {
+        "volume_norm": 0.5787,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.5,
+        "profondeur": 1.0
+      }
+    },
+    {
+      "group_id": 746,
+      "titre": "Les modes de vie & bien-être individuel",
+      "volume": 5660,
+      "analysis_id": 374,
+      "score_composite": 0.4998,
+      "detail": {
+        "volume_norm": 0.473,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.9,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 742,
+      "titre": "La prévention, sensibilisation & lutte contre la stigmatisation",
+      "volume": 6630,
+      "analysis_id": 374,
+      "score_composite": 0.4603,
+      "detail": {
+        "volume_norm": 0.554,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.5,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 914,
+      "titre": "Maîtriser les dépenses et lutter contre le gaspillage",
+      "volume": 4726,
+      "analysis_id": 437,
+      "score_composite": 0.4408,
+      "detail": {
+        "volume_norm": 0.3949,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1159,
+      "titre": "Les actions mises en place par champs de prévention",
+      "volume": 3251,
+      "analysis_id": 417,
+      "score_composite": 0.3925,
+      "detail": {
+        "volume_norm": 0.2717,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.7,
+        "profondeur": 0.7
+      }
+    },
+    {
+      "group_id": 716,
+      "titre": "Renforcer la prévention",
+      "volume": 2329,
+      "analysis_id": 437,
+      "score_composite": 0.3806,
+      "detail": {
+        "volume_norm": 0.1946,
+        "transversalite": 0.2,
+        "richesse_semantique": 1.0,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1145,
+      "titre": "Les modalités d'action mises en place",
+      "volume": 3299,
+      "analysis_id": 417,
+      "score_composite": 0.3545,
+      "detail": {
+        "volume_norm": 0.2757,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.5,
+        "profondeur": 0.7
+      }
+    },
+    {
+      "group_id": 915,
+      "titre": "Garantir l'accès aux soins pour toutes et tous",
+      "volume": 2201,
+      "analysis_id": 437,
+      "score_composite": 0.3353,
+      "detail": {
+        "volume_norm": 0.1839,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 909,
+      "titre": "Réajuster le financement",
+      "volume": 1864,
+      "analysis_id": 437,
+      "score_composite": 0.3212,
+      "detail": {
+        "volume_norm": 0.1558,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1341,
+      "titre": "Revoir le périmètre de la protection sociale",
+      "volume": 1441,
+      "analysis_id": 437,
+      "score_composite": 0.3035,
+      "detail": {
+        "volume_norm": 0.1204,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.8,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 917,
+      "titre": "Réorganiser le système de santé",
+      "volume": 1790,
+      "analysis_id": 437,
+      "score_composite": 0.2981,
+      "detail": {
+        "volume_norm": 0.1496,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.7,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 916,
+      "titre": "Revaloriser les métiers de la santé, du social et du médico-social",
+      "volume": 2090,
+      "analysis_id": 437,
+      "score_composite": 0.2907,
+      "detail": {
+        "volume_norm": 0.1746,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.6,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1842,
+      "titre": "Préserver le caractère public et non lucratif du système",
+      "volume": 946,
+      "analysis_id": 437,
+      "score_composite": 0.2629,
+      "detail": {
+        "volume_norm": 0.0791,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.7,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 747,
+      "titre": "Les facteurs sociaux",
+      "volume": 2294,
+      "analysis_id": 374,
+      "score_composite": 0.2592,
+      "detail": {
+        "volume_norm": 0.1917,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1402,
+      "titre": "Autres leviers d'actions",
+      "volume": 1097,
+      "analysis_id": 373,
+      "score_composite": 0.2425,
+      "detail": {
+        "volume_norm": 0.0917,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.7
+      }
+    },
+    {
+      "group_id": 745,
+      "titre": "La santé mentale dans le milieu professionnel",
+      "volume": 1791,
+      "analysis_id": 374,
+      "score_composite": 0.2182,
+      "detail": {
+        "volume_norm": 0.1497,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1160,
+      "titre": "Les leviers d'action \"institutionnels\"",
+      "volume": 705,
+      "analysis_id": 417,
+      "score_composite": 0.2061,
+      "detail": {
+        "volume_norm": 0.0589,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.7
+      }
+    },
+    {
+      "group_id": 1248,
+      "titre": "Je n'ai besoin de rien",
+      "volume": 920,
+      "analysis_id": 373,
+      "score_composite": 0.1818,
+      "detail": {
+        "volume_norm": 0.0769,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 694,
+      "titre": "Adapter la prise en charge",
+      "volume": 432,
+      "analysis_id": 437,
+      "score_composite": 0.1814,
+      "detail": {
+        "volume_norm": 0.0361,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1338,
+      "titre": "Développer le numérique et la recherche",
+      "volume": 345,
+      "analysis_id": 437,
+      "score_composite": 0.1777,
+      "detail": {
+        "volume_norm": 0.0288,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 913,
+      "titre": "Améliorer la gouvernance",
+      "volume": 311,
+      "analysis_id": 437,
+      "score_composite": 0.1763,
+      "detail": {
+        "volume_norm": 0.026,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1339,
+      "titre": "Adapter le système au vieillissement",
+      "volume": 243,
+      "analysis_id": 437,
+      "score_composite": 0.1735,
+      "detail": {
+        "volume_norm": 0.0203,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.4,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 613,
+      "titre": "Absence de proposition / Sans avis",
+      "volume": 921,
+      "analysis_id": 374,
+      "score_composite": 0.1618,
+      "detail": {
+        "volume_norm": 0.077,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.2,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 966,
+      "titre": "Le changement de paradigme en santé mentale",
+      "volume": 276,
+      "analysis_id": 374,
+      "score_composite": 0.1549,
+      "detail": {
+        "volume_norm": 0.0231,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.3,
+        "profondeur": 0.3
+      }
+    },
+    {
+      "group_id": 1659,
+      "titre": "Responsabiliser davantage les hommes et femmes politiques",
+      "volume": 241,
+      "analysis_id": 374,
+      "score_composite": 0.0601,
+      "detail": {
+        "volume_norm": 0.0201,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 683,
+      "titre": "Autre",
+      "volume": 153,
+      "analysis_id": 437,
+      "score_composite": 0.0564,
+      "detail": {
+        "volume_norm": 0.0128,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 374,
+      "titre": "Autre",
+      "volume": 122,
+      "analysis_id": 374,
+      "score_composite": 0.0551,
+      "detail": {
+        "volume_norm": 0.0102,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 373,
+      "titre": "Autre",
+      "volume": 106,
+      "analysis_id": 373,
+      "score_composite": 0.0544,
+      "detail": {
+        "volume_norm": 0.0089,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 1050,
+      "titre": "Aucune idée",
+      "volume": 45,
+      "analysis_id": 437,
+      "score_composite": 0.0519,
+      "detail": {
+        "volume_norm": 0.0038,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    },
+    {
+      "group_id": 417,
+      "titre": "Autre",
+      "volume": 37,
+      "analysis_id": 417,
+      "score_composite": 0.0515,
+      "detail": {
+        "volume_norm": 0.0031,
+        "transversalite": 0.2,
+        "richesse_semantique": 0.0,
+        "profondeur": 0.0
+      }
+    }
+  ],
+  "n_verbatims_analyzed": 147392
+}

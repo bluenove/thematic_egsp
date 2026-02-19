@@ -1,0 +1,130 @@
+{
+  "total_verbatims": 88917,
+  "top_terms": [
+    {
+      "term": "accompagnement",
+      "tfidf_score": 0.049269744371039835,
+      "doc_count": 6599
+    },
+    {
+      "term": "santé",
+      "tfidf_score": 0.03453953086257199,
+      "doc_count": 12035
+    },
+    {
+      "term": "conseil",
+      "tfidf_score": 0.03265861437106197,
+      "doc_count": 3669
+    },
+    {
+      "term": "conseils",
+      "tfidf_score": 0.027751302972845875,
+      "doc_count": 3807
+    },
+    {
+      "term": "prévention",
+      "tfidf_score": 0.018471990764360496,
+      "doc_count": 3916
+    },
+    {
+      "term": "système",
+      "tfidf_score": 0.018284878857327286,
+      "doc_count": 5199
+    },
+    {
+      "term": "incitation",
+      "tfidf_score": 0.01646878194054291,
+      "doc_count": 1983
+    },
+    {
+      "term": "soins",
+      "tfidf_score": 0.014354209081151679,
+      "doc_count": 3696
+    },
+    {
+      "term": "temps",
+      "tfidf_score": 0.012186700208342905,
+      "doc_count": 2349
+    },
+    {
+      "term": "accès",
+      "tfidf_score": 0.011654849591365316,
+      "doc_count": 2933
+    },
+    {
+      "term": "sport",
+      "tfidf_score": 0.011233015081036317,
+      "doc_count": 2106
+    },
+    {
+      "term": "alimentation",
+      "tfidf_score": 0.010407129789074576,
+      "doc_count": 2198
+    },
+    {
+      "term": "vie",
+      "tfidf_score": 0.010093306663323089,
+      "doc_count": 2697
+    },
+    {
+      "term": "système santé",
+      "tfidf_score": 0.009803113870171572,
+      "doc_count": 2433
+    },
+    {
+      "term": "physique",
+      "tfidf_score": 0.00958667648685748,
+      "doc_count": 2400
+    },
+    {
+      "term": "sociale",
+      "tfidf_score": 0.00956878697011535,
+      "doc_count": 2547
+    },
+    {
+      "term": "information",
+      "tfidf_score": 0.009522425314385288,
+      "doc_count": 1472
+    },
+    {
+      "term": "mieux",
+      "tfidf_score": 0.008993604450013525,
+      "doc_count": 2089
+    },
+    {
+      "term": "activité",
+      "tfidf_score": 0.008855719257784455,
+      "doc_count": 2144
+    },
+    {
+      "term": "travail",
+      "tfidf_score": 0.008824018781692913,
+      "doc_count": 1980
+    },
+    {
+      "term": "charge",
+      "tfidf_score": 0.008692318813192632,
+      "doc_count": 2459
+    },
+    {
+      "term": "prise",
+      "tfidf_score": 0.008650186199756776,
+      "doc_count": 2432
+    },
+    {
+      "term": "médecins",
+      "tfidf_score": 0.00853525667394507,
+      "doc_count": 1797
+    },
+    {
+      "term": "professionnels",
+      "tfidf_score": 0.007627056273686647,
+      "doc_count": 1735
+    },
+    {
+      "term": "qualité",
+      "tfidf_score": 0.007526557754206253,
+      "doc_count": 1791
+    }
+  ]
+}

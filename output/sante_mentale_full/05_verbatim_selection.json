@@ -1,0 +1,126 @@
+{
+  "citoyens": [
+    {
+      "id": 2116344,
+      "text": "Ateliers de partage (sport, expériences, activités)",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 1512001,
+      "text": "Inciter les personnes a fiare du sport et organiser des ateliers",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 109559,
+      "text": "déveloper des lieux pour se retrouver et partager des activités gratuitement",
+      "context_id": 394,
+      "question": "Citoyens - Idées défis"
+    },
+    {
+      "id": 2854259,
+      "text": "Développer des ateliers pour du mieux être qui permet de créer du lien social",
+      "context_id": 394,
+      "question": "Citoyens - Idées défis"
+    },
+    {
+      "id": 1192132,
+      "text": "Espaces publics équipés pour l'activité sportive individuelle (gymnastique, renforcement etc)",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 1602750,
+      "text": "Un accompagnement personnalisé et gratuit pour l'alimentation et le sport",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 2492438,
+      "text": "D'un accompagnement personnalisé (coach sur quelques semaines le temps de prendre de bonnes habitudes)",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 1577642,
+      "text": "salle de sport pour personnes agées pour avoir des cours adaptés",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 2374901,
+      "text": "atelier collectif sur prévention santé dans un cadre agréable et depaysant",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 693695,
+      "text": "De la gymnastique douce gratuite et pas payante auprès des associations. Des lieux d’échanges où on peut parler des changements de notre mental et corporel dus à la vieillesse qui enlèverait de l’angoisse et de l’isolement.",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    }
+  ],
+  "professionnels": [
+    {
+      "id": 2336111,
+      "text": "Augmenter l'activité physique avec des soins en sport santé",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 231697,
+      "text": "Accompagnement pour augmenter la pratique d'activité physique",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 356654,
+      "text": "Sensibilisation à l'activité sportive et à l'alimentation",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 1760942,
+      "text": "Financement d’étude qui prouve les bienfaits du sport  pour les diffuser aux patients",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 2054020,
+      "text": "Informations sur impact activités physiques et comment mettre en place au quotidien sans parler de cours de sportems ou autre choses payantes",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 1770709,
+      "text": "Prescrire une activité physique adaptée et un suivi nutritionnel",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 1900750,
+      "text": "séances d'activité physique adapté réalisées par un professionnel de santé kinésithérapeute",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 2941913,
+      "text": "Activité sportive encadrée par des professionnels de la MSP (marche ou course) pour faire bouger les patients de la ville 3/4 fois par an",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 101052,
+      "text": "Motiver les patients à faire de l’exercice physique comme une prescription médicale",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 2733090,
+      "text": "Plus d’activité physique, organisation des groupes de sport collectifs à proximité pour les jeunes, les seniors ( maison de quartier, centre social ect…)",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    }
+  ]
+}

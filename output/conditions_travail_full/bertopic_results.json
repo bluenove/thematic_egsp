@@ -1,0 +1,866 @@
+{
+  "theme": "conditions_travail",
+  "strategy": "aggressive_hdbscan",
+  "parameters": {
+    "min_cluster_size": 20,
+    "min_samples": 5,
+    "cluster_selection_method": "eom"
+  },
+  "n_topics": 334,
+  "n_outliers": 10495,
+  "outlier_percent": 35.0,
+  "total_verbatims": 30785,
+  "sample_size": 30000,
+  "topics": [
+    {
+      "id": 0,
+      "count": 406,
+      "percent": 1.35,
+      "keywords": [
+        "inflation",
+        "suit inflation",
+        "suit",
+        "suivent inflation",
+        "amo",
+        "suivent",
+        "revalorisation",
+        "malgré inflation",
+        "décrochage",
+        "tarifs"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 399,
+      "percent": 1.33,
+      "keywords": [
+        "exigence",
+        "patients",
+        "patients patients",
+        "exigence patients",
+        "certains patients",
+        "patient",
+        "absentéisme",
+        "exigences",
+        "charge patients",
+        "exigeants"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 345,
+      "percent": 1.15,
+      "keywords": [
+        "salariale",
+        "salaires",
+        "salaire",
+        "privé",
+        "bas",
+        "salaire bas",
+        "grille",
+        "salaires bas",
+        "évolution",
+        "public"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 303,
+      "percent": 1.01,
+      "keywords": [
+        "manque temps",
+        "temps",
+        "temps patient",
+        "temps patients",
+        "patient",
+        "patients temps",
+        "auprès",
+        "auprès patients",
+        "temps passé",
+        "passé"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 268,
+      "percent": 0.89,
+      "keywords": [
+        "accès soins",
+        "soins",
+        "accès",
+        "difficulté accès",
+        "soins difficultés",
+        "demande soins",
+        "difficultés accès",
+        "acces soins",
+        "parcours soins",
+        "parcours"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 232,
+      "percent": 0.77,
+      "keywords": [
+        "payer",
+        "patients",
+        "remboursés",
+        "remboursement",
+        "payant",
+        "soins",
+        "soins non",
+        "coût",
+        "tiers",
+        "remboursement soins"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 214,
+      "percent": 0.71,
+      "keywords": [
+        "financement",
+        "financements",
+        "manque financement",
+        "ehpad",
+        "financeurs",
+        "manque financements",
+        "budgets",
+        "moyens financiers",
+        "budget",
+        "financiers"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 214,
+      "percent": 0.71,
+      "keywords": [
+        "domicile",
+        "maintien domicile",
+        "maintien",
+        "logement",
+        "aides",
+        "aide",
+        "favoriser",
+        "lieux",
+        "loyers",
+        "hébergement"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 193,
+      "percent": 0.64,
+      "keywords": [
+        "consultations",
+        "consultation",
+        "temps consultation",
+        "consultations longues",
+        "longues",
+        "tarif consultation",
+        "dehors",
+        "2h",
+        "tarif",
+        "rédaction"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 170,
+      "percent": 0.57,
+      "keywords": [
+        "infirmière",
+        "infirmiers",
+        "infirmières",
+        "infirmier",
+        "qu infirmière",
+        "nomenclature",
+        "spécialisée",
+        "ans",
+        "16",
+        "métier"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 170,
+      "percent": 0.57,
+      "keywords": [
+        "spécialistes",
+        "accès spécialistes",
+        "spécialistes manque",
+        "spécialiste",
+        "manque spécialistes",
+        "trouver spécialistes",
+        "specialistes",
+        "spécialistes délais",
+        "rdv spécialistes",
+        "avis"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 165,
+      "percent": 0.55,
+      "keywords": [
+        "demandes",
+        "répondre",
+        "répondre demande",
+        "demande",
+        "nombre demandes",
+        "répondre demandes",
+        "forte demande",
+        "forte",
+        "demande importante",
+        "peux"
+      ]
+    },
+    {
+      "id": 12,
+      "count": 163,
+      "percent": 0.54,
+      "keywords": [
+        "france",
+        "français",
+        "europe",
+        "pays",
+        "moyenne",
+        "paris",
+        "système",
+        "suisse",
+        "salaire moyen",
+        "épargne"
+      ]
+    },
+    {
+      "id": 13,
+      "count": 156,
+      "percent": 0.52,
+      "keywords": [
+        "libéraux",
+        "libéral",
+        "libérale",
+        "exercice libéral",
+        "infirmiers",
+        "médecine",
+        "exercice",
+        "ergothérapie",
+        "liberaux",
+        "liberal"
+      ]
+    },
+    {
+      "id": 14,
+      "count": 150,
+      "percent": 0.5,
+      "keywords": [
+        "coût vie",
+        "coût",
+        "vie",
+        "augmentation coût",
+        "vie augmente",
+        "augmente",
+        "augmentent",
+        "augmentation",
+        "coup vie",
+        "cout vie"
+      ]
+    },
+    {
+      "id": 15,
+      "count": 147,
+      "percent": 0.49,
+      "keywords": [
+        "trouver médecin",
+        "trouver",
+        "médecin traitant",
+        "médecin",
+        "traitant",
+        "médecins",
+        "médecin spécialiste",
+        "spécialiste",
+        "spécialistes",
+        "patients trouver"
+      ]
+    },
+    {
+      "id": 16,
+      "count": 141,
+      "percent": 0.47,
+      "keywords": [
+        "études",
+        "années études",
+        "diplôme",
+        "niveau études",
+        "ans études",
+        "niveau",
+        "étude",
+        "nombre années",
+        "années",
+        "salaire"
+      ]
+    },
+    {
+      "id": 17,
+      "count": 139,
+      "percent": 0.46,
+      "keywords": [
+        "hôpital",
+        "hôpitaux",
+        "hôpital public",
+        "hospitalisation",
+        "hospitalier",
+        "hospitalière",
+        "hôpital manque",
+        "hospitaliers",
+        "hopitaux",
+        "services hospitaliers"
+      ]
+    },
+    {
+      "id": 18,
+      "count": 138,
+      "percent": 0.46,
+      "keywords": [
+        "medecin",
+        "médecine",
+        "thérapies",
+        "rembourser",
+        "alternatives",
+        "manque medecin",
+        "traitements",
+        "médicamenteuses",
+        "préventive",
+        "medecins"
+      ]
+    },
+    {
+      "id": 19,
+      "count": 135,
+      "percent": 0.45,
+      "keywords": [
+        "psychiatrie",
+        "psychiatre",
+        "psychiatres",
+        "cmp",
+        "pédopsychiatre",
+        "accès soins",
+        "secteur",
+        "accès",
+        "particulièrement",
+        "prise charge"
+      ]
+    },
+    {
+      "id": 20,
+      "count": 133,
+      "percent": 0.44,
+      "keywords": [
+        "sante",
+        "difficultes",
+        "generaliste",
+        "remunerations",
+        "meme",
+        "hopitaux",
+        "medecin generaliste",
+        "etre",
+        "reel",
+        "medecins"
+      ]
+    },
+    {
+      "id": 21,
+      "count": 128,
+      "percent": 0.43,
+      "keywords": [
+        "personnes âgées",
+        "âgées",
+        "vieillissement",
+        "personnes",
+        "âge",
+        "perte autonomie",
+        "lieux",
+        "autonomie",
+        "population",
+        "âgée"
+      ]
+    },
+    {
+      "id": 22,
+      "count": 127,
+      "percent": 0.42,
+      "keywords": [
+        "sécurité sociale",
+        "sécurité",
+        "sociale",
+        "protection sociale",
+        "protection",
+        "remboursement",
+        "services sociaux",
+        "remboursés",
+        "secteur social",
+        "sociaux"
+      ]
+    },
+    {
+      "id": 24,
+      "count": 126,
+      "percent": 0.42,
+      "keywords": [
+        "sociales",
+        "sociale",
+        "social",
+        "difficultés sociales",
+        "sociaux",
+        "sociale manque",
+        "charges sociales",
+        "accompagnement",
+        "secteur social",
+        "détresse"
+      ]
+    },
+    {
+      "id": 23,
+      "count": 126,
+      "percent": 0.42,
+      "keywords": [
+        "politiques",
+        "politique",
+        "politiques publiques",
+        "publiques",
+        "volonté",
+        "terrain",
+        "terme",
+        "vision",
+        "incompétence",
+        "réalité terrain"
+      ]
+    },
+    {
+      "id": 25,
+      "count": 125,
+      "percent": 0.42,
+      "keywords": [
+        "professionnels santé",
+        "santé",
+        "santé manque",
+        "professionnels",
+        "manque professionnels",
+        "professionnel santé",
+        "métiers santé",
+        "trouver professionnel",
+        "professionnel",
+        "trouver professionnels"
+      ]
+    },
+    {
+      "id": 26,
+      "count": 124,
+      "percent": 0.41,
+      "keywords": [
+        "délivrer",
+        "médicaments",
+        "boite",
+        "traitement",
+        "boites",
+        "donner",
+        "prescription",
+        "nombre",
+        "unité",
+        "boîte"
+      ]
+    },
+    {
+      "id": 27,
+      "count": 123,
+      "percent": 0.41,
+      "keywords": [
+        "normes",
+        "lois",
+        "réglementation",
+        "réglementaires",
+        "règles",
+        "régulation",
+        "changements",
+        "règlementaire",
+        "regles",
+        "législation"
+      ]
+    },
+    {
+      "id": 28,
+      "count": 120,
+      "percent": 0.4,
+      "keywords": [
+        "me",
+        "salaire me",
+        "estime",
+        "correct",
+        "ai",
+        "me permet",
+        "salaire correct",
+        "salaire",
+        "suis",
+        "ai salaire"
+      ]
+    },
+    {
+      "id": 29,
+      "count": 119,
+      "percent": 0.4,
+      "keywords": [
+        "orthophonistes",
+        "orthophoniste",
+        "orthophonie",
+        "orthophoniques",
+        "suis orthophoniste",
+        "bilans",
+        "attente",
+        "liste attente",
+        "liste",
+        "bilan"
+      ]
+    },
+    {
+      "id": 30,
+      "count": 118,
+      "percent": 0.39,
+      "keywords": [
+        "santé mentale",
+        "mentale",
+        "mentale manque",
+        "santé",
+        "charge santé",
+        "psychique",
+        "commun",
+        "saturation",
+        "dégradation",
+        "souffrance"
+      ]
+    },
+    {
+      "id": 32,
+      "count": 116,
+      "percent": 0.39,
+      "keywords": [
+        "ai",
+        "me",
+        "salaire me",
+        "salaire",
+        "suis",
+        "trouve",
+        "responsabilités",
+        "hauteur",
+        "hauteur responsabilités",
+        "parce"
+      ]
+    },
+    {
+      "id": 31,
+      "count": 116,
+      "percent": 0.39,
+      "keywords": [
+        "compétences",
+        "reconnaissance compétences",
+        "expertise",
+        "compétences manque",
+        "compétence",
+        "champs",
+        "competences",
+        "non reconnaissance",
+        "niveau compétence",
+        "reconnaissance"
+      ]
+    },
+    {
+      "id": 33,
+      "count": 114,
+      "percent": 0.38,
+      "keywords": [
+        "formation",
+        "formations",
+        "formation continue",
+        "continue",
+        "manque formation",
+        "temps formation",
+        "formation initiale",
+        "initiale",
+        "étudiants",
+        "compétences"
+      ]
+    },
+    {
+      "id": 34,
+      "count": 109,
+      "percent": 0.36,
+      "keywords": [
+        "communication",
+        "inter",
+        "communication professionnels",
+        "coordination professionnels",
+        "coordination",
+        "manque communication",
+        "professionnels manque",
+        "communiquer",
+        "professionnels",
+        "professionnelle"
+      ]
+    },
+    {
+      "id": 36,
+      "count": 107,
+      "percent": 0.36,
+      "keywords": [
+        "personnel manque",
+        "manque personnel",
+        "personnel",
+        "qualifié",
+        "personnel non",
+        "personnel qualifié",
+        "personnels",
+        "manque personnels",
+        "pénurie personnel",
+        "manque"
+      ]
+    },
+    {
+      "id": 35,
+      "count": 107,
+      "percent": 0.36,
+      "keywords": [
+        "temps travail",
+        "heures",
+        "heures travail",
+        "horaires",
+        "travail temps",
+        "travail",
+        "horaires travail",
+        "heure travail",
+        "travail heures",
+        "24h"
+      ]
+    },
+    {
+      "id": 37,
+      "count": 105,
+      "percent": 0.35,
+      "keywords": [
+        "contraintes administratives",
+        "administratives",
+        "contraintes",
+        "démarches",
+        "poids administratif",
+        "administratif",
+        "administrative",
+        "taches administratives",
+        "démarches administratives",
+        "gestion administrative"
+      ]
+    },
+    {
+      "id": 38,
+      "count": 103,
+      "percent": 0.34,
+      "keywords": [
+        "handicap",
+        "situation handicap",
+        "personnes situation",
+        "situation",
+        "soins personnes",
+        "personnes",
+        "structures",
+        "enfants",
+        "enfant",
+        "place structures"
+      ]
+    },
+    {
+      "id": 40,
+      "count": 103,
+      "percent": 0.34,
+      "keywords": [
+        "professionnels santé",
+        "manque professionnels",
+        "santé manque",
+        "professionnel santé",
+        "professionnels",
+        "santé",
+        "manque professionnel",
+        "pénurie",
+        "professionnel",
+        "formation"
+      ]
+    },
+    {
+      "id": 39,
+      "count": 103,
+      "percent": 0.34,
+      "keywords": [
+        "partenaires",
+        "mutuelles",
+        "mutuelle",
+        "relations humaines",
+        "prise charge",
+        "relations",
+        "prise",
+        "relation",
+        "decideurs",
+        "intervenants"
+      ]
+    },
+    {
+      "id": 41,
+      "count": 102,
+      "percent": 0.34,
+      "keywords": [
+        "actes",
+        "revalorisation actes",
+        "actes non",
+        "valorisation actes",
+        "certains actes",
+        "non revalorisation",
+        "faible valorisation",
+        "revalorisation",
+        "valorisation",
+        "actes pris"
+      ]
+    },
+    {
+      "id": 42,
+      "count": 101,
+      "percent": 0.34,
+      "keywords": [
+        "temps administratif",
+        "administratif",
+        "prend temps",
+        "temps",
+        "temps soin",
+        "rémunéré temps",
+        "perdre temps",
+        "non rémunéré",
+        "prend",
+        "perdre"
+      ]
+    },
+    {
+      "id": 43,
+      "count": 100,
+      "percent": 0.33,
+      "keywords": [
+        "retraite",
+        "primes",
+        "calcul",
+        "primes non",
+        "urssaf",
+        "prises compte",
+        "retraité",
+        "comptent",
+        "départ",
+        "caisse retraite"
+      ]
+    },
+    {
+      "id": 45,
+      "count": 99,
+      "percent": 0.33,
+      "keywords": [
+        "prévention",
+        "prévention primaire",
+        "actions prévention",
+        "manque prévention",
+        "primaire",
+        "actions",
+        "prevention",
+        "valorisée",
+        "insuffisante",
+        "absence"
+      ]
+    },
+    {
+      "id": 44,
+      "count": 99,
+      "percent": 0.33,
+      "keywords": [
+        "missions",
+        "nouvelles missions",
+        "nouvelles",
+        "mission",
+        "chronophages",
+        "rémunérées",
+        "mal rémunérées",
+        "demandées",
+        "réaliser",
+        "nouvelle"
+      ]
+    },
+    {
+      "id": 46,
+      "count": 97,
+      "percent": 0.32,
+      "keywords": [
+        "remboursement",
+        "remboursements",
+        "mutuelles",
+        "remboursent",
+        "remboursement mutuelles",
+        "classe",
+        "mutuelle",
+        "remboursement actes",
+        "paiement",
+        "non remboursement"
+      ]
+    },
+    {
+      "id": 48,
+      "count": 96,
+      "percent": 0.32,
+      "keywords": [
+        "social",
+        "sociaux",
+        "médico",
+        "sanitaire",
+        "sociales",
+        "medico",
+        "médico social",
+        "sociale",
+        "médico sociales",
+        "medico social"
+      ]
+    },
+    {
+      "id": 49,
+      "count": 96,
+      "percent": 0.32,
+      "keywords": [
+        "achat",
+        "perte achat",
+        "baisse achat",
+        "achat baisse",
+        "perte",
+        "20",
+        "baisse",
+        "dernières",
+        "20 ans",
+        "dernières années"
+      ]
+    },
+    {
+      "id": 47,
+      "count": 96,
+      "percent": 0.32,
+      "keywords": [
+        "médico social",
+        "médico",
+        "social",
+        "métiers",
+        "professionnels santé",
+        "payés",
+        "meme",
+        "métiers santé",
+        "salaires",
+        "santé"
+      ]
+    }
+  ]
+}

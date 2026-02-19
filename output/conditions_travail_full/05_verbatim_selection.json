@@ -1,0 +1,94 @@
+{
+  "professionnels": [
+    {
+      "id": 1545401,
+      "text": "Les rémunérations conventionnelles ne reflètent pas le temps réel consacré au patient (consultation, analyse, préparation, suivi).\nElles ne prennent pas en compte la complexité des situations (pathologies, accompagnement comportemental, prévention).\nEnfin, l’absence de revalorisation et de remboursement limite l’accès aux soins nutritionnels et la reconnaissance du métier.",
+      "context_id": 408,
+      "question": "Pros - Priorités conditions"
+    },
+    {
+      "id": 1991769,
+      "text": "insuffisance de  disponibilité des professionnels de santé",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 2470626,
+      "text": "Certains actes sont sous rémunérés au vu du temps passé",
+      "context_id": 408,
+      "question": "Pros - Priorités conditions"
+    },
+    {
+      "id": 2286707,
+      "text": "Au vue de l'investissement émotionnel et du temps de travail fournit en quantité importante",
+      "context_id": 411,
+      "question": "Pros - Besoins soutien"
+    },
+    {
+      "id": 1171822,
+      "text": "Cesser de polariser la société pour se faire élire",
+      "context_id": 434,
+      "question": "Pros - Formation souhaitée"
+    },
+    {
+      "id": 1401288,
+      "text": "problème récurent avec mutuelle ( contrôles inutiles qui font perdre du temps à tout le monde)",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 1702742,
+      "text": "Métier où + tu essaies de bien faire ton travail: prendre le temps, te former, faire des bons bilans, de la prévention , moins tu gagnes de l’argent !",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 2430768,
+      "text": "les consultations qui sont parfois pas remboursées par la mutuelle,",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 2049007,
+      "text": "Budget, moyens humains, multiplication des démarches administratives",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 1825292,
+      "text": "Manque de prise en charge et de prévention des addictions",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 1820549,
+      "text": "Menaces permanentes sur la valorisation financière de notre travail (nous ne sommes pas des rentiers).",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 1803613,
+      "text": "Avec un patient par demi heure, une fois les charges déduites, je suis au Smig",
+      "context_id": 408,
+      "question": "Pros - Priorités conditions"
+    },
+    {
+      "id": 61110,
+      "text": "Point d'indice qui ne suis pas l'évolution de l'augmentation de la vie",
+      "context_id": 411,
+      "question": "Pros - Besoins soutien"
+    },
+    {
+      "id": 881642,
+      "text": "Facturer la venue aux urgences pour un motif non urgent",
+      "context_id": 429,
+      "question": "Pros - Compétences développer"
+    },
+    {
+      "id": 692186,
+      "text": "Cette sous-evaluation fait basculer le système vers le secteur 2. Ne prend pas en compte la durée de l'acte",
+      "context_id": 408,
+      "question": "Pros - Priorités conditions"
+    }
+  ]
+}

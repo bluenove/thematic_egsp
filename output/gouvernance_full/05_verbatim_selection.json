@@ -1,0 +1,126 @@
+{
+  "citoyens": [
+    {
+      "id": 2445705,
+      "text": "Sauver la sécurité sociale telle qu'elle a été imaginée il y a 80 ans.",
+      "context_id": 397,
+      "question": "Citoyens - Vœu générations futures"
+    },
+    {
+      "id": 2529571,
+      "text": "Qu'il y ait encore une Sécurité sociale dans 80 ans",
+      "context_id": 397,
+      "question": "Citoyens - Vœu générations futures"
+    },
+    {
+      "id": 282484,
+      "text": "rappeler l'histoire de la sécurité sociale et son utilité",
+      "context_id": 397,
+      "question": "Citoyens - Vœu générations futures"
+    },
+    {
+      "id": 2492727,
+      "text": "Parvenir au 100% Sécurité Sociale, au lieu de la dégrader.",
+      "context_id": 397,
+      "question": "Citoyens - Vœu générations futures"
+    },
+    {
+      "id": 1575563,
+      "text": "Le système de SS n'est plus financièrement viable, il n'est plus adapté à notre société qui a évolué depuis sa création (80 ans ?).",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 1421771,
+      "text": "J'espère que l'acces au soins gratuit et pour tous sera encore valable dans 70ans (age de notre sécurité social)",
+      "context_id": 397,
+      "question": "Citoyens - Vœu générations futures"
+    },
+    {
+      "id": 1774855,
+      "text": "que les générations puissent bénéficier de la même protection sociale que les précédentes",
+      "context_id": 397,
+      "question": "Citoyens - Vœu générations futures"
+    },
+    {
+      "id": 376519,
+      "text": "Taxer les riches et utiliser cet argent pour financer le système de santé plutôt que les retraites astronomiques des ancien-ne-s élu-e-s.",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    },
+    {
+      "id": 2963505,
+      "text": "Sauver la \"Sécurité Sociale\" d'Ambroise Croizat qui a fondé un système de protection sociale global exemplaire dans les pires circonstances historiques qui soient...",
+      "context_id": 397,
+      "question": "Citoyens - Vœu générations futures"
+    },
+    {
+      "id": 506144,
+      "text": "Arrêter de détruire le système de sécurité sociale que nous avons, qui était un des meilleurs au monde. Si on veut des résultats il faut mettre les moyens, la santé des gens ne devrait pas être négociable",
+      "context_id": 396,
+      "question": "Citoyens - Vos idées"
+    }
+  ],
+  "professionnels": [
+    {
+      "id": 1704830,
+      "text": "Arrêter de privilégier la médecine libérale au détriment de la médecine publique",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 1449556,
+      "text": "Ne pas laisser aux médecins libéraux la prescription des arrêts maladie",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 41987,
+      "text": "Une médecine libérale libérée des contraintes administratives",
+      "context_id": 406,
+      "question": "Pros - Priorités autres"
+    },
+    {
+      "id": 1865591,
+      "text": "Que l'Etat arrête de vouloir faire de la santé une activité de rentabilité pour les hopitaux",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 1257577,
+      "text": "la santé n'est pas un coût, arrêter les discours simplistes de propagande",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 2197880,
+      "text": "Arrêter que la santé soit un bien de consommation  all inclusive ou patients et professionnels se servent abondamment",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 1819446,
+      "text": "Arrêter de dévaloriser les médecins et les acteurs du système de soin. Ils font de leur mieux et se sentent totalement malmenés",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    },
+    {
+      "id": 71354,
+      "text": "Corporatisme et l’ordre de  l'ordre des médecins pas toujours en  faveur de la population",
+      "context_id": 404,
+      "question": "Pros - Difficultés métier"
+    },
+    {
+      "id": 1786205,
+      "text": "Depuis des dizaines d'années la seule politique a été \"les médecins n'ont qu'à se demerder avec toujours moins\", il faut sortir de l'absurde",
+      "context_id": 406,
+      "question": "Pros - Priorités autres"
+    },
+    {
+      "id": 1963030,
+      "text": "conserver une médecine libérale, gage de stabilité et implication des praticiens au service des patients",
+      "context_id": 439,
+      "question": "Pros - Vos idées"
+    }
+  ]
+}

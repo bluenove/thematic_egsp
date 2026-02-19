@@ -1,0 +1,37 @@
+{
+  "total": 135132,
+  "by_tonality": {
+    "indignation": 7433,
+    "revendicatif": 80670,
+    "constructif": 24026,
+    "factuel": 12852,
+    "pragmatique": 6560,
+    "inquiétude": 2281,
+    "satisfaction": 895,
+    "témoignage vécu": 346,
+    "unknown": 45,
+    "incomplet": 3,
+    "critique": 4,
+    "interrogatif": 1,
+    "constat factuel": 13,
+    "constat pragmatique": 2,
+    "constat_pratique": 1
+  },
+  "by_tonality_pct": {
+    "indignation": 5.5,
+    "revendicatif": 59.7,
+    "constructif": 17.8,
+    "factuel": 9.5,
+    "pragmatique": 4.9,
+    "inquiétude": 1.7,
+    "satisfaction": 0.7,
+    "témoignage vécu": 0.3,
+    "unknown": 0.0,
+    "incomplet": 0.0,
+    "critique": 0.0,
+    "interrogatif": 0.0,
+    "constat factuel": 0.0,
+    "constat pragmatique": 0.0,
+    "constat_pratique": 0.0
+  }
+}

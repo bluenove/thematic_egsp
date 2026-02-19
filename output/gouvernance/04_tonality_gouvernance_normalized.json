@@ -1,0 +1,204 @@
+{
+  "n_analyzed": 133579,
+  "n_valid": 133579,
+  "n_errors": 0,
+  "model": "claude-haiku-4-5-20251001",
+  "method": "claude_batch_api",
+  "normalized": true,
+  "tonality": {
+    "distribution": {
+      "indignation": 5896,
+      "constructif": 46274,
+      "revendicatif": 64962,
+      "factuel": 15759,
+      "témoignage vécu": 688
+    },
+    "percentages": {
+      "revendicatif": 48.6,
+      "constructif": 34.6,
+      "factuel": 11.8,
+      "indignation": 4.4,
+      "témoignage vécu": 0.5
+    },
+    "dominant": "revendicatif",
+    "by_public": {
+      "citoyens": {
+        "n": 90397,
+        "distribution": {
+          "indignation": 3389,
+          "constructif": 36127,
+          "revendicatif": 46800,
+          "factuel": 3840,
+          "témoignage vécu": 241
+        },
+        "percentages": {
+          "revendicatif": 51.8,
+          "constructif": 40.0,
+          "factuel": 4.2,
+          "indignation": 3.7,
+          "témoignage vécu": 0.3
+        }
+      },
+      "professionnels": {
+        "n": 43182,
+        "distribution": {
+          "constructif": 10147,
+          "revendicatif": 18162,
+          "indignation": 2507,
+          "factuel": 11919,
+          "témoignage vécu": 447
+        },
+        "percentages": {
+          "revendicatif": 42.1,
+          "factuel": 27.6,
+          "constructif": 23.5,
+          "indignation": 5.8,
+          "témoignage vécu": 1.0
+        }
+      }
+    },
+    "by_context": {
+      "369": {
+        "name": "Priorités autres (citoyens)",
+        "public": "citoyens",
+        "n": 5658,
+        "distribution": {
+          "constructif": 1304,
+          "revendicatif": 3810,
+          "factuel": 215,
+          "indignation": 317,
+          "témoignage vécu": 12
+        },
+        "percentages": {
+          "revendicatif": 67.3,
+          "constructif": 23.0,
+          "indignation": 5.6,
+          "factuel": 3.8,
+          "témoignage vécu": 0.2
+        }
+      },
+      "396": {
+        "name": "Vos idées (citoyens)",
+        "public": "citoyens",
+        "n": 50018,
+        "distribution": {
+          "indignation": 1407,
+          "constructif": 22308,
+          "revendicatif": 24768,
+          "factuel": 1460,
+          "témoignage vécu": 75
+        },
+        "percentages": {
+          "revendicatif": 49.5,
+          "constructif": 44.6,
+          "factuel": 2.9,
+          "indignation": 2.8,
+          "témoignage vécu": 0.1
+        }
+      },
+      "397": {
+        "name": "Vœu générations futures (citoyens)",
+        "public": "citoyens",
+        "n": 34721,
+        "distribution": {
+          "indignation": 1665,
+          "revendicatif": 18222,
+          "constructif": 12515,
+          "factuel": 2165,
+          "témoignage vécu": 154
+        },
+        "percentages": {
+          "revendicatif": 52.5,
+          "constructif": 36.0,
+          "factuel": 6.2,
+          "indignation": 4.8,
+          "témoignage vécu": 0.4
+        }
+      },
+      "404": {
+        "name": "Difficultés métier (pros)",
+        "public": "professionnels",
+        "n": 22830,
+        "distribution": {
+          "revendicatif": 9067,
+          "factuel": 11196,
+          "témoignage vécu": 399,
+          "indignation": 1935,
+          "constructif": 233
+        },
+        "percentages": {
+          "factuel": 49.0,
+          "revendicatif": 39.7,
+          "indignation": 8.5,
+          "témoignage vécu": 1.7,
+          "constructif": 1.0
+        }
+      },
+      "406": {
+        "name": "Priorités autres (pros)",
+        "public": "professionnels",
+        "n": 1125,
+        "distribution": {
+          "constructif": 343,
+          "revendicatif": 662,
+          "factuel": 79,
+          "indignation": 39,
+          "témoignage vécu": 2
+        },
+        "percentages": {
+          "revendicatif": 58.8,
+          "constructif": 30.5,
+          "factuel": 7.0,
+          "indignation": 3.5,
+          "témoignage vécu": 0.2
+        }
+      },
+      "439": {
+        "name": "Vos idées (pros)",
+        "public": "professionnels",
+        "n": 11887,
+        "distribution": {
+          "constructif": 6218,
+          "revendicatif": 5138,
+          "indignation": 275,
+          "factuel": 249,
+          "témoignage vécu": 7
+        },
+        "percentages": {
+          "constructif": 52.3,
+          "revendicatif": 43.2,
+          "indignation": 2.3,
+          "factuel": 2.1,
+          "témoignage vécu": 0.1
+        }
+      },
+      "440": {
+        "name": "Vœu générations futures (pros)",
+        "public": "professionnels",
+        "n": 7340,
+        "distribution": {
+          "constructif": 3353,
+          "indignation": 258,
+          "revendicatif": 3295,
+          "factuel": 395,
+          "témoignage vécu": 39
+        },
+        "percentages": {
+          "constructif": 45.7,
+          "revendicatif": 44.9,
+          "factuel": 5.4,
+          "indignation": 3.5,
+          "témoignage vécu": 0.5
+        }
+      }
+    },
+    "avg_confidence": {
+      "revendicatif": 0.5,
+      "constructif": 0.5,
+      "témoignage vécu": 0.5,
+      "indignation": 0.5,
+      "factuel": 0.5
+    },
+    "secondary_distribution": {}
+  }
+}

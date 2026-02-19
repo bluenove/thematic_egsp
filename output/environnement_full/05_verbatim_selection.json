@@ -1,0 +1,126 @@
+{
+  "citoyens": [
+    {
+      "id": 812517,
+      "text": "Je suis autonome et pratique le Taiji et autres exercices physiques.",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 295532,
+      "text": "Faire une activité physique, mais je n'ai pas les moyens de pratiquer.",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 2327106,
+      "text": "exercice physique individualisé (pour l'instant trop coûteux)",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 1261590,
+      "text": "Je fais tout ce qui est possible pour rester autonome et en bonne santé",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 1377378,
+      "text": "Une prise en charge de mes activités sportives et physiques quotidiennes.",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 1573748,
+      "text": "Développer l'accès aux lieux d'actions : gym douce,qiqong etc",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 753619,
+      "text": "Des conseils également sur des aspects méconnus et des exercices utiles/faciles",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 2082363,
+      "text": "Un accompagnement: j'ai été suivie par un kiné pendant 2 ans, et la séance comprenait des exercices de cardio, de mobilité, de renforcement musculaire... Cela a beaucoup diminué mes douleurs de dos, mais quand j'ai arrêté, les problèmes sont revenus. Je sais faire les exercices seule, mais sans accompagnement, je n'arrive pas à m'y mettre: chez moi, j'ai toujours autre chose à faire de plus important.",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 1497045,
+      "text": "Une sorte d'interlocuteur unique permettant de répondre et de guider vers la bonne direction",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    },
+    {
+      "id": 2707700,
+      "text": "besoin de temps libre pour pratiquer une activité physique",
+      "context_id": 393,
+      "question": "Citoyens - Autres défis"
+    }
+  ],
+  "professionnels": [
+    {
+      "id": 881660,
+      "text": "Conserver le système de la  sécurité sociale française",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 2530314,
+      "text": "Conserver le système de protection sociale français connu pour être le meilleur du monde",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 3011718,
+      "text": "que notre système de protection sociale perdure et continue à pouvoir nous accompagner  sans discrimination en France ou ailleurs en cas de besoin",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 1880258,
+      "text": "Conserver la sécurité sociale et le système de retraite",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 1813717,
+      "text": "Communiquer sur la préciosité du système de santé français : responsabiliser, comprendre que ce sera toujours un poste de dépenses voire de déficit et que cela répond une décision politique claire",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 239331,
+      "text": "Développer les Maisons France Service et les intégrer à des lieux accueillant déjà des services publics",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 2530243,
+      "text": "Je souhaite que chacun citoyen puisse financer la sécurité sociale meme si cela correspond a un euro symbolique.",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 2198149,
+      "text": "Que le système de protection social français perdure, malgré les défis qui l'attendent",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    },
+    {
+      "id": 2811056,
+      "text": "Prise en charge sur des soins ou activités non remboursées par la sécurité sociale qui sont fédérateurs de bien être",
+      "context_id": 437,
+      "question": "Pros - Autres défis"
+    },
+    {
+      "id": 2341456,
+      "text": "TAXER LES TRES TRES TRES RICHES OU LES OBLIGER À REVERSER UNE PARTIE DE LEURS REVENUS A LEURS EMPLYÉS OU A DES ASSOCIATIONS D'UTILITÉ PUBLIQUES",
+      "context_id": 440,
+      "question": "Pros - Vœu générations futures"
+    }
+  ]
+}

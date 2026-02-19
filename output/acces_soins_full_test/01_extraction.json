@@ -1,0 +1,1979 @@
+{
+  "theme_key": "3_acces_soins",
+  "theme_name": "Accès aux soins et accompagnement à tous les âges de la vie",
+  "all_context_ids": [
+    361,
+    362,
+    396,
+    397,
+    439,
+    440
+  ],
+  "all_analysis_ids": [
+    341,
+    342,
+    420,
+    437,
+    439
+  ],
+  "citoyens_context_ids": [
+    361,
+    362,
+    396,
+    397
+  ],
+  "pros_context_ids": [
+    439,
+    440
+  ],
+  "total_verbatims": 87611,
+  "rank": 2,
+  "total_themes": 12,
+  "ranking": [
+    {
+      "key": "9_financement",
+      "name": "Financement et épargne : coûts, dépenses / recettes",
+      "volume": 88092
+    },
+    {
+      "key": "3_acces_soins",
+      "name": "Accès aux soins et accompagnement à tous les âges de la vie",
+      "volume": 87611
+    },
+    {
+      "key": "1_prevention",
+      "name": "Prévention",
+      "volume": 75781
+    },
+    {
+      "key": "5_sante_travail",
+      "name": "Santé au travail",
+      "volume": 70639
+    },
+    {
+      "key": "7_efficience",
+      "name": "Efficience",
+      "volume": 62770
+    },
+    {
+      "key": "8_gouvernance",
+      "name": "Gouvernance, organisation, coordination",
+      "volume": 61702
+    },
+    {
+      "key": "10_sante_mentale",
+      "name": "Santé mentale",
+      "volume": 56865
+    },
+    {
+      "key": "11_environnement",
+      "name": "Santé et environnement",
+      "volume": 52816
+    },
+    {
+      "key": "2_risques_prevoyance",
+      "name": "Risques santé, prévoyance, perte d'autonomie",
+      "volume": 33292
+    },
+    {
+      "key": "4_handicap",
+      "name": "Handicap",
+      "volume": 33292
+    },
+    {
+      "key": "12_conditions_travail_pros",
+      "name": "Conditions de travail et valorisation des professionnels",
+      "volume": 22013
+    },
+    {
+      "key": "6_innovation",
+      "name": "Innovation",
+      "volume": 18916
+    }
+  ],
+  "groups": [
+    {
+      "group_id": 1550,
+      "titre": "Dans l'accès aux soins et à de l'accompagnement",
+      "volume": 16478,
+      "analysis_id": 342,
+      "analysis_titre": "Analysis - 342",
+      "children": [
+        {
+          "id": 558,
+          "titre": "Pour trouver un professionnel de santé (médecin, spécialiste, dermatologue, etc.)",
+          "verbatims_valides_recursif": 11067,
+          "children": [
+            {
+              "id": 559,
+              "titre": "Pour trouver un spécialiste",
+              "verbatims_valides_recursif": 3381,
+              "children": []
+            },
+            {
+              "id": 555,
+              "titre": "Pour trouver un médecin généraliste",
+              "verbatims_valides_recursif": 1941,
+              "children": []
+            },
+            {
+              "id": 556,
+              "titre": "Pour trouver un médecin traitant",
+              "verbatims_valides_recursif": 1607,
+              "children": []
+            },
+            {
+              "id": 560,
+              "titre": "Pour trouver un dermatologue",
+              "verbatims_valides_recursif": 1501,
+              "children": []
+            },
+            {
+              "id": 543,
+              "titre": "Pour trouver un dentiste",
+              "verbatims_valides_recursif": 887,
+              "children": []
+            },
+            {
+              "id": 626,
+              "titre": "Pour trouver un ophtalmologue",
+              "verbatims_valides_recursif": 455,
+              "children": []
+            },
+            {
+              "id": 1631,
+              "titre": "Pour trouver un professionnel de santé quel qu'il soit",
+              "verbatims_valides_recursif": 301,
+              "children": []
+            },
+            {
+              "id": 557,
+              "titre": "Pour trouver un gynécologue",
+              "verbatims_valides_recursif": 285,
+              "children": []
+            },
+            {
+              "id": 647,
+              "titre": "Pour trouver un cardiologue",
+              "verbatims_valides_recursif": 202,
+              "children": []
+            },
+            {
+              "id": 1294,
+              "titre": "Pour trouver un kiné",
+              "verbatims_valides_recursif": 190,
+              "children": []
+            },
+            {
+              "id": 1293,
+              "titre": "Pour trouver un ORL",
+              "verbatims_valides_recursif": 79,
+              "children": []
+            },
+            {
+              "id": 1297,
+              "titre": "Pour trouver un rhumathologue",
+              "verbatims_valides_recursif": 64,
+              "children": []
+            },
+            {
+              "id": 1291,
+              "titre": "Pour trouver un neurologue",
+              "verbatims_valides_recursif": 60,
+              "children": []
+            },
+            {
+              "id": 1292,
+              "titre": "Pour trouver un orthophoniste",
+              "verbatims_valides_recursif": 57,
+              "children": []
+            },
+            {
+              "id": 1298,
+              "titre": "Pour trouver un pédiatre",
+              "verbatims_valides_recursif": 42,
+              "children": []
+            },
+            {
+              "id": 1395,
+              "titre": "Pour trouver un ostéopathe",
+              "verbatims_valides_recursif": 13,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 657,
+          "titre": "Les délais d'attente pour prendre un rendez-vous ou avoir une place dans un établissement",
+          "verbatims_valides_recursif": 2062,
+          "children": []
+        },
+        {
+          "id": 1551,
+          "titre": "Pour une situation particulière ou un besoin d'examen",
+          "verbatims_valides_recursif": 1959,
+          "children": [
+            {
+              "id": 1456,
+              "titre": "Pour réaliser des examens",
+              "verbatims_valides_recursif": 537,
+              "children": []
+            },
+            {
+              "id": 576,
+              "titre": "Pour des soins dentaires",
+              "verbatims_valides_recursif": 495,
+              "children": []
+            },
+            {
+              "id": 589,
+              "titre": "Pour un accompagnement psy (remboursements, disponibilités)",
+              "verbatims_valides_recursif": 460,
+              "children": []
+            },
+            {
+              "id": 580,
+              "titre": "Lors de mon suivi gynécologique (grossesse, endométriose, examens, etc.)",
+              "verbatims_valides_recursif": 114,
+              "children": []
+            },
+            {
+              "id": 1613,
+              "titre": "Lors de la prise en charge de mon cancer",
+              "verbatims_valides_recursif": 94,
+              "children": []
+            },
+            {
+              "id": 1670,
+              "titre": "Pendant le COVID 19",
+              "verbatims_valides_recursif": 94,
+              "children": []
+            },
+            {
+              "id": 1627,
+              "titre": "Du fait de mon handicap",
+              "verbatims_valides_recursif": 63,
+              "children": []
+            },
+            {
+              "id": 1392,
+              "titre": "Pour des soins optiques",
+              "verbatims_valides_recursif": 56,
+              "children": []
+            },
+            {
+              "id": 1462,
+              "titre": "Lors d'un burn-out",
+              "verbatims_valides_recursif": 46,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 551,
+          "titre": "Le coût des soins (non-remboursement, dépassements d'honoraires, RAC...)",
+          "verbatims_valides_recursif": 857,
+          "children": []
+        },
+        {
+          "id": 1455,
+          "titre": "Du fait d'un désert médical",
+          "verbatims_valides_recursif": 533,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1083,
+      "titre": "Un accès aux soins pour tous, sur l'ensemble du territoire",
+      "volume": 6657,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": [
+        {
+          "id": 1572,
+          "titre": "Améliorer l'accès aux soins pour tous sur l'ensemble du territoire",
+          "verbatims_valides_recursif": 5002,
+          "children": [
+            {
+              "id": 1021,
+              "titre": "Faciliter et améliorer l'accès aux soins pour tous",
+              "verbatims_valides_recursif": 1337,
+              "children": []
+            },
+            {
+              "id": 1429,
+              "titre": "Améliorer la prise en charge de tous",
+              "verbatims_valides_recursif": 833,
+              "children": []
+            },
+            {
+              "id": 1428,
+              "titre": "Améliorer l'offre de soin sur l'ensemble du territoire (lutte contre les déserts médicaux)",
+              "verbatims_valides_recursif": 736,
+              "children": []
+            },
+            {
+              "id": 1057,
+              "titre": "Réduire les délais d'attente",
+              "verbatims_valides_recursif": 690,
+              "children": []
+            },
+            {
+              "id": 1075,
+              "titre": "Renforcer l'égalité dans l'accès à la santé",
+              "verbatims_valides_recursif": 528,
+              "children": []
+            },
+            {
+              "id": 1054,
+              "titre": "Améliorer l'accès et la prise en charge de la santé mentale",
+              "verbatims_valides_recursif": 475,
+              "children": []
+            },
+            {
+              "id": 1006,
+              "titre": "Mieux accompagner et inclure les personnes en situation de handicap",
+              "verbatims_valides_recursif": 171,
+              "children": []
+            },
+            {
+              "id": 1567,
+              "titre": "Faciliter l'accès aux spécialistes",
+              "verbatims_valides_recursif": 127,
+              "children": []
+            },
+            {
+              "id": 1476,
+              "titre": "Augmenter la disponibilité des médecins",
+              "verbatims_valides_recursif": 104,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1570,
+          "titre": "Former et augmenter le nombre de professionnels",
+          "verbatims_valides_recursif": 889,
+          "children": [
+            {
+              "id": 1018,
+              "titre": "Augmenter le nombre de médecins et de professionnels de santé",
+              "verbatims_valides_recursif": 525,
+              "children": []
+            },
+            {
+              "id": 1051,
+              "titre": "Former mieux et plus de professionnels de santé",
+              "verbatims_valides_recursif": 269,
+              "children": []
+            },
+            {
+              "id": 1475,
+              "titre": "Avoir davantage de personnel compétent",
+              "verbatims_valides_recursif": 66,
+              "children": []
+            },
+            {
+              "id": 1569,
+              "titre": "Mettre fin au numérus clausus",
+              "verbatims_valides_recursif": 29,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1629,
+          "titre": "Réduire le coût d'accès à la santé",
+          "verbatims_valides_recursif": 649,
+          "children": [
+            {
+              "id": 1017,
+              "titre": "Supprimer les dépassements d'honoraires",
+              "verbatims_valides_recursif": 209,
+              "children": []
+            },
+            {
+              "id": 1430,
+              "titre": "Améliorer le remboursement et la prise en charge financière des soins",
+              "verbatims_valides_recursif": 205,
+              "children": []
+            },
+            {
+              "id": 1628,
+              "titre": "Assurer la gratuité des soins et de l'accompagnement pour tous",
+              "verbatims_valides_recursif": 130,
+              "children": []
+            },
+            {
+              "id": 1326,
+              "titre": "Baisser le prix des mutuelles",
+              "verbatims_valides_recursif": 105,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1608,
+          "titre": "Autoriser le droit à mourir",
+          "verbatims_valides_recursif": 117,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1650,
+      "titre": "Je me suis senti soutenu par les professionnels de santé",
+      "volume": 6657,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": [
+        {
+          "id": 448,
+          "titre": "Par mon médecin traitant / généraliste",
+          "verbatims_valides_recursif": 4112,
+          "children": []
+        },
+        {
+          "id": 566,
+          "titre": "Par un spécialiste",
+          "verbatims_valides_recursif": 1377,
+          "children": []
+        },
+        {
+          "id": 519,
+          "titre": "Par le personnel paramédical et de soins (infirmières, sage-femmes, kinésithérapeutes, orthophonistes…)",
+          "verbatims_valides_recursif": 665,
+          "children": []
+        },
+        {
+          "id": 1286,
+          "titre": "Par un pharmacien, un laboratoire",
+          "verbatims_valides_recursif": 251,
+          "children": []
+        },
+        {
+          "id": 1677,
+          "titre": "Par les médecines douces / alternatives (ostéo, naturo…)",
+          "verbatims_valides_recursif": 169,
+          "children": []
+        },
+        {
+          "id": 436,
+          "titre": "Par des professionnels libéraux",
+          "verbatims_valides_recursif": 51,
+          "children": []
+        },
+        {
+          "id": 1347,
+          "titre": "Par la médecine du travail",
+          "verbatims_valides_recursif": 32,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1632,
+      "titre": "La préservation du modèle de protection sociale et des valeurs qu'elle transpose",
+      "volume": 6143,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": [
+        {
+          "id": 1090,
+          "titre": "Faire vivre les valeurs de la protection sociale (solidarité, égalité, etc.) et recentrer la société sur l'humain",
+          "verbatims_valides_recursif": 2782,
+          "children": [
+            {
+              "id": 1261,
+              "titre": "Renforcer la solidarité",
+              "verbatims_valides_recursif": 786,
+              "children": []
+            },
+            {
+              "id": 1173,
+              "titre": "Développer le respect, la bienveillance et l'écoute",
+              "verbatims_valides_recursif": 642,
+              "children": []
+            },
+            {
+              "id": 1052,
+              "titre": "Préserver le lien social et remettre l'humain au coeur de la société",
+              "verbatims_valides_recursif": 569,
+              "children": []
+            },
+            {
+              "id": 1030,
+              "titre": "Vivre dans un monde apaisé et serein",
+              "verbatims_valides_recursif": 256,
+              "children": []
+            },
+            {
+              "id": 1079,
+              "titre": "Lutter contre l'individualisme, l'égoïsme",
+              "verbatims_valides_recursif": 211,
+              "children": []
+            },
+            {
+              "id": 1071,
+              "titre": "Vivre longtemps en bonne santé",
+              "verbatims_valides_recursif": 160,
+              "children": []
+            },
+            {
+              "id": 1011,
+              "titre": "Réduire les inégalités sociales et favoriser la justice sociale",
+              "verbatims_valides_recursif": 158,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1081,
+          "titre": "Préserver le modèle de protection sociale tel qu'il a été conçu",
+          "verbatims_valides_recursif": 2517,
+          "children": [
+            {
+              "id": 1015,
+              "titre": "Préserver notre système de protection sociale",
+              "verbatims_valides_recursif": 1893,
+              "children": []
+            },
+            {
+              "id": 1077,
+              "titre": "Améliorer la prise de conscience de la chance d'avoir ce système",
+              "verbatims_valides_recursif": 311,
+              "children": []
+            },
+            {
+              "id": 1012,
+              "titre": "Continuer à cultiver la solidarité entre générations",
+              "verbatims_valides_recursif": 185,
+              "children": []
+            },
+            {
+              "id": 1457,
+              "titre": "Revenir à l'esprit qui prévalait lors de la création de la sécurité sociale",
+              "verbatims_valides_recursif": 95,
+              "children": []
+            },
+            {
+              "id": 1472,
+              "titre": "Augmenter le taux de natalité",
+              "verbatims_valides_recursif": 32,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1636,
+          "titre": "Limiter la privatisation et la financiarisation du système et pérenniser la souveraineté nationale",
+          "verbatims_valides_recursif": 844,
+          "children": [
+            {
+              "id": 1069,
+              "titre": "Limiter la financiarisation de la santé, le capitalisme, la recherche du profit, la lucrativité",
+              "verbatims_valides_recursif": 604,
+              "children": []
+            },
+            {
+              "id": 1068,
+              "titre": "Stopper les lobbys et leurs intérêts",
+              "verbatims_valides_recursif": 206,
+              "children": []
+            },
+            {
+              "id": 1335,
+              "titre": "Relocaliser en France la fabrication de médicaments pour être souverains",
+              "verbatims_valides_recursif": 34,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": 1651,
+      "titre": "Dans des moments-clé et pathologies",
+      "volume": 5982,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": [
+        {
+          "id": 522,
+          "titre": "Lors d'une hospitalisation ou une intervention chirurgicale (opération)",
+          "verbatims_valides_recursif": 2274,
+          "children": []
+        },
+        {
+          "id": 523,
+          "titre": "Pour une maladie grave, chronique",
+          "verbatims_valides_recursif": 1574,
+          "children": []
+        },
+        {
+          "id": 1680,
+          "titre": "Pour une urgence vitale ou un accident (avc, infarctus, chute…)",
+          "verbatims_valides_recursif": 935,
+          "children": []
+        },
+        {
+          "id": 1678,
+          "titre": "Pour la maternité, parentalité",
+          "verbatims_valides_recursif": 892,
+          "children": []
+        },
+        {
+          "id": 1348,
+          "titre": "Pendant le Covid",
+          "verbatims_valides_recursif": 95,
+          "children": []
+        },
+        {
+          "id": 1685,
+          "titre": "Pour une fin de vie",
+          "verbatims_valides_recursif": 92,
+          "children": []
+        },
+        {
+          "id": 1681,
+          "titre": "Pour ma santé mentale",
+          "verbatims_valides_recursif": 89,
+          "children": []
+        },
+        {
+          "id": 1352,
+          "titre": "Pour un problème de sommeil",
+          "verbatims_valides_recursif": 31,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1635,
+      "titre": "Une vision systémique de la santé",
+      "volume": 5967,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": [
+        {
+          "id": 1089,
+          "titre": "Développer le modèle préventif",
+          "verbatims_valides_recursif": 3269,
+          "children": [
+            {
+              "id": 1007,
+              "titre": "Renforcer le financement et les actions de prévention",
+              "verbatims_valides_recursif": 1143,
+              "children": []
+            },
+            {
+              "id": 1005,
+              "titre": "Avoir une meilleure qualité et hygiène de vie (sport, alimentation, équilibre, etc.)",
+              "verbatims_valides_recursif": 893,
+              "children": []
+            },
+            {
+              "id": 1170,
+              "titre": "Sensibiliser et éduquer les jeunes à mieux prendre soin de sa santé (à l'école)",
+              "verbatims_valides_recursif": 484,
+              "children": []
+            },
+            {
+              "id": 1085,
+              "titre": "Développer l'éducation à la santé",
+              "verbatims_valides_recursif": 335,
+              "children": []
+            },
+            {
+              "id": 1064,
+              "titre": "Lutter contre les addictions (drogues, tabac…)",
+              "verbatims_valides_recursif": 270,
+              "children": []
+            },
+            {
+              "id": 1056,
+              "titre": "Limiter les réseaux sociaux",
+              "verbatims_valides_recursif": 144,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1082,
+          "titre": "Réduire les impacts de l'environnement sur la santé",
+          "verbatims_valides_recursif": 2620,
+          "children": [
+            {
+              "id": 1087,
+              "titre": "Préserver et respecter l'environnement pour réduire l'impact sur la santé",
+              "verbatims_valides_recursif": 1217,
+              "children": []
+            },
+            {
+              "id": 1060,
+              "titre": "Réduire la pollution",
+              "verbatims_valides_recursif": 496,
+              "children": []
+            },
+            {
+              "id": 1004,
+              "titre": "Diminuer les maladies chroniques (telles que les cancers)",
+              "verbatims_valides_recursif": 354,
+              "children": []
+            },
+            {
+              "id": 1058,
+              "titre": "Lutter contre le dérèglement climatique",
+              "verbatims_valides_recursif": 280,
+              "children": []
+            },
+            {
+              "id": 1062,
+              "titre": "Interdire ou limiter l'usage des pesticides, des perturbateurs endocriniens et du plastique",
+              "verbatims_valides_recursif": 273,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1829,
+          "titre": "Renforcer l'accès et rembourser les médecines douces et alternatives (prouvée ou non-prouvée scientifiquement)",
+          "verbatims_valides_recursif": 78,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 914,
+      "titre": "Maîtriser les dépenses et lutter contre le gaspillage",
+      "volume": 4726,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 684,
+          "titre": "Mieux contrôler les fraudes",
+          "verbatims_valides_recursif": 1671,
+          "children": []
+        },
+        {
+          "id": 1046,
+          "titre": "Responsabiliser les citoyens et professionnels",
+          "verbatims_valides_recursif": 966,
+          "children": []
+        },
+        {
+          "id": 1836,
+          "titre": "Délivrer des médicaments à l'unité",
+          "verbatims_valides_recursif": 775,
+          "children": []
+        },
+        {
+          "id": 698,
+          "titre": "Renforcer les contrôles des arrêts maladie",
+          "verbatims_valides_recursif": 516,
+          "children": []
+        },
+        {
+          "id": 756,
+          "titre": "Mieux maîtriser les dépenses de santé",
+          "verbatims_valides_recursif": 498,
+          "children": []
+        },
+        {
+          "id": 849,
+          "titre": "Dérembourser les soins et médecines \"de confort\"(médecine douce, cure thermale, etc..)",
+          "verbatims_valides_recursif": 217,
+          "children": []
+        },
+        {
+          "id": 1834,
+          "titre": "Sensibiliser au prix des soins",
+          "verbatims_valides_recursif": 56,
+          "children": []
+        },
+        {
+          "id": 1838,
+          "titre": "Arrêter le gaspillage  des ressources",
+          "verbatims_valides_recursif": 27,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 563,
+      "titre": "Je me suis senti soutenu dans des structures et lieux de soins",
+      "volume": 4612,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": [
+        {
+          "id": 446,
+          "titre": "À l'hôpital public",
+          "verbatims_valides_recursif": 2623,
+          "children": []
+        },
+        {
+          "id": 567,
+          "titre": "En clinique ou à l'hôpital privé",
+          "verbatims_valides_recursif": 890,
+          "children": []
+        },
+        {
+          "id": 1676,
+          "titre": "Par les services d'urgence",
+          "verbatims_valides_recursif": 716,
+          "children": []
+        },
+        {
+          "id": 1288,
+          "titre": "Au sein d'un cabinet médical ou d'une maison de santé",
+          "verbatims_valides_recursif": 383,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1639,
+      "titre": "Le financement de la protection sociale et du système de santé et d'accompagnement",
+      "volume": 4044,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": [
+        {
+          "id": 1640,
+          "titre": "Maîtriser les dépenses de santé, en rendant le système plus efficient",
+          "verbatims_valides_recursif": 2072,
+          "children": [
+            {
+              "id": 1092,
+              "titre": "Responsabiliser les patients et les professionnels et lutter contre la surconsommation des médicaments et des soins",
+              "verbatims_valides_recursif": 892,
+              "children": []
+            },
+            {
+              "id": 1164,
+              "titre": "Lutter contre les fraudes et l'assistanat (renforcer les contrôles)",
+              "verbatims_valides_recursif": 709,
+              "children": []
+            },
+            {
+              "id": 1573,
+              "titre": "Retrouver un système et efficace",
+              "verbatims_valides_recursif": 278,
+              "children": []
+            },
+            {
+              "id": 1433,
+              "titre": "Mieux gérer l’argent public",
+              "verbatims_valides_recursif": 193,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1088,
+          "titre": "Augmenter les moyens dédiés à la santé et à l'accompagnement",
+          "verbatims_valides_recursif": 1468,
+          "children": [
+            {
+              "id": 1066,
+              "titre": "Investir dans la recherche",
+              "verbatims_valides_recursif": 479,
+              "children": []
+            },
+            {
+              "id": 1076,
+              "titre": "Augmenter les budgets de la santé et renforcer la volonté politique",
+              "verbatims_valides_recursif": 430,
+              "children": []
+            },
+            {
+              "id": 1169,
+              "titre": "Valoriser et développer le service public (hôpital public) et y accorder plus de moyens",
+              "verbatims_valides_recursif": 278,
+              "children": []
+            },
+            {
+              "id": 1080,
+              "titre": "Améliorer la prise en charge du vieillissement",
+              "verbatims_valides_recursif": 206,
+              "children": []
+            },
+            {
+              "id": 1435,
+              "titre": "Augmenter la fiscalité dédié à la protection sociale et au système de santé (taxer les hauts revenus, les entreprises, les produits nocifs, etc.)",
+              "verbatims_valides_recursif": 75,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1078,
+          "titre": "Équilibrer le budget de la protection sociale et pérenniser le système pour la génération future",
+          "verbatims_valides_recursif": 460,
+          "children": []
+        },
+        {
+          "id": 1434,
+          "titre": "Réduire les taxes (des citoyens, mutuelles, entreprises et professionnels)",
+          "verbatims_valides_recursif": 44,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1452,
+      "titre": "Pour être soigné dans certains endroits",
+      "volume": 3051,
+      "analysis_id": 342,
+      "analysis_titre": "Analysis - 342",
+      "children": [
+        {
+          "id": 1446,
+          "titre": "Lors d'un passage à l'hôpital",
+          "verbatims_valides_recursif": 1428,
+          "children": []
+        },
+        {
+          "id": 552,
+          "titre": "Lors d'un passage aux urgences",
+          "verbatims_valides_recursif": 1288,
+          "children": []
+        },
+        {
+          "id": 1296,
+          "titre": "Dans une clinique privée",
+          "verbatims_valides_recursif": 264,
+          "children": []
+        },
+        {
+          "id": 1703,
+          "titre": "À la MDPH (difficulté d'accès, montage des dossiers complexes, délais, etc.)",
+          "verbatims_valides_recursif": 35,
+          "children": []
+        },
+        {
+          "id": 1346,
+          "titre": "En CMP (surcharge)",
+          "verbatims_valides_recursif": 23,
+          "children": []
+        },
+        {
+          "id": 1394,
+          "titre": "Lors d'un passage dans un service ou chez un spécialiste (urologue)",
+          "verbatims_valides_recursif": 13,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 716,
+      "titre": "Renforcer la prévention",
+      "volume": 2329,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 703,
+          "titre": "Développer la prévention",
+          "verbatims_valides_recursif": 1158,
+          "children": []
+        },
+        {
+          "id": 690,
+          "titre": "Inciter à pratiquer une activité physique",
+          "verbatims_valides_recursif": 252,
+          "children": []
+        },
+        {
+          "id": 905,
+          "titre": "Lutter contre les pesticides et la pollution",
+          "verbatims_valides_recursif": 192,
+          "children": []
+        },
+        {
+          "id": 739,
+          "titre": "Favoriser une alimentation plus saine",
+          "verbatims_valides_recursif": 191,
+          "children": []
+        },
+        {
+          "id": 719,
+          "titre": "Lutter contre les produits addictifs",
+          "verbatims_valides_recursif": 168,
+          "children": []
+        },
+        {
+          "id": 896,
+          "titre": "Rembourser l'ensemble des soins et médicaments (psychologie, ostéopathie, médecine douce, etc.)",
+          "verbatims_valides_recursif": 101,
+          "children": []
+        },
+        {
+          "id": 1043,
+          "titre": "Communiquer et sensibiliser sur les comportements à risques",
+          "verbatims_valides_recursif": 77,
+          "children": []
+        },
+        {
+          "id": 955,
+          "titre": "Renforcer ou arrêter les campagnes de vaccination",
+          "verbatims_valides_recursif": 75,
+          "children": []
+        },
+        {
+          "id": 741,
+          "titre": "Renforcer les contrôles et dépistages (cancer...)",
+          "verbatims_valides_recursif": 67,
+          "children": []
+        },
+        {
+          "id": 894,
+          "titre": "Améliorer les conditions de travail et prévenir le stress",
+          "verbatims_valides_recursif": 48,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 915,
+      "titre": "Garantir l'accès aux soins pour toutes et tous",
+      "volume": 2201,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 865,
+          "titre": "Contraindre l'installation et le choix des pratiques des professionnels de santé",
+          "verbatims_valides_recursif": 900,
+          "children": []
+        },
+        {
+          "id": 697,
+          "titre": "Supprimer les dépassements d'honoraires (secteurs 2 et 3)",
+          "verbatims_valides_recursif": 423,
+          "children": []
+        },
+        {
+          "id": 712,
+          "titre": "Désengorger les urgences",
+          "verbatims_valides_recursif": 353,
+          "children": []
+        },
+        {
+          "id": 700,
+          "titre": "Améliorer l'accès aux soins",
+          "verbatims_valides_recursif": 252,
+          "children": []
+        },
+        {
+          "id": 701,
+          "titre": "Faciliter l'accès à un médecin traitant (dont suppression)",
+          "verbatims_valides_recursif": 141,
+          "children": []
+        },
+        {
+          "id": 999,
+          "titre": "Réduire les délais d'attente",
+          "verbatims_valides_recursif": 116,
+          "children": []
+        },
+        {
+          "id": 1362,
+          "titre": "Réduire les cotisations et le coût pour les travailleurs",
+          "verbatims_valides_recursif": 12,
+          "children": []
+        },
+        {
+          "id": 1830,
+          "titre": "Avoir des soins accessibles aux personnes pauvres",
+          "verbatims_valides_recursif": 4,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 916,
+      "titre": "Revaloriser les métiers de la santé, du social et du médico-social",
+      "volume": 2090,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 724,
+          "titre": "Augmenter les effectifs et la formation des professionnels de santé",
+          "verbatims_valides_recursif": 1167,
+          "children": []
+        },
+        {
+          "id": 759,
+          "titre": "Mieux rémunérer les professionnels",
+          "verbatims_valides_recursif": 395,
+          "children": []
+        },
+        {
+          "id": 688,
+          "titre": "Mieux valoriser les métiers",
+          "verbatims_valides_recursif": 244,
+          "children": []
+        },
+        {
+          "id": 732,
+          "titre": "Améliorer les conditions de travail des professions du social et médico-social",
+          "verbatims_valides_recursif": 154,
+          "children": []
+        },
+        {
+          "id": 911,
+          "titre": "Écouter davantage les patients",
+          "verbatims_valides_recursif": 126,
+          "children": []
+        },
+        {
+          "id": 1832,
+          "titre": "Ne pas remplacer les professionnels par des robots",
+          "verbatims_valides_recursif": 3,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 518,
+      "titre": "Je me suis senti soutenu dans la qualité du suivi et de la prise en charge",
+      "volume": 1965,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": [
+        {
+          "id": 1101,
+          "titre": "Dans la compétence et l'efficacité",
+          "verbatims_valides_recursif": 1077,
+          "children": []
+        },
+        {
+          "id": 437,
+          "titre": "Dans l'écoute, la bienveillance qui m'a été accordée",
+          "verbatims_valides_recursif": 730,
+          "children": []
+        },
+        {
+          "id": 513,
+          "titre": "Dans la fluidité du parcours (accueil, orientation, coordination)",
+          "verbatims_valides_recursif": 158,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 909,
+      "titre": "Réajuster le financement",
+      "volume": 1864,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 1123,
+          "titre": "Augmenter les cotisations et impôts et réduire les exonérations",
+          "verbatims_valides_recursif": 382,
+          "children": []
+        },
+        {
+          "id": 757,
+          "titre": "Augmenter les budgets de santé",
+          "verbatims_valides_recursif": 365,
+          "children": []
+        },
+        {
+          "id": 704,
+          "titre": "Taxer les hauts revenus, les pollueurs, les plus riches",
+          "verbatims_valides_recursif": 291,
+          "children": []
+        },
+        {
+          "id": 910,
+          "titre": "Augmenter les financements des hôpitaux publics",
+          "verbatims_valides_recursif": 281,
+          "children": []
+        },
+        {
+          "id": 895,
+          "titre": "Taxer les grandes entreprises, les pollueurs",
+          "verbatims_valides_recursif": 245,
+          "children": []
+        },
+        {
+          "id": 1039,
+          "titre": "Augmenter le reste à charge",
+          "verbatims_valides_recursif": 149,
+          "children": []
+        },
+        {
+          "id": 1267,
+          "titre": "Faire participer l’ensemble de la population",
+          "verbatims_valides_recursif": 100,
+          "children": []
+        },
+        {
+          "id": 990,
+          "titre": "Créer une taxe sur le numérique, les robots et l'IA",
+          "verbatims_valides_recursif": 51,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 917,
+      "titre": "Réorganiser le système de santé",
+      "volume": 1790,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 691,
+          "titre": "Simplifier les démarches administratives",
+          "verbatims_valides_recursif": 750,
+          "children": []
+        },
+        {
+          "id": 708,
+          "titre": "Aller vers le 100% Sécu  (supprimer les mutuelles et complémentaires santé)",
+          "verbatims_valides_recursif": 722,
+          "children": []
+        },
+        {
+          "id": 861,
+          "titre": "Revoir le rôle et la participation des mutuelles",
+          "verbatims_valides_recursif": 122,
+          "children": []
+        },
+        {
+          "id": 709,
+          "titre": "Réorganiser ou supprimer le système des ARS",
+          "verbatims_valides_recursif": 94,
+          "children": []
+        },
+        {
+          "id": 717,
+          "titre": "Améliorer la coordination entre acteurs",
+          "verbatims_valides_recursif": 58,
+          "children": []
+        },
+        {
+          "id": 1047,
+          "titre": "Renforcer la collaboration public / privé",
+          "verbatims_valides_recursif": 30,
+          "children": []
+        },
+        {
+          "id": 1037,
+          "titre": "Surveiller et encadrer l'utilisation de Doctolib",
+          "verbatims_valides_recursif": 14,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 550,
+      "titre": "Dans la qualité de la prise en charge",
+      "volume": 1711,
+      "analysis_id": 342,
+      "analysis_titre": "Analysis - 342",
+      "children": [
+        {
+          "id": 575,
+          "titre": "À cause d'une errance médicale ou d'un mauvais diagnostic",
+          "verbatims_valides_recursif": 393,
+          "children": []
+        },
+        {
+          "id": 1443,
+          "titre": "À cause d'un manque de suivi",
+          "verbatims_valides_recursif": 326,
+          "children": []
+        },
+        {
+          "id": 1453,
+          "titre": "Les délais d'attente pendant les visites médicales, particulièrement aux urgences",
+          "verbatims_valides_recursif": 310,
+          "children": []
+        },
+        {
+          "id": 586,
+          "titre": "À cause d'un manque d'écoute et parfois d'un traitement ressenti comme inhumain",
+          "verbatims_valides_recursif": 225,
+          "children": []
+        },
+        {
+          "id": 630,
+          "titre": "À cause d'un manque de compétences et parfois d'un refus de soin",
+          "verbatims_valides_recursif": 125,
+          "children": []
+        },
+        {
+          "id": 1448,
+          "titre": "Du fait d'un manque de personnel et de services débordés",
+          "verbatims_valides_recursif": 109,
+          "children": []
+        },
+        {
+          "id": 1630,
+          "titre": "Dans la gestion administrative",
+          "verbatims_valides_recursif": 108,
+          "children": []
+        },
+        {
+          "id": 1002,
+          "titre": "Le manque d'explications ou d'informations, d'accès aux résultats",
+          "verbatims_valides_recursif": 107,
+          "children": []
+        },
+        {
+          "id": 1449,
+          "titre": "Par manque de matériel",
+          "verbatims_valides_recursif": 8,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1341,
+      "titre": "Revoir le périmètre de la protection sociale",
+      "volume": 1441,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 714,
+          "titre": "Supprimer l'AME",
+          "verbatims_valides_recursif": 590,
+          "children": []
+        },
+        {
+          "id": 695,
+          "titre": "Supprimer le tiers-payant, la CMU, le \"tout gratuit\"",
+          "verbatims_valides_recursif": 393,
+          "children": []
+        },
+        {
+          "id": 887,
+          "titre": "Réserver la protection sociale aux seuls cotisants",
+          "verbatims_valides_recursif": 241,
+          "children": []
+        },
+        {
+          "id": 1553,
+          "titre": "Réformer le système des retraites (reculer ou abaisser l'âge de départ, suppression âge légal…)",
+          "verbatims_valides_recursif": 94,
+          "children": []
+        },
+        {
+          "id": 1252,
+          "titre": "Privatiser l'assurance maladie",
+          "verbatims_valides_recursif": 45,
+          "children": []
+        },
+        {
+          "id": 996,
+          "titre": "Mettre en place un système par capitalisation",
+          "verbatims_valides_recursif": 41,
+          "children": []
+        },
+        {
+          "id": 991,
+          "titre": "Légaliser le droit à mourir dans la dignité",
+          "verbatims_valides_recursif": 27,
+          "children": []
+        },
+        {
+          "id": 886,
+          "titre": "Créer une sécurité sociale alimentaire",
+          "verbatims_valides_recursif": 10,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 561,
+      "titre": "Je me suis senti soutenu par l'organisation du système de protection sociale",
+      "volume": 1080,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": [
+        {
+          "id": 569,
+          "titre": "Par des dispositifs de prévention, de dépistage (coloscopie, mammographie, ...) et de vaccination",
+          "verbatims_valides_recursif": 577,
+          "children": []
+        },
+        {
+          "id": 1652,
+          "titre": "Je me sens soutenu partout, particulièrement dans les grandes villes",
+          "verbatims_valides_recursif": 289,
+          "children": []
+        },
+        {
+          "id": 875,
+          "titre": "Pour la prise en charge financière, l'accès au remboursement rapidement",
+          "verbatims_valides_recursif": 214,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 570,
+      "titre": "Je n'ai pas rencontré de difficultés",
+      "volume": 1069,
+      "analysis_id": 342,
+      "analysis_titre": "Analysis - 342",
+      "children": []
+    },
+    {
+      "group_id": 1644,
+      "titre": "L'organisation et la gestion des professionnels de santé",
+      "volume": 1038,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": [
+        {
+          "id": 1645,
+          "titre": "Améliorer les conditions et la valorisation des professionnels de santé",
+          "verbatims_valides_recursif": 755,
+          "children": [
+            {
+              "id": 1431,
+              "titre": "Renforcer la reconnaissance des professionnels de santé",
+              "verbatims_valides_recursif": 606,
+              "children": []
+            },
+            {
+              "id": 1093,
+              "titre": "Améliorer les conditions de travail  des professionnels",
+              "verbatims_valides_recursif": 149,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1641,
+          "titre": "Améliorer l'organisation du système",
+          "verbatims_valides_recursif": 283,
+          "children": [
+            {
+              "id": 1324,
+              "titre": "Simplifier les démarches administratives",
+              "verbatims_valides_recursif": 224,
+              "children": []
+            },
+            {
+              "id": 1325,
+              "titre": "Améliorer la coordination",
+              "verbatims_valides_recursif": 59,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": 568,
+      "titre": "Je ne me suis pas senti.e soutenu pour me faire soigner ou être accompagné",
+      "volume": 1019,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": []
+    },
+    {
+      "group_id": 1842,
+      "titre": "Préserver le caractère public et non lucratif du système",
+      "volume": 946,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 696,
+          "titre": "Renouer avec les valeurs fondatrices",
+          "verbatims_valides_recursif": 454,
+          "children": []
+        },
+        {
+          "id": 713,
+          "titre": "Limiter la privatisation et la financiarisation des services publics",
+          "verbatims_valides_recursif": 204,
+          "children": []
+        },
+        {
+          "id": 918,
+          "titre": "Réduire les profits et le pouvoir des laboratoires pharmaceutiques (lobbies)",
+          "verbatims_valides_recursif": 194,
+          "children": []
+        },
+        {
+          "id": 1831,
+          "titre": "Cesser de considérer la santé comme une entreprise qui devrait être rentable",
+          "verbatims_valides_recursif": 33,
+          "children": []
+        },
+        {
+          "id": 1121,
+          "titre": "Ne plus considérer les hôpitaux comme des entreprises",
+          "verbatims_valides_recursif": 32,
+          "children": []
+        },
+        {
+          "id": 1833,
+          "titre": "Sortir de la logique de profit, de bénéfice, de rentabilité",
+          "verbatims_valides_recursif": 29,
+          "children": []
+        },
+        {
+          "id": 1342,
+          "titre": "Lutter contre la financiarisation et la privatisation du système",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 694,
+      "titre": "Adapter la prise en charge",
+      "volume": 432,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 710,
+          "titre": "Améliorer la prise en charge en santé mentale",
+          "verbatims_valides_recursif": 168,
+          "children": []
+        },
+        {
+          "id": 1133,
+          "titre": "Améliorer l'accompagnement et le suivi des patients",
+          "verbatims_valides_recursif": 154,
+          "children": []
+        },
+        {
+          "id": 1552,
+          "titre": "Mieux former les médecins aux problèmes spécifiques des femmes",
+          "verbatims_valides_recursif": 76,
+          "children": []
+        },
+        {
+          "id": 867,
+          "titre": "Renforcer l'aide et l'accompagnement des aidants",
+          "verbatims_valides_recursif": 34,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1643,
+      "titre": "La refonte du système de protection sociale et de ses principes",
+      "volume": 361,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": [
+        {
+          "id": 1642,
+          "titre": "Restreindre l'accès à la protection sociale aux seuls résidents français et aux cotisants",
+          "verbatims_valides_recursif": 273,
+          "children": [
+            {
+              "id": 1474,
+              "titre": "Arrêter de rembourser les soins pour les non-résidents,  non-français",
+              "verbatims_valides_recursif": 203,
+              "children": []
+            },
+            {
+              "id": 1478,
+              "titre": "Restreindre l'accès à la protection sociale à ceux qui cotisent (supprimer l'AME et la CMU)",
+              "verbatims_valides_recursif": 70,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 1637,
+          "titre": "Faire évoluer le modèle économique de la protection sociale",
+          "verbatims_valides_recursif": 88,
+          "children": [
+            {
+              "id": 1427,
+              "titre": "Organiser le modèle autour du 100% sécu et supprimer les mutuelles et autres complémentaires",
+              "verbatims_valides_recursif": 65,
+              "children": []
+            },
+            {
+              "id": 1473,
+              "titre": "Refondre le système",
+              "verbatims_valides_recursif": 23,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": 1338,
+      "titre": "Développer le numérique et la recherche",
+      "volume": 345,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 907,
+          "titre": "Investir davantage dans la recherche publique et mieux encadrer la recherche privée",
+          "verbatims_valides_recursif": 223,
+          "children": []
+        },
+        {
+          "id": 889,
+          "titre": "Déployer l'IA pour mieux accompagner les professionnels",
+          "verbatims_valides_recursif": 64,
+          "children": []
+        },
+        {
+          "id": 1250,
+          "titre": "Systématiser  l'utilisation des outils numériques et de \"mon espace santé\"",
+          "verbatims_valides_recursif": 37,
+          "children": []
+        },
+        {
+          "id": 1038,
+          "titre": "Favoriser la téléconsultation",
+          "verbatims_valides_recursif": 21,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 913,
+      "titre": "Améliorer la gouvernance",
+      "volume": 311,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 1130,
+          "titre": "Renforcer la volonté politique",
+          "verbatims_valides_recursif": 137,
+          "children": []
+        },
+        {
+          "id": 1125,
+          "titre": "Renforcer la démocratie en santé",
+          "verbatims_valides_recursif": 86,
+          "children": []
+        },
+        {
+          "id": 1137,
+          "titre": "Renforcer l'autonomie des professionnels de santé et leur place dans la gouvernance",
+          "verbatims_valides_recursif": 63,
+          "children": []
+        },
+        {
+          "id": 1110,
+          "titre": "Améliorer la transparence du système (mutuelle, budget, etc..)",
+          "verbatims_valides_recursif": 25,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1648,
+      "titre": "Je ne sais pas, je n'ai plus d'espoir",
+      "volume": 279,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": [
+        {
+          "id": 1610,
+          "titre": "Bon courage, bonne chance",
+          "verbatims_valides_recursif": 146,
+          "children": []
+        },
+        {
+          "id": 1646,
+          "titre": "Je n'ai plus d'espoir",
+          "verbatims_valides_recursif": 83,
+          "children": []
+        },
+        {
+          "id": 1647,
+          "titre": "Je ne sais pas",
+          "verbatims_valides_recursif": 50,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 341,
+      "titre": "Autre",
+      "volume": 258,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": []
+    },
+    {
+      "group_id": 1339,
+      "titre": "Adapter le système au vieillissement",
+      "volume": 243,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": [
+        {
+          "id": 997,
+          "titre": "Développer les soins à domicile",
+          "verbatims_valides_recursif": 77,
+          "children": []
+        },
+        {
+          "id": 994,
+          "titre": "Anticiper les évolutions démographiques et le vieillissement",
+          "verbatims_valides_recursif": 71,
+          "children": []
+        },
+        {
+          "id": 754,
+          "titre": "Améliorer les conditions de vie en Ehpad",
+          "verbatims_valides_recursif": 51,
+          "children": []
+        },
+        {
+          "id": 1036,
+          "titre": "Accompagner la dépendance et la perte d'autonomie",
+          "verbatims_valides_recursif": 44,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 1290,
+      "titre": "Oui",
+      "volume": 158,
+      "analysis_id": 342,
+      "analysis_titre": "Analysis - 342",
+      "children": []
+    },
+    {
+      "group_id": 683,
+      "titre": "Autre",
+      "volume": 153,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": []
+    },
+    {
+      "group_id": 342,
+      "titre": "Autre",
+      "volume": 123,
+      "analysis_id": 342,
+      "analysis_titre": "Analysis - 342",
+      "children": []
+    },
+    {
+      "group_id": 1050,
+      "titre": "Aucune idée",
+      "volume": 45,
+      "analysis_id": 437,
+      "analysis_titre": "Vos idées",
+      "children": []
+    },
+    {
+      "group_id": 1520,
+      "titre": "Je me suis senti soutenu par mon entourage",
+      "volume": 23,
+      "analysis_id": 341,
+      "analysis_titre": "Analysis - 341",
+      "children": []
+    },
+    {
+      "group_id": 827,
+      "titre": "Autre",
+      "volume": 20,
+      "analysis_id": 439,
+      "analysis_titre": "Un voeu, un espoir pour les générations futures",
+      "children": []
+    },
+    {
+      "group_id": 974,
+      "titre": "Créer un compte épargne santé",
+      "volume": 0,
+      "analysis_id": 420,
+      "analysis_titre": "Analysis - 420",
+      "children": []
+    },
+    {
+      "group_id": 975,
+      "titre": "QUE PERDURE NOTRE SYSTEME DE SANTE",
+      "volume": 0,
+      "analysis_id": 420,
+      "analysis_titre": "Analysis - 420",
+      "children": [
+        {
+          "id": 976,
+          "titre": "QUE PERDURE NOTRE SYSTEME DE SANTE",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        },
+        {
+          "id": 977,
+          "titre": "le respect de notre environnement",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 978,
+      "titre": "Acces aux soins facilités",
+      "volume": 0,
+      "analysis_id": 420,
+      "analysis_titre": "Analysis - 420",
+      "children": [
+        {
+          "id": 979,
+          "titre": "Prendre soin de la planète",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        },
+        {
+          "id": 980,
+          "titre": "Acces aux soins facilités",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        },
+        {
+          "id": 981,
+          "titre": "améliorer la prise en charge du vieillissement",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 982,
+      "titre": "santé mentale",
+      "volume": 0,
+      "analysis_id": 420,
+      "analysis_titre": "Analysis - 420",
+      "children": [
+        {
+          "id": 983,
+          "titre": "santé mentale",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        },
+        {
+          "id": 984,
+          "titre": "Redonner un sens au travail",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 985,
+      "titre": "prévention, sensibilisation",
+      "volume": 0,
+      "analysis_id": 420,
+      "analysis_titre": "Analysis - 420",
+      "children": [
+        {
+          "id": 986,
+          "titre": "prévention, sensibilisation",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        },
+        {
+          "id": 987,
+          "titre": "pérenniser notre système de protection sociale",
+          "verbatims_valides_recursif": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "group_id": 420,
+      "titre": "Autre",
+      "volume": 0,
+      "analysis_id": 420,
+      "analysis_titre": "Analysis - 420",
+      "children": []
+    }
+  ],
+  "keywords_top": [],
+  "verbatims_sample": {},
+  "questions": [
+    {
+      "q_num": 14,
+      "text": "Où vous vous êtes senti pleinement soutenu...",
+      "public": "citoyens",
+      "context_ids": [
+        361
+      ],
+      "analysis_ids": [
+        341
+      ]
+    },
+    {
+      "q_num": 16,
+      "text": "Où vous avez rencontré des difficultés...",
+      "public": "citoyens",
+      "context_ids": [
+        362
+      ],
+      "analysis_ids": [
+        342
+      ]
+    },
+    {
+      "q_num": 46,
+      "text": "Vos idées (citoyens)",
+      "public": "citoyens",
+      "context_ids": [
+        396
+      ],
+      "analysis_ids": [
+        437
+      ]
+    },
+    {
+      "q_num": 47,
+      "text": "Un vœu, un espoir pour les générations futures (citoyens)",
+      "public": "citoyens",
+      "context_ids": [
+        397
+      ],
+      "analysis_ids": [
+        439
+      ]
+    },
+    {
+      "q_num": 84,
+      "text": "Vos idées (professionnels)",
+      "public": "professionnels",
+      "context_ids": [
+        439
+      ],
+      "analysis_ids": [
+        437
+      ]
+    },
+    {
+      "q_num": 85,
+      "text": "Un vœu, un espoir pour les générations futures (professionnels)",
+      "public": "professionnels",
+      "context_ids": [
+        440
+      ],
+      "analysis_ids": [
+        420,
+        439
+      ]
+    }
+  ],
+  "extraction_mode": "sample"
+}

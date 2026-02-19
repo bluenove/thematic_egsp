@@ -1,0 +1,211 @@
+{
+  "tfidf": {
+    "n_features": 500,
+    "top_terms": [
+      {
+        "term": "manque",
+        "score": 2009.6
+      },
+      {
+        "term": "patients",
+        "score": 918.92
+      },
+      {
+        "term": "travail",
+        "score": 906.47
+      },
+      {
+        "term": "temps",
+        "score": 804.69
+      },
+      {
+        "term": "reconnaissance",
+        "score": 721.4
+      },
+      {
+        "term": "charge",
+        "score": 690.25
+      },
+      {
+        "term": "soins",
+        "score": 657.15
+      },
+      {
+        "term": "santé",
+        "score": 640.06
+      },
+      {
+        "term": "moyens",
+        "score": 580.3
+      },
+      {
+        "term": "rémunération",
+        "score": 540.84
+      },
+      {
+        "term": "salaire",
+        "score": 534.31
+      },
+      {
+        "term": "professionnels",
+        "score": 532.11
+      },
+      {
+        "term": "personnel",
+        "score": 500.79
+      },
+      {
+        "term": "je",
+        "score": 467.9
+      },
+      {
+        "term": "administratif",
+        "score": 448.75
+      },
+      {
+        "term": "médecins",
+        "score": 432.95
+      },
+      {
+        "term": "prise",
+        "score": 431.46
+      },
+      {
+        "term": "charges",
+        "score": 431.29
+      },
+      {
+        "term": "actes",
+        "score": 413.28
+      },
+      {
+        "term": "manque moyens",
+        "score": 391.41
+      },
+      {
+        "term": "accès",
+        "score": 376.88
+      },
+      {
+        "term": "manque reconnaissance",
+        "score": 340.81
+      },
+      {
+        "term": "difficulté",
+        "score": 337.42
+      },
+      {
+        "term": "manque personnel",
+        "score": 326.06
+      },
+      {
+        "term": "patient",
+        "score": 322.83
+      },
+      {
+        "term": "administrative",
+        "score": 320.04
+      },
+      {
+        "term": "personnes",
+        "score": 317.78
+      },
+      {
+        "term": "prise charge",
+        "score": 309.97
+      },
+      {
+        "term": "rapport",
+        "score": 304.38
+      },
+      {
+        "term": "manque temps",
+        "score": 300.9
+      },
+      {
+        "term": "responsabilités",
+        "score": 293.69
+      },
+      {
+        "term": "difficultés",
+        "score": 285.2
+      },
+      {
+        "term": "métier",
+        "score": 280.07
+      },
+      {
+        "term": "médecin",
+        "score": 273.38
+      },
+      {
+        "term": "médicaments",
+        "score": 264.34
+      },
+      {
+        "term": "ans",
+        "score": 260.1
+      },
+      {
+        "term": "vie",
+        "score": 258.56
+      },
+      {
+        "term": "augmentation",
+        "score": 258.23
+      },
+      {
+        "term": "compte",
+        "score": 254.12
+      },
+      {
+        "term": "soin",
+        "score": 248.99
+      },
+      {
+        "term": "surcharge",
+        "score": 244.77
+      },
+      {
+        "term": "revalorisation",
+        "score": 243.72
+      },
+      {
+        "term": "absence",
+        "score": 242.46
+      },
+      {
+        "term": "prévention",
+        "score": 241.72
+      },
+      {
+        "term": "soignants",
+        "score": 241.06
+      },
+      {
+        "term": "administratives",
+        "score": 240.75
+      },
+      {
+        "term": "moyen",
+        "score": 236.55
+      },
+      {
+        "term": "inflation",
+        "score": 231.57
+      },
+      {
+        "term": "faible",
+        "score": 231.3
+      },
+      {
+        "term": "responsabilité",
+        "score": 212.47
+      }
+    ]
+  },
+  "volume": {
+    "total": 35041,
+    "professionnels": 35041
+  }
+}

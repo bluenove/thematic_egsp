@@ -1,0 +1,18 @@
+{
+  "batch_ids": [
+    {
+      "batch_id": "msgbatch_016ee4c1NuxtXMkg1f4auoFT",
+      "n_requests": 100000,
+      "index": 0
+    },
+    {
+      "batch_id": "msgbatch_01CFBYBY6A3rXGf7How5qpAQ",
+      "n_requests": 16527,
+      "index": 1
+    }
+  ],
+  "n_total": 116527,
+  "theme": "sante_travail",
+  "model": "claude-haiku-4-5-20251001",
+  "submitted_at": "2026-02-15T20:12:42"
+}

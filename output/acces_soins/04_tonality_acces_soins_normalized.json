@@ -1,0 +1,102 @@
+{
+  "n_analyzed": 64254,
+  "n_valid": 64225,
+  "n_errors": 29,
+  "model": "claude-haiku-4-5-20251001",
+  "method": "claude_batch_api",
+  "batch_id": "msgbatch_01Jewmg5Nqdj4ruhwqJMYt7D",
+  "normalized": true,
+  "tonality": {
+    "distribution": {
+      "factuel": 38605,
+      "témoignage vécu": 8235,
+      "satisfaction": 4431,
+      "revendicatif": 4655,
+      "constructif": 215,
+      "inquiétude": 767,
+      "indignation": 7055,
+      "pragmatique": 262
+    },
+    "percentages": {
+      "factuel": 60.1,
+      "témoignage vécu": 12.8,
+      "indignation": 11.0,
+      "revendicatif": 7.2,
+      "satisfaction": 6.9,
+      "inquiétude": 1.2,
+      "pragmatique": 0.4,
+      "constructif": 0.3
+    },
+    "dominant": "factuel",
+    "by_context": {
+      "soutenu": {
+        "context_id": "361",
+        "n": 29401,
+        "distribution": {
+          "factuel": 21371,
+          "témoignage vécu": 2524,
+          "satisfaction": 4215,
+          "revendicatif": 501,
+          "constructif": 163,
+          "inquiétude": 92,
+          "indignation": 422,
+          "pragmatique": 113
+        },
+        "percentages": {
+          "factuel": 72.7,
+          "satisfaction": 14.3,
+          "témoignage vécu": 8.6,
+          "revendicatif": 1.7,
+          "indignation": 1.4,
+          "constructif": 0.6,
+          "pragmatique": 0.4,
+          "inquiétude": 0.3
+        }
+      },
+      "difficultés": {
+        "context_id": "362",
+        "n": 34824,
+        "distribution": {
+          "factuel": 17234,
+          "revendicatif": 4154,
+          "témoignage vécu": 5711,
+          "indignation": 6633,
+          "inquiétude": 675,
+          "pragmatique": 149,
+          "satisfaction": 216,
+          "constructif": 52
+        },
+        "percentages": {
+          "factuel": 49.5,
+          "indignation": 19.0,
+          "témoignage vécu": 16.4,
+          "revendicatif": 11.9,
+          "inquiétude": 1.9,
+          "satisfaction": 0.6,
+          "pragmatique": 0.4,
+          "constructif": 0.1
+        }
+      }
+    },
+    "avg_confidence": {
+      "revendicatif": 0.782,
+      "constructif": 0.771,
+      "pragmatique": 0.738,
+      "témoignage vécu": 0.788,
+      "inquiétude": 0.753,
+      "satisfaction": 0.859,
+      "indignation": 0.789,
+      "factuel": 0.685
+    },
+    "secondary_distribution": {
+      "témoignage vécu": 26.4,
+      "inquiétude": 21.1,
+      "revendicatif": 20.0,
+      "indignation": 12.7,
+      "factuel": 7.4,
+      "pragmatique": 6.9,
+      "constructif": 3.1,
+      "satisfaction": 2.2
+    }
+  }
+}

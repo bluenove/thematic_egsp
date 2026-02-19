@@ -1,0 +1,20 @@
+{
+  "pipeline_version": "1.0.0",
+  "theme_key": "3_acces_soins",
+  "theme_name": "Accès aux soins et accompagnement à tous les âges de la vie",
+  "generated_at": "2026-02-11T21:31:23.253604",
+  "steps_completed": [
+    "extraction",
+    "statistics",
+    "cross_segment",
+    "tonality",
+    "verbatim_selection"
+  ],
+  "artefacts": [
+    "01_extraction.json",
+    "02_statistics.json",
+    "03_cross_segment.json",
+    "04_tonality.json",
+    "05_verbatim_selection.json"
+  ]
+}

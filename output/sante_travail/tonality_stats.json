@@ -1,0 +1,33 @@
+{
+  "total": 116527,
+  "by_tonality": {
+    "factuel": 37447,
+    "constructif": 23505,
+    "inquiétude": 1073,
+    "revendicatif": 40963,
+    "indignation": 9540,
+    "satisfaction": 1011,
+    "témoignage vécu": 1066,
+    "indéterminé": 504,
+    "pragmatique": 1412,
+    "interrogation": 3,
+    "teemoignage_vecu": 1,
+    "diagnostic": 1,
+    "revendhcatif": 1
+  },
+  "by_tonality_pct": {
+    "factuel": 32.1,
+    "constructif": 20.2,
+    "inquiétude": 0.9,
+    "revendicatif": 35.2,
+    "indignation": 8.2,
+    "satisfaction": 0.9,
+    "témoignage vécu": 0.9,
+    "indéterminé": 0.4,
+    "pragmatique": 1.2,
+    "interrogation": 0.0,
+    "teemoignage_vecu": 0.0,
+    "diagnostic": 0.0,
+    "revendhcatif": 0.0
+  }
+}

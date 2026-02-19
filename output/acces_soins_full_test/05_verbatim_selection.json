@@ -1,0 +1,85 @@
+{
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "params": {
+    "mmr_lambda": 0.6,
+    "n_candidates": 500,
+    "n_select": 10,
+    "min_length": 50,
+    "max_length": 500
+  },
+  "selected_verbatims": {
+    "citoyens": [
+      {
+        "id": "2020170",
+        "value_text": "Accompagnement de mon médecin traitant malgré les difficultés pour avoir un rdv",
+        "context_id": "361",
+        "similarity_to_centroid": 0.8882,
+        "length": 79
+      },
+      {
+        "id": "1488739",
+        "value_text": "Services d’urgences médicales fermés. 8 à 10 mois pour avoir un rendez-vous avec spécialiste. Praticien ne prennent plus de nouveaux patients",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8332,
+        "length": 141
+      },
+      {
+        "id": "431500",
+        "value_text": "La difficulté majeur est le manque de soignants : avoir un généraliste référant est une chance, pour obtenir un RDV avec un cardiologue j’ai dû m’y prendre 8 mois à l’avance en appelant à plusieurs reprises aux petits créneaux horaires proposés ! Et trouver un dermatologue est impossible….",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8368,
+        "length": 290
+      },
+      {
+        "id": "716984",
+        "value_text": "pas de médecin traitant disponible, rdv trop lointain",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8422,
+        "length": 53
+      },
+      {
+        "id": "739665",
+        "value_text": "Par mon médecin et le service des urgences et les spécialistes qui ont œuvré ensuite",
+        "context_id": "361",
+        "similarity_to_centroid": 0.8381,
+        "length": 84
+      },
+      {
+        "id": "1218828",
+        "value_text": "- Délai de prise de rendez-vous pour certains spécialistes",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8374,
+        "length": 58
+      },
+      {
+        "id": "2120745",
+        "value_text": "avoir un RDV médecin généraliste (tous les cabinets contactés ne prennent plus de patient",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8489,
+        "length": 89
+      },
+      {
+        "id": "2796713",
+        "value_text": "Difficile d’avoir un RDV ne urgence chez mon médecin traitant, souvent débordé par le nombre de patients reçus.  Autre difficulté : les délais d’accès à certaines spécialités médicales.",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8679,
+        "length": 185
+      },
+      {
+        "id": "2209280",
+        "value_text": "chez le médecin traitant, dans le milieu hospitalier",
+        "context_id": "361",
+        "similarity_to_centroid": 0.8511,
+        "length": 52
+      },
+      {
+        "id": "2272027",
+        "value_text": "en dermatologie par manque de spécialiste, galère pour obtenir un rendez-vous et se faire soigner",
+        "context_id": "362",
+        "similarity_to_centroid": 0.8264,
+        "length": 97
+      }
+    ],
+    "professionnels": []
+  }
+}

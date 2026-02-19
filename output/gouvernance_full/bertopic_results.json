@@ -1,0 +1,198 @@
+{
+  "n_topics": 12,
+  "n_outliers": 9166,
+  "topics": [
+    {
+      "id": 0,
+      "count": 17025,
+      "keywords": [
+        "de",
+        "les",
+        "la",
+        "des",
+        "et",
+        "santé",
+        "le",
+        "pour",
+        "en",
+        "que"
+      ]
+    },
+    {
+      "id": 1,
+      "count": 872,
+      "keywords": [
+        "france",
+        "français",
+        "en",
+        "de",
+        "la",
+        "et",
+        "les",
+        "qui",
+        "que",
+        "le"
+      ]
+    },
+    {
+      "id": 2,
+      "count": 788,
+      "keywords": [
+        "les",
+        "dépenses",
+        "des",
+        "financement",
+        "taxer",
+        "de",
+        "et",
+        "riches",
+        "le",
+        "plus"
+      ]
+    },
+    {
+      "id": 3,
+      "count": 673,
+      "keywords": [
+        "fraude",
+        "fraudes",
+        "contre",
+        "lutter",
+        "les",
+        "fraudeurs",
+        "la",
+        "et",
+        "lutte",
+        "des"
+      ]
+    },
+    {
+      "id": 4,
+      "count": 258,
+      "keywords": [
+        "sport",
+        "physique",
+        "activité",
+        "du",
+        "et",
+        "le",
+        "activités",
+        "faire",
+        "de",
+        "une"
+      ]
+    },
+    {
+      "id": 5,
+      "count": 250,
+      "keywords": [
+        "système",
+        "notre",
+        "le",
+        "que",
+        "actuel",
+        "perdure",
+        "un",
+        "et",
+        "ce",
+        "conserver"
+      ]
+    },
+    {
+      "id": 6,
+      "count": 231,
+      "keywords": [
+        "solidarité",
+        "solidaire",
+        "la",
+        "de",
+        "et",
+        "plus",
+        "fraternité",
+        "que",
+        "système",
+        "un"
+      ]
+    },
+    {
+      "id": 7,
+      "count": 181,
+      "keywords": [
+        "étrangers",
+        "arrêter",
+        "aux",
+        "les",
+        "soigner",
+        "soins",
+        "pour",
+        "de",
+        "des",
+        "qui"
+      ]
+    },
+    {
+      "id": 8,
+      "count": 158,
+      "keywords": [
+        "sante",
+        "de",
+        "la",
+        "en",
+        "des",
+        "et",
+        "les",
+        "le",
+        "plus",
+        "est"
+      ]
+    },
+    {
+      "id": 9,
+      "count": 158,
+      "keywords": [
+        "attente",
+        "délais",
+        "temps",
+        "liste",
+        "délai",
+        "de",
+        "trop",
+        "manque",
+        "rendez",
+        "jours"
+      ]
+    },
+    {
+      "id": 10,
+      "count": 125,
+      "keywords": [
+        "lunettes",
+        "dentaires",
+        "dentaire",
+        "dents",
+        "optique",
+        "dentistes",
+        "soins",
+        "les",
+        "dentiste",
+        "de"
+      ]
+    },
+    {
+      "id": 11,
+      "count": 115,
+      "keywords": [
+        "alcool",
+        "tabac",
+        "addictions",
+        "drogues",
+        "drogue",
+        "les",
+        "de",
+        "contre",
+        "et",
+        "la"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "tfidf": {
+    "n_features": 500,
+    "top_terms": [
+      {
+        "term": "santé",
+        "score": 6540.55
+      },
+      {
+        "term": "système",
+        "score": 3551.17
+      },
+      {
+        "term": "soins",
+        "score": 3462.94
+      },
+      {
+        "term": "manque",
+        "score": 2894.08
+      },
+      {
+        "term": "médecins",
+        "score": 2794.33
+      },
+      {
+        "term": "prévention",
+        "score": 2542.42
+      },
+      {
+        "term": "qu",
+        "score": 2215.84
+      },
+      {
+        "term": "patients",
+        "score": 2171.86
+      },
+      {
+        "term": "charge",
+        "score": 2120.42
+      },
+      {
+        "term": "professionnels",
+        "score": 2072.97
+      },
+      {
+        "term": "sociale",
+        "score": 1955.02
+      },
+      {
+        "term": "accès",
+        "score": 1884.7
+      },
+      {
+        "term": "système santé",
+        "score": 1793.27
+      },
+      {
+        "term": "mieux",
+        "score": 1703.49
+      },
+      {
+        "term": "travail",
+        "score": 1637.2
+      },
+      {
+        "term": "prise",
+        "score": 1605.61
+      },
+      {
+        "term": "personnes",
+        "score": 1540.08
+      },
+      {
+        "term": "arrêter",
+        "score": 1428.79
+      },
+      {
+        "term": "soignants",
+        "score": 1419.82
+      },
+      {
+        "term": "médicaments",
+        "score": 1401.51
+      },
+      {
+        "term": "moyens",
+        "score": 1396.34
+      },
+      {
+        "term": "sécurité",
+        "score": 1384.31
+      },
+      {
+        "term": "sécurité sociale",
+        "score": 1295.12
+      },
+      {
+        "term": "prise charge",
+        "score": 1240.81
+      },
+      {
+        "term": "temps",
+        "score": 1240.53
+      },
+      {
+        "term": "vie",
+        "score": 1173.52
+      },
+      {
+        "term": "contre",
+        "score": 1164.16
+      },
+      {
+        "term": "médecine",
+        "score": 1160.93
+      },
+      {
+        "term": "soin",
+        "score": 1144.27
+      },
+      {
+        "term": "professionnels santé",
+        "score": 1132.28
+      },
+      {
+        "term": "supprimer",
+        "score": 1126.95
+      },
+      {
+        "term": "médecin",
+        "score": 1117.86
+      },
+      {
+        "term": "personnel",
+        "score": 1107.47
+      },
+      {
+        "term": "augmenter",
+        "score": 1099.84
+      },
+      {
+        "term": "monde",
+        "score": 1072.39
+      },
+      {
+        "term": "médicaux",
+        "score": 985.77
+      },
+      {
+        "term": "chacun",
+        "score": 969.87
+      },
+      {
+        "term": "accès soins",
+        "score": 943.64
+      },
+      {
+        "term": "qualité",
+        "score": 913.4
+      },
+      {
+        "term": "ont",
+        "score": 891.41
+      },
+      {
+        "term": "limiter",
+        "score": 888.86
+      },
+      {
+        "term": "réduire",
+        "score": 882.74
+      },
+      {
+        "term": "solidarité",
+        "score": 877.93
+      },
+      {
+        "term": "patient",
+        "score": 877.19
+      },
+      {
+        "term": "soient",
+        "score": 871.53
+      },
+      {
+        "term": "nombre",
+        "score": 866.05
+      },
+      {
+        "term": "développer",
+        "score": 865.68
+      },
+      {
+        "term": "reconnaissance",
+        "score": 863.98
+      },
+      {
+        "term": "améliorer",
+        "score": 857.77
+      },
+      {
+        "term": "meilleure",
+        "score": 854.18
+      }
+    ]
+  },
+  "volume": {
+    "total": 133642,
+    "citoyens": 90448,
+    "professionnels": 43194
+  }
+}

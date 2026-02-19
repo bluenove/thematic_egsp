@@ -1,0 +1,18 @@
+{
+  "batch_ids": [
+    {
+      "batch_id": "msgbatch_013iB2LDWkYTdgiGwScsHAqZ",
+      "n_requests": 100000,
+      "index": 0
+    },
+    {
+      "batch_id": "msgbatch_01WCEVFzRnnRSWEsFKq5scCc",
+      "n_requests": 47392,
+      "index": 1
+    }
+  ],
+  "n_total": 147392,
+  "theme": "prevention",
+  "model": "claude-haiku-4-5-20251001",
+  "submitted_at": "2026-02-12T00:22:25"
+}

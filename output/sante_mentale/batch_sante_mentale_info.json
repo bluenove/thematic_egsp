@@ -1,0 +1,13 @@
+{
+  "batch_ids": [
+    {
+      "batch_id": "msgbatch_01XdAcw13hJBo7PXM3vGXPNB",
+      "n_requests": 93691,
+      "index": 0
+    }
+  ],
+  "n_total": 93691,
+  "theme": "sante_mentale",
+  "model": "claude-haiku-4-5-20251001",
+  "submitted_at": "2026-02-15T21:09:17.635299"
+}
